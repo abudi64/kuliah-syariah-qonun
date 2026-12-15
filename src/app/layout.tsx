@@ -25,9 +25,9 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'موسوعة الشريعة والقانون — Portal Mind Map Kuliah',
+  title: 'مفكرة | Mufakkirah — Catatan & Mind Map Syariah & Qonun',
   description:
-    'Portal interaktif mind map & ringkasan bilingual (Arab & Indonesia) materi kuliah Syariah dan Qonun per semester.',
+    'Mufakkirah: portal interaktif mind map & ringkasan bilingual (Arab & Indonesia) materi kuliah Syariah dan Qonun per semester.',
 };
 
 export default function RootLayout({

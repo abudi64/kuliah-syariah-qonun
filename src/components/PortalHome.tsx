@@ -76,7 +76,7 @@ export function PortalHome() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-[#1e3a5f] text-white flex items-center justify-center font-ar-title font-bold text-xl shadow-sm shrink-0">
-              ش
+              م
             </div>
             <div>
               <h1 className="font-ar-title font-bold text-base sm:text-lg text-[#1e3a5f] dark:text-sky-300 leading-tight">

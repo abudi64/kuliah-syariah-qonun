@@ -1,4 +1,4 @@
-# DESIGN.md — Panduan Sistem Desain Portal Syariah & Qonun
+# DESIGN.md — Panduan Sistem Desain Mufakkirah (مفكرة)
 
 Dokumen ini menjadi acuan visual, tipografi, tata letak, dan perilaku interaksi untuk seluruh halaman Portal Kuliah serta setiap Mind Map yang akan ditambahkan ke depannya.
 

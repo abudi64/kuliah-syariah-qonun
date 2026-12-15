@@ -1,4 +1,4 @@
-# PRD — Portal Mind Map & Ringkasan Kuliah Syariah dan Qonun
+# PRD — Mufakkirah (مفكرة): Portal Mind Map & Ringkasan Kuliah Syariah dan Qonun
 
 **Versi:** 1.0  
 **Target Deployment:** Vercel (Static / SSG Publik)  

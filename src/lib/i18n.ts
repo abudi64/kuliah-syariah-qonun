@@ -49,7 +49,7 @@ export interface UiStrings {
 
 export const UI_STRINGS: Record<UiLang, UiStrings> = {
   ar: {
-    portalTitle: 'موسوعة الشريعة والقانون — الخرائط الذهنية',
+    portalTitle: 'مفكرة — خرائط وملخصات الشريعة والقانون',
     portalSubtitle: 'منصة تفاعلية لملخصات وخرائط المقررات الدراسية مرتبة حسب الفصول الدراسية',
     portalSearchPlaceholder: 'ابحث عن مقرر أو كتاب...',
     allSemesters: 'جميع الفصول',
@@ -96,7 +96,7 @@ export const UI_STRINGS: Record<UiLang, UiStrings> = {
     referenceLabel: 'المرجع:',
   },
   id: {
-    portalTitle: 'Portal Kuliah Syariah & Qonun',
+    portalTitle: 'Mufakkirah — Catatan & Mind Map Syariah & Qonun',
     portalSubtitle: 'Kumpulan mind map interaktif & ringkasan bilingual per semester',
     portalSearchPlaceholder: 'Cari mata kuliah atau kitab...',
     allSemesters: 'Semua Semester',
