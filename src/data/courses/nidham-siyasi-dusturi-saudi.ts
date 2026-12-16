@@ -1,737 +1,468 @@
 import { CourseData } from '@/types/course';
 
 export const nidhamSiyasiDusturiSaudi: CourseData = {
-  slug: 'nidham-siyasi-dusturi-saudi',
-  semester: 3,
-  category: 'Qonun',
-  examTag: 'UAS',
-  arTitle: 'النظام السياسي والدستوري للمملكة العربية السعودية',
-  idTitle: 'Sistem Politik dan Konstitusi Kerajaan Arab Saudi',
-  descriptionAr:
-    'مراجعة شاملة للمبادئ العامة للقانون الدستوري والنظم السياسية، وبناء الدولة العربية السعودية ونظامها الأساسي للحكم وفق الأجزاء المقررة في المنهج.',
-  descriptionId:
-    'Ringkasan lengkap & peta pikiran: pemetaan silabus aktif, Prinsip Umum Hukum Konstitusi & Sistem Politik (Bab 1), serta Sistem Politik & Konstitusi Arab Saudi (Bab 2).',
-  branches: [
+  "slug": "nidham-siyasi-dusturi-saudi",
+  "semester": 3,
+  "category": "Qonun",
+  "examTag": "UAS",
+  "arTitle": "النظام السياسي والدستوري للمملكة العربية السعودية",
+  "idTitle": "Sistem Politik dan Konstitusi Kerajaan Arab Saudi",
+  "descriptionAr": "مراجعة شاملة ومفصلة للمبادئ العامة للقانون الدستوري والنظم السياسية، وبناء الدولة العربية السعودية ونظامها الأساسي للحكم، ومجلسي الوزراء والشورى.",
+  "descriptionId": "Ringkasan lengkap & peta pikiran: Bab 1 Prinsip Umum Hukum Konstitusi & Sistem Politik, Bab 2 Pembangunan Negara & Sistem Dasar Pemerintahan Saudi, dan Bab 3 Dewan Menteri & Majelis Syura.",
+  "branches": [
     {
-      id: 'root',
-      hex: '#1e3a5f',
-      arLabel: 'المحور الرئيسي',
-      idLabel: 'Topik Utama',
+      "id": "root",
+      "hex": "#1e3a5f",
+      "arLabel": "المحور الرئيسي",
+      "idLabel": "Topik Utama"
     },
     {
-      id: 'b0',
-      hex: '#0f766e',
-      arLabel: 'الأجزاء المحذوفة والمقررة في المنهج',
-      idLabel: 'Bagian Dihapus & Ditetapkan (Silabus)',
-      shortArLabel: 'المنهج المقرر',
-      shortIdLabel: 'Cakupan Silabus',
+      "id": "b1",
+      "hex": "#0f766e",
+      "arLabel": "الباب الأول: المبادئ العامة للقانون الدستوري والنظم السياسية",
+      "idLabel": "Bab 1: Prinsip Umum Hukum Konstitusi & Sistem Politik",
+      "shortArLabel": "الباب الأول: المبادئ العامة",
+      "shortIdLabel": "Bab 1: Prinsip Umum"
     },
     {
-      id: 'b1',
-      hex: '#2563eb',
-      arLabel: 'الباب الأول: المبادئ العامة للقانون الدستوري والنظم السياسية',
-      idLabel: 'Bab 1: Prinsip Umum Hukum Konstitusi & Sistem Politik',
-      shortArLabel: 'المبادئ العامة',
-      shortIdLabel: 'Prinsip Umum',
+      "id": "b2",
+      "hex": "#2563eb",
+      "arLabel": "الباب الثاني: بناء الدولة العربية السعودية ونظامها السياسي والدستوري",
+      "idLabel": "Bab 2: Pembangunan Negara & Konstitusi Arab Saudi",
+      "shortArLabel": "الباب الثاني: النظام السعودي",
+      "shortIdLabel": "Bab 2: Konstitusi Saudi"
     },
     {
-      id: 'b2',
-      hex: '#b45309',
-      arLabel: 'الباب الثاني: بناء الدولة العربية السعودية ونظامها السياسي والدستوري',
-      idLabel: 'Bab 2: Pembangunan Negara & Konstitusi Arab Saudi',
-      shortArLabel: 'النظام السعودي',
-      shortIdLabel: 'Konstitusi Saudi',
-    },
+      "id": "b3",
+      "hex": "#b45309",
+      "arLabel": "الباب الثالث: السلطات العامة في المملكة العربية السعودية",
+      "idLabel": "Bab 3: Lembaga Kekuasaan Umum Arab Saudi",
+      "shortArLabel": "الباب الثالث: السلطات العامة",
+      "shortIdLabel": "Bab 3: Lembaga Kekuasaan"
+    }
   ],
-  tree: {
-    id: 'root',
-    branch: 'root',
-    arTitle: 'النظام السياسي والدستوري للمملكة العربية السعودية',
-    idTitle: 'Sistem Politik dan Konstitusi Kerajaan Arab Saudi',
-    arSyarah: `
-      <p>يتناول هذا المقرر دراسة الإطار النظري العام لـ<strong>القانون الدستوري والنظم السياسية</strong>، ثم تطبيقه على <strong>المملكة العربية السعودية</strong> من حيث نشأة قانونها الدستوري، ومقومات قيامها كدولة حديثة، وسمات ومبادئ <strong>النظام الأساسي للحكم</strong> الصادر عام 1412هـ.</p>
-      <p>تتوزع خريطة المراجعة على ثلاثة محاور رئيسة وفق المنهج المقرر:</p>
-      <ul>
-        <li><strong>تحديد الأجزاء المحذوفة والمقررة:</strong> لضبط نطاق المذاكرة بدقة واستبعاد الفصول غير المشمولة في الاختبار (الفصل السادس، العاشر، والثالث عشر، ومقدمتي السابع والتاسع).</li>
-        <li><strong>الباب الأول – المبادئ العامة للقانون الدستوري والنظم السياسية:</strong> الفصول من الأول إلى الخامس كاملةً.</li>
-        <li><strong>الباب الثاني – بناء الدولة العربية السعودية ونظامها السياسي والدستوري:</strong> الفصول السابع (بدءاً من ص 157)، والثامن، والتاسع (بدءاً من ص 206).</li>
-      </ul>
-    `,
-    arSummary:
-      'يجمع المقرر بين التأصيل النظري للقانون الدستوري والنظم السياسية المعاصرة، وتطبيقه على الخصوصية الدستورية للمملكة العربية السعودية القائمة على مرجعية الشريعة الإسلامية والأنظمة الأساسية.',
-    idTrans: `
-      <p>Mata kuliah ini mengkaji kerangka teori umum <strong>Hukum Konstitusi dan Sistem Politik</strong>, lalu menerapkannya pada <strong>Kerajaan Arab Saudi</strong> mencakup sejarah perkembangan hukum konstitusinya, syarat hukum berdirinya negara Saudi modern, serta karakteristik dan prinsip <strong>Sistem Dasar Pemerintahan (UUD Arab Saudi)</strong> tahun 1412 H.</p>
-      <p>Peta belajar terbagi menjadi tiga cabang utama sesuai silabus aktif: (1) Pemetaan Bagian Dihapus & Ditetapkan, (2) Bab 1: Prinsip Umum Hukum Konstitusi dan Sistem Politik (Fashl 1–5), dan (3) Bab 2: Pembangunan Negara Arab Saudi serta Sistem Politik dan Konstitusinya (Fashl 7 mulai hal. 157, Fashl 8, dan Fashl 9 mulai hal. 206).</p>
-    `,
-    idSyarah: `
-      <p>Peta pikiran ini merangkum seluruh materi yang diujikan pada mata kuliah <em>An-Nidham as-Siyasi wad-Dusturi lil Mamlakah al-'Arabiyyah as-Su'udiyyah</em>. Mulai dari pemetaan halaman yang dihapus agar belajar efisien, dilanjutkan teori tata negara umum (Bab 1), hingga penerapan khasnya di Arab Saudi (Bab 2).</p>
-      <p>Klik setiap cabang untuk membuka <strong>Syarah Arab</strong>, <strong>Terjemahan Indonesia</strong>, <strong>Syarah Indonesia</strong>, dan <strong>Jebakan Ujian</strong> secara lengkap.</p>
-    `,
-    examTrap:
-      'ID: Fokus pada bab yang ditetapkan saja (Bab 1 utuh; Bab 2 hanya Fashl 7 mulai hal. 157, Fashl 8, dan Fashl 9 mulai hal. 206). | AR: ركّز على الفصول المقررة فقط (الباب الأول كاملاً، ومن الباب الثاني: السابع من ص 157، والثامن، والتاسع من ص 206).',
-    children: [
-      // ==================== BRANCH 0: SILABUS ====================
+  "tree": {
+    "id": "root",
+    "branch": "root",
+    "arTitle": "النظام السياسي والدستوري للمملكة العربية السعودية",
+    "idTitle": "Sistem Politik dan Konstitusi Kerajaan Arab Saudi",
+    "arSyarah": "<p>يتناول هذا المقرر دراسة الإطار النظري العام لـ<strong>القانون الدستوري والنظم السياسية</strong>، ثم تطبيقه على <strong>المملكة العربية السعودية</strong> من حيث نشأة قانونها الدستوري، ومقومات قيامها، والنظام الأساسي للحكم، والسلطات العامة في المملكة.</p><p>يتوزع المقرر على ثلاثة أبواب رئيسة:</p><ul><li><strong>الباب الأول:</strong> المبادئ العامة للقانون الدستوري والنظم السياسية (الفصول 1 إلى 5 كاملة).</li><li><strong>الباب الثاني:</strong> بناء الدولة العربية السعودية ونظامها السياسي والدستوري (الفصول 7، 8، و9 من المبحث الثاني).</li><li><strong>الباب الثالث:</strong> السلطات العامة في المملكة العربية السعودية (الفصل 11: مجلس الوزراء، والفصل 12: مجلس الشورى).</li></ul>",
+    "arSummary": "يجمع المقرر بين التأصيل النظري للقانون الدستوري والنظم السياسية المعاصرة، وتطبيقه على الخصوصية الدستورية والمؤسسية للمملكة العربية السعودية (النظام الأساسي للحكم، مجلس الوزراء، ومجلس الشورى).",
+    "idTrans": "<p>Mata kuliah ini mengkaji kerangka teori umum <strong>Hukum Konstitusi dan Sistem Politik</strong> (Bab 1: Fashl 1–5), pembangunan negara dan konstitusi Arab Saudi (Bab 2: Fashl 7, 8, dan 9 mulai Mabhath 2), serta lembaga kekuasaan umum Arab Saudi (Bab 3: Fashl 11 Dewan Menteri dan Fashl 12 Majelis Syura).</p>",
+    "idSyarah": "<p>Peta pikiran ini memuat seluruh materi lengkap dari 3 Bab utama secara hierarkis hingga level <em>Mabhath</em>. Klik setiap node untuk membaca <strong>Syarah Arab</strong>, <strong>Terjemahan Indonesia</strong>, <strong>Syarah Indonesia</strong>, tabel perbandingan, dan <strong>Jebakan Ujian</strong> secara utuh.</p>",
+    "examTrap": "ID: Seluruh 3 Bab (Bab 1: Fashl 1–5, Bab 2: Fashl 7–9 mulai Mabhath 2, Bab 3: Fashl 11–12) tercakup lengkap. | AR: يشمل المقرر ثلاثة أبواب: الأول (الفصول 1–5)، والثاني (الفصول 7–9 من المبحث الثاني)، والثالث (مجلس الوزراء ومجلس الشورى).",
+    "children": [
       {
-        id: 'b0',
-        branch: 'b0',
-        arTitle: 'الأجزاء المحذوفة والمقررة في المنهج',
-        idTitle: 'Bagian yang Dihapus dan Ditetapkan dalam Silabus',
-        arSyarah: `
-          <p>بناءً على توجيهات المنهج الدراسي الحالي لكتاب «النظام السياسي والدستوري للمملكة العربية السعودية»، تنقسم موضوعات الكتاب إلى أجزاء محذوفة وأجزاء مقررة على النحو الآتي:</p>
-          <table>
-            <thead>
-              <tr>
-                <th>النطاق (الصفحات)</th>
-                <th>الحالة</th>
-                <th>الموضوعات المشمولة</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>من ص 124 إلى أول ص 157</td>
-                <td><strong>محذوف</strong></td>
-                <td>الفصل السادس: الجذور التاريخية والسياسية للدولة العربية السعودية (الأولى، الثانية، الثالثة) + مقدمة الفصل السابع.</td>
-              </tr>
-              <tr>
-                <td>ابتداءً من ص 157</td>
-                <td><strong>مقرر</strong></td>
-                <td>المبحث الأول من الفصل السابع: نشأة وتطور القانون الدستوري السعودي وما يليه.</td>
-              </tr>
-              <tr>
-                <td>من ص 201 إلى أول ص 206</td>
-                <td><strong>محذوف</strong></td>
-                <td>مقدمة الفصل التاسع: النظام الأساسي للحكم + المبحث الأول: نشأة النظام الأساسي للحكم.</td>
-              </tr>
-              <tr>
-                <td>ابتداءً من ص 206</td>
-                <td><strong>مقرر</strong></td>
-                <td>المبحث الثاني من الفصل التاسع: السمات العامة للنظام الأساسي للحكم وما يليه.</td>
-              </tr>
-              <tr>
-                <td>من ص 247 إلى ص 288</td>
-                <td><strong>محذوف</strong></td>
-                <td>الفصل العاشر: السلطة القضائية بكافة مباحثه (التنظيم القضائي، المحاكم، المجلس الأعلى للقضاء).</td>
-              </tr>
-              <tr>
-                <td>من ص 358 إلى ص 380</td>
-                <td><strong>محذوف</strong></td>
-                <td>الفصل الثالث عشر: العلاقة بين السلطات في النظام السياسي والدستوري السعودي ودورها في تحديد هويته.</td>
-              </tr>
-            </tbody>
-          </table>
-        `,
-        arSummary:
-          'يقتصر المنهج المقرر في البابين الأول والثاني على الفصول من الأول إلى الخامس، ثم الفصول السابع (بدءاً من المبحث الأول)، والثامن، والتاسع (بدءاً من المبحث الثاني)، مع استبعاد الفصل السادس والعاشر والثالث عشر.',
-        idTrans: `
-          <p>Berdasarkan pedoman silabus semester berjalan untuk buku <em>Sistem Politik dan Konstitusi Kerajaan Arab Saudi</em>, materi buku terbagi menjadi bagian yang dihapus dan bagian yang ditetapkan:</p>
-          <ul>
-            <li><strong>Halaman 124 hingga awal 157 (Dihapus):</strong> Bab 6 (<em>Akar Sejarah dan Politik Negara Arab Saudi</em> — Negara Saudi Pertama, Kedua, dan Ketiga) serta pengantar Bab 7.</li>
-            <li><strong>Mulai halaman 157 (Ditetapkan/Aktif):</strong> Pembahasan 1 Bab 7 (<em>Sejarah Pertumbuhan dan Perkembangan Hukum Konstitusi Saudi</em>) dan seterusnya.</li>
-            <li><strong>Halaman 201 hingga awal 206 (Dihapus):</strong> Pengantar Bab 9 (<em>Sistem Dasar Pemerintahan</em>) serta Pembahasan 1 (<em>Sejarah Lahirnya Sistem Dasar Pemerintahan</em>).</li>
-            <li><strong>Mulai halaman 206 (Ditetapkan/Aktif):</strong> Pembahasan 2 Bab 9 (<em>Karakteristik Umum Sistem Dasar Pemerintahan</em>) dan seterusnya.</li>
-            <li><strong>Halaman 247 hingga 288 (Dihapus):</strong> Bab 10 (<em>Kekuasaan Yudikatif</em>) dengan seluruh pembahasannya.</li>
-            <li><strong>Halaman 358 hingga 380 (Dihapus):</strong> Bab 13 (<em>Hubungan antar Kekuasaan dalam Sistem Politik dan Konstitusi Saudi</em>).</li>
-          </ul>
-        `,
-        idSyarah: `
-          <p>Pemetaan ini sangat penting sebagai langkah awal sebelum belajar agar waktu tidak terbuang untuk membaca halaman yang tidak diujikan. Untuk Bab 2, fokus kita langsung melompati Bab 6 dan masuk ke Bab 7 (mulai hal. 157), Bab 8, lalu Bab 9 (mulai hal. 206).</p>
-        `,
-        examTrap:
-          'ID: Jangan sampai keliru melewatkan seluruh Bab 7 atau seluruh Bab 9; yang dihapus di Bab 7 hanyalah pengantar sebelum hal. 157, dan di Bab 9 hanyalah hal. 201–205 (pengantar & Mabhath 1). | AR: انتبه إلى أن المبحث الأول في الفصل السابع (ص 157) والمبحث الثاني في الفصل التاسع (ص 206) غير مشمولين بالحذف ومقرران في الاختبار.',
+        "id": "b1",
+        "branch": "b1",
+        "arTitle": "الباب الأول: المبادئ العامة للقانون الدستوري والنظم السياسية",
+        "idTitle": "Bab 1: Prinsip Umum Hukum Konstitusi dan Sistem Politik",
+        "arSyarah": "<p>يمثل الباب الأول المدخل النظري والتأسيسي لفهم القانون الدستوري والنظم السياسية بوجه عام، وينقسم إلى جزأين رئيسين: دراسة نظرية الدولة، ودراسة الأنظمة السياسية المعاصرة، موزعة على خمسة فصول متكاملة:</p>\n<ul><li><strong>الفصل الأول:</strong> القانون الدستوري: النشأة، المفهوم، المصادر.</li><li><strong>الفصل الثاني:</strong> المقومات القانونية لقيام الدولة الوطنية.</li><li><strong>الفصل الثالث:</strong> أشكال الدول والحكومات.</li><li><strong>الفصل الرابع:</strong> الأنظمة السياسية المعاصرة.</li><li><strong>الفصل الخامس:</strong> الدستور والرقابة على دستورية القوانين.</li></ul>",
+        "arSummary": "يضع الباب الأول القواعد والمفاهيم الدستورية العامة التي تُبنى عليها دراسة النظام السياسي والدستوري لأي دولة معاصرة.",
+        "idTrans": "<p>Bab Pertama merupakan pengantar teoritis dan fondasi untuk memahami Hukum Konstitusi dan Sistem Politik secara umum, yang terbagi menjadi teori negara dan sistem politik kontemporer dalam lima fashl.</p>",
+        "idSyarah": "<p>Bab 1 adalah \"kamus dasar\" ilmu tata negara dunia. Memahami konsep di sini (negara kesatuan vs federal, parlementer vs presidensial, hingga jenis konstitusi) menjadi kunci untuk memahami penerapannya di Arab Saudi pada Bab 2 dan Bab 3.</p>",
+        "examTrap": "ID: Seluruh 5 fashl di Bab 1 masuk silabus penuh tanpa ada bagian yang dihapus. | AR: جميع فصول الباب الأول الخمسة مقررة بالكامل دون حذف.",
+        "children": [
+          {
+            "id": "b1_1",
+            "branch": "b1",
+            "arTitle": "الفصل الأول: القانون الدستوري: النشأة، المفهوم، المصادر",
+            "idTitle": "Fashl 1: Hukum Konstitusi: Sejarah, Konsep, dan Sumber",
+            "arSyarah": "<p>يُعد القانون الدستوري أحد فروع <strong>القانون العام الداخلي</strong> الذي يدرس كيان ومؤسسات الدولة من الداخل، وتتمثل وظيفته الجوهرية في <strong>تنظيم التعايش السلمي بين السلطة والحرية في إطار الدولة</strong>. كما يتربع الدستور على قمة الهرم القانوني في الدولة:</p>\n<ol><li><strong>الدستور</strong> (الأعلى مرتبة).</li><li><strong>النظام العادي</strong> (القوانين العادية).</li><li><strong>اللوائح</strong> (اللوائح التنفيذية والقرارات الإدارية).</li></ol>",
+            "arSummary": "نشأ القانون الدستوري كأداة قانونية لتقييد سلطة الحاكم وحماية حقوق الأفراد، وتتكامل مصادره المكتوبة والعرفية لضمان التوازن بين السلطة والحرية.",
+            "idTrans": "<p>Hukum Konstitusi adalah cabang Hukum Publik Internal yang mengkaji institusi negara dan berfungsi mengatur koeksistensi damai antara kekuasaan dan kebebasan. Dalam hierarki hukum: Konstitusi di puncak, diikuti Peraturan/UU Biasa, lalu Peraturan Pelaksana (<em>Lawa'ih</em>).</p>",
+            "idSyarah": "<p>Bayangkan piramida hukum: puncaknya adalah <strong>الدستور</strong>, tengahnya <strong>النظام العادي</strong>, dan dasarnya <strong>اللوائح</strong>. Aturan di bawah tidak boleh bertentangan dengan aturan di atasnya.</p>",
+            "examTrap": "ID: Fungsi utama Hukum Konstitusi: تنظيم التعايش السلمي بين السلطة والحرية (mengatur keseimbangan damai antara kekuasaan dan kebebasan). | AR: القانون الدستوري فرع من فروع (القانون العام الداخلي)، ووظيفته تنظيم التعايش السلمي بين السلطة والحرية.",
+            "children": [
+              {
+                "id": "b1_1_1",
+                "branch": "b1",
+                "arTitle": "المبحث الأول والثاني: النشأة والتعريفات الهامة",
+                "idTitle": "Sejarah Pertumbuhan dan Definisi Penting",
+                "arSyarah": "<ul><li><strong>نشأة وتطور القانون الدستوري:</strong><ul><li>تطور الفكر السياسي الأوروبي منذ الإغريق والرومان والعصور الوسطى حتى عصري النهضة والتنوير.</li><li>ظهرت بوادره أواخر القرن الثامن عشر (<strong>1797م</strong>) في بعض المدن الإيطالية، وبرز كمصطلح وعلم مستقل في القرن التاسع عشر بفضل <strong>الثورة الأمريكية (1776م)</strong> و<strong>الثورة الفرنسية (1830م)</strong> وتأسيس أول كرسي تدريسي للقانون الدستوري بجامعة باريس (<strong>1834م</strong>)، متأثراً بأفكار <strong>جون لوك</strong> و<strong>مونتسكيو</strong> و<strong>جان جاك روسو</strong>.</li></ul></li><li><strong>التعريفات الجوهرية الثلاثة:</strong><table><thead><tr><th>المصطلح</th><th>التعريف الدقيق</th><th>الكلمة المفتاحية</th></tr></thead><tbody><tr><td><strong>الدستور (شكلياً)</strong></td><td>وثيقة أو مجموعة وثائق رسمية تبين نظام الحكم والمؤسسات السياسية والعلاقة بين الفرد والدولة والحقوق والواجبات في دولة معينة ووقت معين.</td><td>وثيقة رسمية</td></tr><tr><td><strong>النظام الدستوري</strong></td><td>النظام السياسي الذي يتصرف طبقاً لأحكام الدستور (الممارسة الفعلية والواقعية للسلطة).</td><td>ممارسة فعلية</td></tr><tr><td><strong>القانون الدستوري</strong></td><td>مجموعة القواعد القانونية التي توضح نظام الحكم وكيفية ممارسة السلطة والعلاقة بين السلطة والفرد (التوازن بين السلطة والحرية).</td><td>قواعد قانونية</td></tr></tbody></table></li><li><strong>أوجه الشبه والفرق بين المصطلحات الثلاثة:</strong><ul><li><strong>الشبه:</strong> تبحث جميعها مواضيع مشتركة إما (ذات طابع دستوري أصلاً) أو (اكتسبت الصبغة الدستورية)، وأصبحت في العصر الحالي شبه مترادفة.</li><li><strong>الفرق:</strong> قد يكون <strong>الدستور أوسع</strong> من القانون الدستوري إذا نصّ على مواضيع ليست دستورية أصلاً؛ وقد يكون <strong>الدستور أضيق</strong> إذا تجاهل النص على شأن ذي صبغة دستورية.</li></ul></li></ul>",
+                "arSummary": "استقل القانون الدستوري كعلم عام 1834م، وتتكامل مصطلحات الدستور والنظام الدستوري والقانون الدستوري مع وجود فروق دقيقة بين النطاق الشكلي والموضوعي.",
+                "idTrans": "<p>Pemikiran konstitusi muncul awal pada 1797M dan mandiri sebagai ilmu pada 1834M di Universitas Paris (dipengaruhi Revolusi AS 1776, Revolusi Prancis 1830, Locke, Montesquieu, Rousseau). Tiga istilah utamanya: Konstitusi (dokumen), Sistem Konstitusional (praktik nyata), dan Hukum Konstitusi (kaidah hukum). Konstitusi bisa lebih luas atau lebih sempit daripada Hukum Konstitusi.</p>",
+                "idSyarah": "<p>Hafalkan tiga kata kunci: <strong>الدستور = وثيقة</strong> (dokumen), <strong>النظام الدستوري = ممارسة فعلية</strong> (praktik), <strong>القانون الدستوري = قواعد قانونية</strong> (kaidah hukum). Tahun wajib hafal: 1776 (AS), 1797 (awal), 1830 (Prancis), 1834 (Univ. Paris).</p>",
+                "examTrap": "ID: Konstitusi bisa lebih luas (memuat hal non-konstitusi) atau lebih sempit (melewatkan hal konstitusional) dibanding Hukum Konstitusi. | AR: قد يكون الدستور أوسع أو أضيق من القانون الدستوري بحسب ما ينص عليه أو يتجاهله من مواضيع."
+              },
+              {
+                "id": "b1_1_2",
+                "branch": "b1",
+                "arTitle": "المبحث الثالث: مصادر القانون الدستوري",
+                "idTitle": "Sumber-sumber Hukum Konstitusi",
+                "arSyarah": "<ul><li><strong>التصنيف العام للمصادر:</strong><ol><li><strong>مصادر مباشرة:</strong> <strong>التشريع</strong> (الوثيقة الدستورية يكتبها مشرع دستوري أو سلطة تأسيسية أصلية أو منشأة) + <strong>العرف الدستوري</strong> (قواعد متوارثة عبر الزمن).</li><li><strong>مصادر غير مباشرة:</strong> <strong>الفقه</strong> (آراء واجتهادات الفقهاء الدستوريين) + <strong>القضاء</strong> (أحكام المحاكم المختصة).</li></ol></li><li><strong>تقسيم الدول من حيث مصادر قواعدها الدستورية (تقسيم نسبي غير مطلق):</strong><ol><li><strong>بلاد الدساتير العرفية:</strong> تستمد قواعدها من (القواعد العرفية + القواعد المدونة في وثائق رسمية كالمنح والاتفاقيات).<ul><li><strong>العرف:</strong> استمرار العمل بقاعدة معينة مع الاعتقاد بالالتزام بها وعدم الخروج عليها. (برز قديماً لعدم شيوع الكتابة).</li><li><strong>أركان العرف:</strong> <strong>الركن المادي</strong> (التكرار؛ وشروطه 4: صدوره من الهيئة الحاكمة، العمومية/القبول، الاستمرار، مضي فترة زمنية) + <strong>الركن المعنوي</strong> (الشعور بالإلزام القانوني مع فرض الجزاء عند المخالفة).</li></ul></li><li><strong>بلاد الدساتير المكتوبة (أول من بدأ بكتابتها: الولايات المتحدة الأمريكية):</strong> تستمد قواعدها من ثلاثة مصادر:<ul><li><strong>الوثيقة الدستورية:</strong> قد تكون واحدة (الدستور) أو متعددة (الدستور، مقدمات الدساتير، إعلانات الحقوق).</li><li><strong>الأنظمة / القوانين الأساسية:</strong> تتناول مواضيع ذات صبغة دستورية وتصدر من السلطة التشريعية/التنظيمية. ويُرجع إليها المشرع لسببين: <strong>(1) الحد من زيادة عدد النصوص الدستورية، (2) سهولة إجراء التعديلات عليها</strong>.</li><li><strong>العرف الدستوري:</strong> يقوم في الدساتير المكتوبة بدور <strong>المفسر</strong> (يفسر قاعدة غامضة)، أو <strong>المكمل</strong> (يكمل قاعدة ناقصة)، أو <strong>المعدل</strong> (وفقاً لنص الكتاب ص 39 عند الحاجة).</li></ul></li><li><strong>مصادر القانون الدستوري ذات المرجعية الدولية:</strong> المعاهدات والمواثيق والقواعد الدولية المؤثرة في النظام الداخلي.</li></ol></li></ul>",
+                "arSummary": "تتوزع مصادر القانون الدستوري بين التشريع والعرف (مباشرة) والفقه والقضاء (غير مباشرة)، مع تكامل المصادر الوطنية والدولية بصورة نسبية.",
+                "idTrans": "<p>Sumber Hukum Konstitusi terdiri dari sumber langsung (Legislasi/Dokumen Konstitusi dan <em>'Urf</em>) serta tidak langsung (Doktrin Ahli dan Putusan Peradilan). Pembagian negara berkonstitusi adat dan tertulis bersifat relatif. Unsur <em>'Urf</em>: Materiil (4 syarat: dari penguasa, umum, berkesinambungan, rentang waktu) dan Moril (rasa mengikat + sanksi). Negara konstitusi tertulis (pertama: AS) bersumber dari Dokumen Konstitusi, UU Dasar/Organik (untuk membatasi panjang UUD dan memudahkan revisi), dan <em>'Urf</em> (penafsir, pelengkap, pengubah), ditambah sumber berrujukan internasional.</p>",
+                "idSyarah": "<p>Saat ujian meminta daftar sumber hukum konstitusi, tuliskan 4 inti ini: <strong>تشريع - عرف دستوري - فقه - قضاء</strong>. Ingat juga 4 syarat <em>Rukn Maddi</em> agar kebiasaan diakui secara hukum.</p>",
+                "examTrap": "ID: Pembagian negara konstitusi adat vs tertulis bersifat relatif (نسبي), tidak ada yang 100% murni adat atau 100% murni tertulis. Catatan koreksi: di buku asli (hal. 39), 'urf mencakup peran mufassir, mukammil, dan mu'addil. | AR: التقسيم بين الدول العرفية والمكتوبة تقسيم (نسبي) غير مطلق، وأول دولة بدأت بكتابة الدساتير المعاصرة هي الولايات المتحدة الأمريكية."
+              }
+            ]
+          },
+          {
+            "id": "b1_2",
+            "branch": "b1",
+            "arTitle": "الفصل الثاني: المقومات القانونية لقيام الدولة الوطنية",
+            "idTitle": "Fashl 2: Syarat Hukum Berdirinya Negara Nasional",
+            "arSyarah": "<p>يعالج هذا الفصل الأسس القانونية لقيام الدولة الوطنية المعاصرة من خلال أربعة مباحث: نظريات نشأة الدولة في القانون الدستوري والقانون الدولي، ومفهوم الدولة وخصائصها، وأركانها الثلاثة (الشعب، الإقليم، الهيئة الحاكمة)، ونظريتي الاعتراف الدولي.</p>",
+            "arSummary": "تقوم الدولة الوطنية على ثلاثة أركان جوهرية (الشعب، الإقليم، الهيئة الحاكمة)، ويكمل الاعتراف الدولي حضورها القانوني على الساحة الدولية.",
+            "idTrans": "<p>Bab ini membahas fondasi hukum berdirinya negara nasional modern: teori asal-usul negara, konsep dan ciri negara modern, tiga rukun utama (rakyat, wilayah, pemerintah), dan pengakuan internasional.</p>",
+            "idSyarah": "<p>Inti Fashl 2 adalah membongkar \"anatomi\" sebuah negara: dari mana ia berasal, apa bedanya dengan sekadar masyarakat, dan syarat wajib agar ia diakui dunia.</p>",
+            "examTrap": "ID: Rukun negara hanya 3 (Rakyat, Wilayah, Pemerintah); Pengakuan Internasional (Al-I'tiraf) bukan rukun keempat. | AR: أركان الدولة ثلاثة فقط، ولا يُعد الاعتراف الدولي ركناً رابعاً عند غالبية الفقهاء.",
+            "children": [
+              {
+                "id": "b1_2_1",
+                "branch": "b1",
+                "arTitle": "المبحث الأول والثاني: نظريات النشأة، القانون الدولي، وتعريف الدولة",
+                "idTitle": "Teori Lahirnya Negara, Hukum Internasional, dan Definisi Negara",
+                "arSyarah": "<ul><li><strong>أولاً: نظريات نشأة الدولة (في القانون الدستوري):</strong><ol><li><strong>نظرية القوة:</strong> رد أصل الدولة إلى القوة والغلبة (ولا تقتصر على القوة المادية/الحروب بل تشمل الفكرية والاقتصادية والسياسية والكارزمية). <em>نقدها:</em> لا تفسر نشأة الدول الحديثة التي استقلت من الاستعمار.</li><li><strong>النظريات الثيوقراطية (الدينية):</strong> مصدر السلطة هو الله، وتتفرع إلى: (الطبيعة الإلهية للحاكم كفرعون) و(التفويض أو الحق الإلهي المباشر وغير المباشر).</li><li><strong>نظرية العقد الاجتماعي:</strong> انتقال الأفراد من الحياة الفطرية إلى الجماعة المنظمة بالتعاقد. <em>نقدها:</em> لا دليل تاريخياً عليها، وتفترض أن الإنسان عاش منعزلاً وهو كائن اجتماعي بطبعه.</li><li><strong>نظرية تطور الأسرة:</strong> تطور الأسرة ← العشيرة ← القبيلة ← الدولة. <em>نقدها:</em> <strong>أضعف النظريات</strong>؛ لأنها تفسر نشأة المجتمعات لا الدول، ولأن سلطة الأب شخصية مرتبطة بوجوده بخلاف سلطة رئيس الدولة المؤسسية.</li><li><strong>نظرية التطور التاريخي (الطبيعي):</strong> نشأت الدولة بتفاعل عوامل متعددة عبر الزمن. <em>(تُعد أقرب النظريات تفسيراً لنشأة الدولة السعودية في مراحلها الثلاث)</em>.</li></ol></li><li><strong>ثانياً: نشأة الدولة وفقاً للقانون الدولي العام (4 صور):</strong><ol><li><strong>النشوء من تلقاء نفسها:</strong> استيطان بشر على إقليم غير تابع لدولة أخرى.</li><li><strong>الانفصال والتفكك:</strong> نتيجة ثورة انفصالية أو حرب أهلية.</li><li><strong>الاندماج:</strong> اتحاد كيانات تذوب شخصياتها لتكوين كيان جديد.</li><li><strong>العمل القانوني:</strong> بموجب معاهدة أو قرار مؤتمر دولي أو منظمة دولية.</li></ol></li><li><strong>ثالثاً: تعريف الدولة العصرية وخصائصها:</strong><ul><li><strong>التعريف:</strong> مجموعة من الأفراد يقيمون بصفة دائمة على جزء معين من الكرة الأرضية محدودة المعالم والحدود، ويخضعون لنفوذ وإمرة هيئة حاكمة ذات سيادة. <em>(برزت الدولة الوطنية في أوروبا بمعاهدة وستفاليا 1648م، وسبقها الإسلام بتأسيس دولة المدينة المنورة)</em>.</li><li><strong>أبرز خصائص الدولة العصرية:</strong> (1) التمتع بالشخصية الاعتبارية/المعنوية المستقلة عن الأشخاص الطبيعيين، (2) السيادة ملك للدولة والهيئة الحاكمة أداة لممارستها، (3) القيام على مبدأ سيادة القانون للجميع حكاماً ومحكومين.</li></ul></li></ul>",
+                "arSummary": "تُعد نظرية التطور التاريخي الأقرب للواقع، وتتميز الدولة العصرية بالشخصية المعنوية والسيادة والخضوع للقانون.",
+                "idTrans": "<p>Lima teori konstitusi: Kekuatan (fisik, ekonomi, politik, karisma; tidak menjelaskan negara merdeka dari kolonial), Teokrasi (sifat ketuhanan / mandat Ilahi), Kontrak Sosial (dikritik karena tak ada bukti sejarah), Evolusi Keluarga (teori terlemah), dan Evolusi Sejarah (paling dekat menjelaskan berdirinya Arab Saudi). Dalam Hukum Internasional ada 4 cara: lahir sendiri, pemisahan, penggabungan, dan tindakan hukum/traktat. Negara modern memiliki 3 ciri: kepribadian hukum mandiri, kedaulatan milik negara, dan supremasi hukum.</p>",
+                "idSyarah": "<p>Hafalkan dua label penting ujian: teori <strong>paling lemah (أضعف النظريات)</strong> = <em>Teori Evolusi Keluarga</em>, sedangkan teori <strong>paling dekat dengan sejarah Arab Saudi</strong> = <em>Teori Evolusi Sejarah (التطور التاريخي)</em>.</p>",
+                "examTrap": "ID: Pada Teori Kekuatan, kekuatan bukan hanya militer, tapi juga ekonomi, pemikiran, politik, dan karisma. | AR: نظرية تطور الأسرة هي (أضعف النظريات)، ونظرية التطور التاريخي هي (الأقرب لتفسير نشأة الدولة السعودية)."
+              },
+              {
+                "id": "b1_2_2",
+                "branch": "b1",
+                "arTitle": "المبحث الثالث والرابع: أركان الدولة والاعتراف الدولي",
+                "idTitle": "Rukun Negara dan Pengakuan Internasional",
+                "arSyarah": "<ul><li><strong>الركن الأول: الشعب (والفرق بينه وبين السكان والأمة):</strong><ul><li><strong>الشعب:</strong> الأفراد الذين يتمتعون بجنسية الدولة ويخضعون لنظامها السياسي (لا يُشترط تجانسهم ولا عدد معين كسويسرا والهند).</li><li><strong>السكان:</strong> جميع المقيمين على إقليم الدولة (مواطنون + أجانب).</li><li><strong>الأمة:</strong> مجموعة بشرية تشترك في الدين واللغة والعرق والتراث، وقد تعيش داخل أو خارج حدود الدولة.</li></ul></li><li><strong>الركن الثاني: الإقليم (لا يُشترط اتصاله ولا مساحة معينة؛ كاليابان وإندونيسيا جزر، وأستراليا قارة، وتركيا قارتين):</strong><ol><li><strong>الإقليم الأرضي:</strong> اليابسة بحدود طبيعية (جبال، أنهار) أو صناعية (أسلاك، علامات).</li><li><strong>الإقليم المائي:</strong> المياه الداخلية (أنهار وبحيرات) + <strong>البحر الإقليمي</strong> (كان سابقاً 3 أميال، والحد الأقصى حالياً <strong>12 ميلاً بحرياً</strong>؛ والميل البحري = <strong>1852 متراً</strong>).</li><li><strong>الإقليم الجوي:</strong> الفضاء الذي يعلو الإقليمين الأرضي والمائي (لا يجوز عبور الطائرات الأجنبية إلا بإذن مسبق).</li></ol></li><li><strong>الركن الثالث: الهيئة الحاكمة (الحكومة):</strong><ul><li>تنظيم سياسي يمارس وظائف الدولة داخلياً وخارجياً عبر السلطات الثلاث (التشريعية، التنفيذية، القضائية)، وخصائصها: فرض الأمن، الاستقلال عن الضغوط، تمثيل الدولة دولياً.</li><li><strong>النتائج المترتبة على الشخصية المعنوية ودوام الدولة (3 نتائج):</strong> (1) بقاء حقوق وواجبات الدولة وإن تغير ممثلوها، (2) بقاء التزاماتها ومعاهداتها وإن تبدل شكلها، (3) استمرار سريان قوانينها ما لم تُلغَ صراحة أو ضمناً.</li></ul></li><li><strong>الاعتراف بالدولة (عمل إرادي إعلاني لا إنشائي):</strong><table><thead><tr><th>النظرية</th><th>المفهوم والأثر القانوني</th></tr></thead><tbody><tr><td><strong>النظرية المنشئة</strong></td><td>توفر الأركان الثلاثة لا يكفي وحده، بل يجب الحصول على اعتراف الجماعة الدولية لاكتساب الشخصية القانونية الدولية.</td></tr><tr><td><strong>النظرية المقررة (الإعلانية)</strong></td><td>تكتسب الدولة شخصيتها الدولية بمجرد اكتمال أركانها الثلاثة، والاعتراف مجرد إقرار وإعلان رسمي لوجودها (وهو رأي الغالبية).</td></tr></tbody></table></li></ul>",
+                "arSummary": "تترابط أركان الشعب والإقليم والهيئة الحاكمة لتكوين الشخصية المعنوية الدائمة للدولة، ويُعد الاعتراف الدولي عملاً إعلانياً مقرراً لوجودها.",
+                "idTrans": "<p>Rukun negara: (1) Rakyat (terikat kewarganegaraan; beda dengan Penduduk yang mencakup orang asing, dan Bangsa yang terikat kesamaan budaya/bahasa lintas batas), (2) Wilayah (darat, air termasuk laut teritorial 12 mil laut / 1 mil = 1.852 m, dan udara), dan (3) Pemerintah (menjalankan 3 kekuasaan; kepribadian hukum membuat hak, perjanjian, dan UU negara tetap berlaku meski penguasa berganti). Pengakuan internasional bersifat deklaratif (mengumumkan) menurut mayoritas, bukan konstitutif (menciptakan).</p>",
+                "idSyarah": "<p>Analogi Pengakuan: Bayi baru lahir. Menurut <strong>Teori Deklaratif (المقررة)</strong>, bayi sudah ada sejak lahir (3 rukun lengkap), akta lahir cuma pengumuman. Menurut <strong>Teori Konstitutif (المنشئة)</strong>, bayi belum ada secara hukum sebelum akta lahir terbit.</p>",
+                "examTrap": "ID: Bedakan الشعب (warga negara), السكان (warga + orang asing), dan الأمة (kesamaan ras/bahasa/agama). Laut teritorial maksimal 12 mil laut (dulu 3 mil). | AR: الاعتراف الدولي عمل إرادي وإعلاني (مقرر) لا إنشائي؛ ولا يُشترط في الشعب التجانس ولا في الإقليم الاتصال الجغرافي."
+              }
+            ]
+          },
+          {
+            "id": "b1_3",
+            "branch": "b1",
+            "arTitle": "الفصل الثالث: أشكال الدول والحكومات",
+            "idTitle": "Fashl 3: Bentuk-bentuk Negara dan Pemerintahan",
+            "arSyarah": "<p>يميز هذا الفصل بين مفهوم <strong>أشكال الدول</strong> (حسب وحدة السيادة أو توزيعها بين موحدة ومركبة) ومفهوم <strong>أشكال الحكومات</strong> (حسب اختيار الرئيس ومصدر السيادة والخضوع للقانون)، مؤكداً أن الدولة أوسع وأكثر ديمومة من الحكومة التي تُعد جزءاً منها وقابلة للتغيير.</p>",
+            "arSummary": "تتنوع الدول بين موحدة ومركبة بحسب توزيع السيادة، بينما تتعدد أشكال الحكومات وفق معايير اختيار القيادة ومصدر السيادة وسيادة القانون.",
+            "idTrans": "<p>Bab ini membedakan bentuk negara (kesatuan vs serikat) dan bentuk pemerintahan (berdasarkan pemilihan kepala negara, sumber kedaulatan, dan kepatuhan pada hukum). Negara lebih luas dan permanen daripada pemerintah.</p>",
+            "idSyarah": "<p><strong>Bentuk Negara</strong> = bagaimana kedaulatan wilayah disusun. <strong>Bentuk Pemerintahan</strong> = siapa yang memimpin dan bagaimana cara ia berkuasa.</p>",
+            "examTrap": "ID: Negara (Ad-Daulah) permanen, sedangkan Pemerintah (Al-Hukumah) adalah bagian dari negara yang bisa berganti. | AR: الدولة كيان أكثر ديمومة واستقراراً، أما الحكومة فجزء منها تتعرض للتعديل والتغيير.",
+            "children": [
+              {
+                "id": "b1_3_1",
+                "branch": "b1",
+                "arTitle": "المبحث الأول والثاني: أشكال الدول (الموحدة والمركبة)",
+                "idTitle": "Bentuk Negara (Kesatuan dan Serikat)",
+                "arSyarah": "<ul><li><strong>أولاً: الدولة الموحدة (البسيطة):</strong> السيادة فيها موحدة (حكومة مركزية، سلطة تشريعية واحدة، دستور وقوانين موحدة)، وهي <strong>الأكثر انتشاراً في العالم</strong>.<ul><li><em>تنبيه مهم:</em> تطبيق <strong>اللامركزية الإدارية</strong> لا يمس وحدة الدولة السياسية ولا يحولها إلى دولة مركبة، لأنه يتعلق بالوظيفة الإدارية فقط.</li></ul></li><li><strong>ثانياً: الدولة المركبة (الاتحادات الأربعة):</strong> تدخل الدول في اتحادات لمواجهة خطر خارجي، أو للتنمية الاقتصادية، أو للاستفادة من الخبرات، أو لوجود خصائص مشتركة.<table><thead><tr><th>نوع الاتحاد</th><th>المفهوم والسمة المميزة</th><th>الآثار القانونية (السيادة والحرب والجنسية)</th><th>أمثلة تاريخية/معاصرة</th></tr></thead><tbody><tr><td><strong>الاتحاد الشخصي</strong> <em>(أضعف الاتحادات)</em></td><td>اجتماع دولتين فأكثر تحت ملك/رئيس واحد فقط؛ ينهار بغيابه (اتحاد سياسي عارض).</td><td>تحتفظ كل دولة بشخصيتها الدولية؛ رعاياها أجانب لبعضهم؛ الحرب بينها <strong>دولية</strong>؛ للرئيس دور مزدوج.</td><td>إنجلترا وهانوفر، هولندا ولوكسمبورغ، ليتوانيا وبولندا (1385–1569م).</td></tr><tr><td><strong>الاتحاد الحقيقي (الفعلي)</strong></td><td>اتحاد دائم تحت رئيس وحكومة واحدة في الشؤون الخارجية، مع استقلال الدساتير الداخلية.</td><td>قيام شخصية دولية جديدة؛ توحيد التمثيل الدبلوماسي؛ الحرب بين الأعضاء <strong>أهلية</strong> ومع أجنبي تشمل الجميع.</td><td>السويد والنرويج، النمسا والمجر.</td></tr><tr><td><strong>الاتحاد التعاهدي (الكونفدرالي)</strong></td><td>معاهدة بين دول ذات سيادة في ظل هيئة مشتركة؛ سمته المميزة <strong>حق الانفصال</strong> متى شاءت.</td><td><strong>لا تنشأ دولة جديدة</strong>؛ تحتفظ كل دولة بشخصيتها؛ رعاياها أجانب؛ الحرب بين الأعضاء <strong>دولية</strong>.</td><td>جامعة الدول العربية، الاتحاد الأمريكي الأوّلي.</td></tr><tr><td><strong>الاتحاد المركزي (الفيدرالي)</strong> <em>(أقوى الاتحادات)</em></td><td>اندماج دائم على أساس <strong>دستوري</strong> تذوب فيه الدول لتنشئ دولة اتحادية جديدة واحدة.</td><td>تفقد الأعضاء شخصيتها الدولية وتنشأ دولة جديدة؛ <strong>جنسية اتحادية واحدة</strong>؛ الحرب بين الأعضاء <strong>أهلية</strong>.</td><td>الولايات المتحدة، الإمارات، سويسرا، ألمانيا.</td></tr></tbody></table></li></ul>",
+                "arSummary": "تتميز الدولة الموحدة بوحدة الدستور والسيادة (مع إمكانية اللامركزية الإدارية)، وتتدرج الاتحادات من الأضعف (الشخصي) إلى الأقوى (الفيدرالي).",
+                "idTrans": "<p>Negara Kesatuan memiliki satu konstitusi dan kedaulatan terpusat (paling umum di dunia; desentralisasi administratif tidak merusak kesatuan politik). Negara Serikat memiliki 4 bentuk: Personal (terlemah, perang antar anggota = internasional), Riil (luar negeri bersatu, perang = sipil), Konfederasi (berdasarkan traktat, punya hak memisahkan diri, tidak lahir negara baru, perang = internasional), dan Federal (terkuat, berdasarkan konstitusi, lahir negara baru, satu kewarganegaraan, perang = sipil).</p>",
+                "idSyarah": "<p>Trik cepat membedakan perang antar anggota: jika <strong>tidak</strong> melebur jadi satu negara baru (<strong>Personal &amp; Konfederasi</strong>), perang antar anggota = <strong>حرب دولية (Perang Internasional)</strong>. Jika sudah jadi satu entitas internasional (<strong>Riil &amp; Federal</strong>), perang antar anggota = <strong>حرب أهلية (Perang Sipil)</strong>.</p>",
+                "examTrap": "ID: اللامركزية الإدارية (desentralisasi administratif) tetap termasuk Negara Kesatuan, bukan Federal! Terlemah = الاتحاد الشخصي; Terkuat = الاتحاد المركزي (الفيدرالي). | AR: اللامركزية الإدارية لا تمس وحدة الدولة السياسية؛ وأضعف الاتحادات هو (الشخصي) وأقواها هو (الفيدرالي)، والسمة المميزة للتعاهدي هي (حق الانفصال)."
+              },
+              {
+                "id": "b1_3_2",
+                "branch": "b1",
+                "arTitle": "المبحث الثالث: أشكال تصنيف الحكومات",
+                "idTitle": "Klasifikasi Bentuk Pemerintahan",
+                "arSyarah": "<ul><li><strong>تعريف الحكومة (في القانون الدستوري):</strong><ul><li><strong>بالمفهوم الضيق:</strong> السلطة التنفيذية وحدها (رئيس الدولة والوزراء ومساعدوهم).</li><li><strong>بالمفهوم الأوسع:</strong> نظام الحكم والسلطات العامة الثلاث (التشريعية والتنفيذية والقضائية).</li></ul></li><li><strong>معايير تصنيف الحكومات الثلاثة:</strong><ol><li><strong>من حيث طريقة اختيار رئيس الدولة:</strong><ul><li><strong>الحكومة الملكية:</strong> يتولى الرئاسة بالوراثة مدى الحياة وفق دستور الدولة.</li><li><strong>الحكومة الجمهورية:</strong> يتولاها بالانتخاب لمدة محددة عبر 3 أساليب: (أ) انتخاب الشعب مباشرة أو على درجتين، (ب) انتخاب البرلمان، (ج) اشتراك الشعب والبرلمان معاً.</li></ul></li><li><strong>من حيث مصدر السيادة أو السلطة:</strong><ul><li><strong>الحكومة الفردية:</strong> تتركز السلطة بيد شخص واحد (استبدادي/ديكتاتوري).</li><li><strong>حكومة الأقلية:</strong> تتولاها فئة قليلة؛ تُسمى <strong>أوليجارشية</strong> (طبقة الأغنياء) أو <strong>أرستقراطية</strong> (مركز اجتماعي/علمي/عرقي).</li><li><strong>الحكومة الديمقراطية:</strong> الوصول للسلطة بانتخابات حرة نزيهة، وتُمارس بثلاث صور: <strong>مباشرة</strong> (كالمدن اليونانية)، <strong>نيابية</strong> (الأكثر انتشاراً)، <strong>مختلطة</strong> (كالكانتونات السويسرية).</li></ul></li><li><strong>من حيث خضوعها للقانون:</strong><ul><li><strong>الحكومة الاستبدادية:</strong> تستمد سلطتها من شخص أو حزب بدعم الجيش والأمن دون تقيد بالقانون.</li><li><strong>الحكومة القانونية (الدستورية):</strong> تلتزم بحكم القانون في جميع الظروف والأحوال.</li></ul></li></ol></li></ul>",
+                "arSummary": "تتحدد هوية الحكومة من خلال ثلاث زوايا: آلية تولي الرئاسة (ملكية/جمهورية)، ومصدر السيادة (فردية/أقلية/ديمقراطية)، ومدى الالتزام بالقانون (استبدادية/قانونية).",
+                "idTrans": "<p>Pemerintah dalam arti sempit berarti Eksekutif saja, sedangkan dalam arti luas berarti ketiga kekuasaan negara. Klasifikasi pemerintahan: (1) Cara pilih pemimpin: Monarki (waris) vs Republik (pemilu via rakyat, parlemen, atau keduanya); (2) Sumber kedaulatan: Otokrasi (1 orang), Oligarki/Aristokrasi (minoritas), Demokrasi (langsung, perwakilan, campuran); (3) Kepatuhan hukum: Otoriter vs Konstitusional/Hukum.</p>",
+                "idSyarah": "<p>Perhatikan detail kecil di buku (hal. 83): <strong>الأوليجارشية (Oligarki)</strong> = minoritas dari kelas kaya, sedangkan <strong>الأرستقراطية (Aristokrasi)</strong> = minoritas dari status sosial/ilmu/keturunan.</p>",
+                "examTrap": "ID: Jangan tertukar antara makna sempit pemerintah (Eksekutif saja) dan makna luas (3 kekuasaan). Demokrasi paling populer saat ini adalah الديمقراطية النيابية (perwakilan). | AR: الحكومة بالمفهوم الضيق تعني (السلطة التنفيذية وحدها)، وبالمفهوم الواسع تعني (السلطات الثلاث)."
+              }
+            ]
+          },
+          {
+            "id": "b1_4",
+            "branch": "b1",
+            "arTitle": "الفصل الرابع: الأنظمة السياسية المعاصرة",
+            "idTitle": "Fashl 4: Sistem-sistem Politik Kontemporer",
+            "arSyarah": "<p>يدرس هذا الفصل المعيار الأبرز للتمييز بين الأنظمة السياسية المعاصرة، وهو طبيعة العلاقة بين السلطتين التشريعية والتنفيذية، والتي تفرز أربعة نماذج رئيسة: البرلماني، المجلسي، الرئاسي، والمختلط.</p>",
+            "arSummary": "تتصنف الأنظمة السياسية المعاصرة بحسب درجة الفصل والتعاون بين السلطتين التنفيذية والتشريعية.",
+            "idTrans": "<p>Bab ini mengkaji tolok ukur utama pembeda sistem politik kontemporer, yaitu pola hubungan Eksekutif dan Legislatif yang melahirkan empat model: Parlementer, Majelis, Presidensial, dan Campuran.</p>",
+            "idSyarah": "<p>Kunci bab ini: lihat apakah Eksekutif dan Legislatif saling menjatuhkan (Parlementer), saling mandiri kaku (Presidensial), didominasi Parlemen (Majelis), atau gabungan (Campuran).</p>",
+            "examTrap": "ID: Pemisahan kekuasaan yang mutlak mustahil diterapkan di dunia nyata, sehingga selalu dibarengi prinsip kerja sama (التعاون). | AR: الفصل المطلق بين السلطات متعذر عملياً، ولذلك يُطبق الفصل النسبي المصحوب بمبدأ التعاون.",
+            "children": [
+              {
+                "id": "b1_4_1",
+                "branch": "b1",
+                "arTitle": "المبحث الأول والثاني: النظام السياسي والعلاقة بين السلطات",
+                "idTitle": "Sistem Politik dan Hubungan antar Kekuasaan",
+                "arSyarah": "<ul><li><strong>مفهوم النظام السياسي:</strong><ul><li><strong>بالمفهوم الضيق:</strong> نظام الحكم في دولة معينة.</li><li><strong>بالمفهوم الأوسع:</strong> يشمل الموضوعات الدستورية وكل ما يتعلق بالفلسفة الاقتصادية والسياسية والاجتماعية والثقافية وقوى المجتمع المدني (الأحزاب والنقابات).</li></ul></li><li><strong>مبدأ الفصل بين السلطات (جون لوك ومونتسكيو):</strong> عدم تركيز السلطة في هيئة واحدة؛ ويتمحور أساساً بين <strong>التشريعية والتنفيذية دون القضائية</strong> لسببين:<ol><li>التداخل الوظيفي بين التشريعية والتنفيذية وإمكانية تدخل إحداهما في الأخرى.</li><li>اتفاق كل الأنظمة مبدئياً على استقلال السلطة القضائية ضماناً لحيادها ونزاهتها.</li></ol></li><li><strong>مبدأ التعاون بين السلطات:</strong> برز بعد ثبوت استحالة الفصل التام عملياً (كما في التجربتين الفرنسية والأمريكية). <em>أمثلة العلاقة:</em> التشريعية تسن القوانين والقضائية تبطل المخالف للدستور؛ التنفيذية تعيّن في غالبية الوظائف القضائية وتنفذ الأحكام، والقضائية تراقب التنفيذية بسلطة الجزاءات.</li></ul>",
+                "arSummary": "يقوم النظام السياسي الحديث على فصل نسبي وتعاون متبادل بين السلطات مع إجماع على استقلال القضاء.",
+                "idTrans": "<p>Sistem politik arti sempit = sistem pemerintahan; arti luas = mencakup filosofi ekonomi, sosial, budaya, dan masyarakat sipil. Prinsip pemisahan kekuasaan (Locke &amp; Montesquieu) berfokus pada Legislatif dan Eksekutif karena keduanya tumpang tindih fungsi, sedangkan independensi Yudikatif sudah disepakati semua sistem. Prinsip kerja sama muncul karena pemisahan mutlak mustahil di praktik.</p>",
+                "idSyarah": "<p>Ingat 2 alasan mengapa <em>Fashl bayna as-Suluthat</em> fokus pada Legislatif &amp; Eksekutif saja: (1) fungsi keduanya sering bersinggungan, (2) Yudikatif sudah otomatis harus independen.</p>",
+                "examTrap": "ID: Contoh relasi antar kekuasaan di atas sering keluar sebagai soal \"Berikan contoh (اذكر مثالاً)\". | AR: أسباب تمحور الفصل بين التشريعية والتنفيذية دون القضائية: (التداخل الوظيفي) و(الاتفاق على استقلال القضاء)."
+              },
+              {
+                "id": "b1_4_2",
+                "branch": "b1",
+                "arTitle": "المبحث الثالث إلى السادس: أنواع الأنظمة السياسية المعاصرة",
+                "idTitle": "Jenis-jenis Sistem Politik Kontemporer",
+                "arSyarah": "<table><thead><tr><th>النظام السياسي</th><th>المنشأ / المثال</th><th>الخصائص والملامح الأساسية</th></tr></thead><tbody><tr><td><strong>النظام البرلماني</strong></td><td><strong>بريطانيا</strong> (المنشأ الأصلي)</td><td>فصل <strong>مرن</strong> مع تعاون وتوازن: <strong>(1) ثنائية السلطة التنفيذية</strong> (رئيس دولة يسود ولا يحكم + رئيس وزراء يحكم فعلياً)، <strong>(2) المسؤولية الوزارية</strong> الجماعية والفردية أمام البرلمان. <em>(أدوات الرقابة: السؤال، الاستجواب، طرح وسحب الثقة؛ وفي المقابل تملك الحكومة حق حل البرلمان)</em>.</td></tr><tr><td><strong>النظام المجلسي (حكومة الجمعية)</strong></td><td><strong>سويسرا</strong> (الجمعية الاتحادية الفيدرالية)</td><td><strong>(1) تركيز السلطة بيد البرلمان</strong>، <strong>(2) الدمج بين التشريعية والتنفيذية</strong> (الحكومة/المجلس الاتحادي الفيدرالي مجرد أداة منفذة). <em>عيبه:</em> إضعاف السلطة التنفيذية وعجزها عن مواجهة المخاطر.</td></tr><tr><td><strong>النظام الرئاسي</strong></td><td><strong>الولايات المتحدة الأمريكية</strong></td><td>فصل <strong>صلب/شبه تام</strong> (استقلال عضوي ووظيفي): <strong>(1) انتخاب الرئيس من الشعب</strong>، <strong>(2) استئثار الرئيس بالسلطة التنفيذية</strong>، <strong>(3) عدم الجمع بين عضوية الحكومة والبرلمان</strong>، <strong>(4) مساءلة الكونجرس للوزراء لا تؤدي لسحب الثقة ولا يملك الرئيس حل الكونجرس</strong>، <strong>(5) مبدأ المراقبة والتوازن</strong>. <em>(الهيكل الأمريكي: الكونجرس [النواب + الشيوخ]، الرئيس، المحكمة الاتحادية العليا)</em>.</td></tr><tr><td><strong>النظام المختلط (شبه الرئاسي)</strong></td><td>فرنسا وغيرها (لا قواعد ثابتة موحدة)</td><td>يقتبس من النظامين: <strong>(1) ثنائية السلطة التنفيذية</strong> (رئيس دولة منتخب + رئيس حكومة)، <strong>(2) مسؤولية الوزارة سياسياً أمام البرلمان</strong>.</td></tr></tbody></table>",
+                "arSummary": "يمتاز البرلماني بالفصل المرن وثنائية التنفيذية، والرئاسي بالفصل الصلب واستئثار الرئيس، والمجلسي بهيمنة البرلمان، والمختلط بالجمع بينها.",
+                "idTrans": "<p>Parlementer (Inggris): pemisahan lentur, eksekutif ganda (kepala negara simbolik + PM), tanggung jawab kabinet ke parlemen (hak tanya, interpelasi, mosi tidak percaya, dan hak bubarkan parlemen). Majelis (Swiss): parlemen mendominasi legislatif dan eksekutif (kelemahan: eksekutif lemah). Presidensial (AS): pemisahan kaku/independen secara organik &amp; fungsional, presiden dipilih rakyat, tidak ada mosi tidak percaya atau pembubaran parlemen. Campuran: menggabungkan presiden kuat + PM bertanggung jawab ke parlemen.</p>",
+                "idSyarah": "<p><strong>Koreksi penting dari PDF:</strong> Tabel di halaman 19 PDF sebelumnya terbalik kolomnya! Di tabel di atas sudah diperbaiki 100% sesuai buku: <strong>الثنائية والمسؤولية الوزارية</strong> milik <em>Parlementer</em>, sedangkan <strong>الفصل شبه التام واستئثار الرئيس</strong> milik <em>Presidensial</em>.</p>",
+                "examTrap": "ID: Di Sistem Presidensial, Kongres boleh memanggil/menanyai eksekutif, tetapi tidak bisa mengajukan mosi tidak percaya (سحب الثقة), dan Presiden tidak bisa membubarkan Kongres. | AR: في النظام الرئاسي لا تؤدي المساءلة إلى سحب الثقة ولا يملك الرئيس حل البرلمان؛ بينما في البرلماني (رئيس الدولة يسود ولا يحكم)."
+              }
+            ]
+          },
+          {
+            "id": "b1_5",
+            "branch": "b1",
+            "arTitle": "الفصل الخامس: الدستور",
+            "idTitle": "Fashl 5: Konstitusi",
+            "arSyarah": "<p>يتناول هذا الفصل الدستور بوصفه القانون الأعلى في الدولة من خلال ثلاثة مباحث: تعريفه ومفهومه (المادي والشكلي)، وأنواعه (عرفي/مكتوب، مرن/جامد) وطرق وضعه وتعديله، ومبدأ الرقابة على دستورية القوانين.</p>",
+            "arSummary": "الدستور هو الوثيقة القانونية الأسمى في الدولة، وتكفل الرقابة على دستورية القوانين عدم مخالفة أي تشريع عادي لأحكامه.",
+            "idTrans": "<p>Bab ini membahas Konstitusi sebagai hukum tertinggi negara: definisi (materiil dan formil), jenis-jenisnya (adat/tertulis, fleksibel/kaku), cara pembuatan dan amandemen, serta pengawasan konstitusionalitas undang-undang.</p>",
+            "idSyarah": "<p>Fashl 5 adalah puncak Bab 1. Poin yang paling sering muncul di ujian adalah <em>Piagam Madinah</em>, perbandingan <em>Konstitusi Adat vs Tertulis</em>, 4 cara pembuatan konstitusi, dan perbedaan <em>Pengawasan Politik vs Yudikatif</em>.</p>",
+            "examTrap": "ID: Hafalkan asal kata Dustur (Persia), jumlah pasal Piagam Madinah (47 pasal), dan perbedaan 2 jenis pengawasan yudikatif. | AR: وثيقة المدينة (47 بنداً) هي أول عقد دستوري مكتوب في التاريخ سبق الثورتين الأمريكية والفرنسية بعشرة قرون.",
+            "children": [
+              {
+                "id": "b1_5_1",
+                "branch": "b1",
+                "arTitle": "المبحث الأول والثاني: تعريف الدستور، أنواعه، ووثيقة المدينة",
+                "idTitle": "Definisi Konstitusi, Jenisnya, dan Piagam Madinah",
+                "arSyarah": "<ul><li><strong>أصل المصطلح وتعريفه:</strong> مصطلح (دستور) <strong>فارسي الأصل</strong> نُقل للعربية عبر التركية بمعنى (الدفتر أو السجل الذي تُجمع فيه قوانين الملك).<ul><li><strong>المعنى المادي (الموضوعي):</strong> جميع الموضوعات ذات الطابع الدستوري المتفق عليها (كشكل الدولة والسلطات والحقوق) حتى لو لم ترد في وثيقة الدستور (مثل نظام هيئة البيعة؛ وتُترك خارج الدستور لتجنب إطالته ولسهولة تعديلها).</li><li><strong>المعنى الرسمي (الشكلي):</strong> القواعد الصادرة في وثيقة دستورية من السلطة المختصة، وقد تضم مواضيع ليست دستورية أصلاً (كالاقتصاد والتعليم) لتكتسب <strong>الحصانة الدستورية</strong> والثبات.</li><li><strong>الوظائف الأساسية للدستور (4):</strong> تحديد الإطار العام للدولة، تحديد اختصاص السلطات، تأطير العلاقة بين الحاكم والمحكوم، تشخيص الفلسفة السياسية والاقتصادية والاجتماعية.</li></ul></li><li><strong>وثيقة المدينة:</strong> وضعها الرسول ﷺ بعد الهجرة، وتُعد <strong>أول عقد اجتماعي ودستوري مكتوب في التاريخ</strong> صيغ في شكل بنود (<strong>47 بنداً</strong>)، سبق الدساتير الأمريكية والفرنسية بعشرة قرون.</li><li><strong>المقارنة بين الدستور العرفي والدستور المكتوب (من حيث المصدر):</strong><table><thead><tr><th>وجه المقارنة</th><th>الدستور العرفي (مثاله: بريطانيا)</th><th>الدستور المكتوب (مثاله: أمريكا)</th></tr></thead><tbody><tr><td><strong>التعريف</strong></td><td>استندت أحكامه إلى العرف المستقر طويلاً فاكتسب قوة القانون.</td><td>صدرت أحكامه في نصوص تشريعية في وثيقة واحدة أو عدة وثائق.</td></tr><tr><td><strong>المزايا</strong></td><td>سهولة التعديل والإضافة؛ مسايرة التطورات المتجددة.</td><td>الدقة والوضوح؛ مواكبة الظروف الطارئة؛ ضرورة للدول الفيدرالية والدول حديثة النشأة.</td></tr><tr><td><strong>العيوب</strong></td><td><strong>لا يضع قيوداً على السلطة التشريعية</strong> التي تسن التشريعات بلا قيود.</td><td>تجميد الحياة الدستورية؛ الإغراق في التفاصيل؛ التأثر بعوامل وقتية وعارضة.</td></tr></tbody></table></li></ul>",
+                "arSummary": "يتحدد الدستور بمعنيين (مادي وشكلي)، وتُعد وثيقة المدينة أول دستور مكتوب في التاريخ، ولكل من الدستور العرفي والمكتوب مزايا وعيوب.",
+                "idTrans": "<p>Kata <em>Dustur</em> berasal dari Persia (buku catatan hukum raja). Makna Materiil mencakup semua materi konstitusional (meski di luar UUD, seperti <em>Hay'at al-Bai'ah</em> agar mudah diubah); Makna Formil mencakup semua yang tertulis di UUD (termasuk ekonomi/pendidikan agar mendapat imunitas konstitusi). Piagam Madinah (47 pasal) adalah konstitusi tertulis pertama di dunia. Konstitusi Adat (Inggris) mudah diubah namun tidak membatasi legislatif; Konstitusi Tertulis (AS) jelas dan wajib bagi negara federal/baru, namun cenderung kaku.</p>",
+                "idSyarah": "<p>Ingat alasan 2 pertanyaan \"Mengapa\" (<em>علل</em>) yang sering muncul di ujian: (1) Mengapa hal konstitusional ditaruh di luar UUD? Agar UUD tidak kepanjangan &amp; mudah diubah. (2) Mengapa hal non-konstitusional dimasukkan ke UUD? Agar mendapat <strong>الحصانة الدستورية</strong> (kekebalan konstitusional).</p>",
+                "examTrap": "ID: Kelemahan utama Konstitusi Adat (sangat sering keluar di ujian): لا يضع قيوداً على السلطة التشريعية (tidak membatasi kekuasaan legislatif). | AR: مزايا وعيوب الدستور العرفي موضع سؤال متكرر جداً في الاختبارات، وكذلك عدد بنود وثيقة المدينة (47 بنداً)."
+              },
+              {
+                "id": "b1_5_2",
+                "branch": "b1",
+                "arTitle": "المبحث الثالث: طرق وضع الدساتير، تعديلها، والرقابة الدستورية",
+                "idTitle": "Cara Pembuatan, Amandemen, dan Pengawasan Konstitusi",
+                "arSyarah": "<ul><li><strong>أساليب وضع الدساتير المكتوبة (4 طرق):</strong><ol><li><strong>طريقة المنحة:</strong> يمنح الحاكم شعبه دستوراً بإرادته المنفردة (ولا يجوز له استرداده أو إلغاؤه منفرداً بعد صدوره). <em>أمثلتها:</em> النظام الأساسي للحكم السعودي (1992م)، الأردن (1928م)، الحبشة (1955م).</li><li><strong>طريقة العقد:</strong> اتفاق بتوافق إرادتي الحاكم والمحكومين. <em>أمثلتها:</em> العهد الكبير <em>Magna Carta</em> (1215م)، إعلان الحقوق (1688م)، الكويت (1962م).</li><li><strong>طريقة الجمعية التأسيسية:</strong> انتخاب هيئة خاصة لصياغة الدستور (<strong>الأكثر انتشاراً حالياً</strong>؛ بدأت بأمريكا 1776م و1787م).</li><li><strong>طريقة الاستفتاء الشعبي:</strong> صياغة مسودة الدستور ثم طرحها للتصويت العام من الشعب (مثل فرنسا 1946م ومصر 1956م).</li></ol></li><li><strong>من حيث التعديل:</strong> <strong>الدستور المرن</strong> (يُعدل بإجراءات القوانين العادية كالدساتير العرفية) مقابل <strong>الدستور الجامد</strong> (يتطلب إجراءات أصعب كجمعية تأسيسية، أغلبية مطلقة، استفتاء، أو أغلبية خاصة؛ والجمود صفة ملازمة للدساتير المكتوبة).</li><li><strong>الرقابة على دستورية القوانين:</strong> التأكد من عدم تعارض قانون عادي مع الدستور، ولها نوعان:<ol><li><strong>الرقابة السياسية (الوقائية):</strong> تتولاها هيئة سياسية <strong>قبل صدور القانون</strong> (مثل المجلس الدستوري الفرنسي: الرؤساء السابقون + 9 أعضاء لمدة 9 سنوات غير قابلة للتجديد، يتجدد ثلثهم كل 3 سنوات).</li><li><strong>الرقابة القضائية (اللاحقة):</strong> تتولاها المحاكم <strong>بعد صدور القانون</strong>، ولها أسلوبان:<table><thead><tr><th>وجه المقارنة</th><th>أسلوب الدعوى الأصلية (رقابة الإلغاء)</th><th>أسلوب الدفع الفرعي (رقابة الامتناع)</th></tr></thead><tbody><tr><td><strong>المفهوم والصفة</strong></td><td>يطعن المتضرر <strong>مباشرة</strong> أمام المحكمة المختصة دون انتظار تطبيقه عليه (<strong>صفة هجومية</strong>).</td><td>ينتظر المتضرر حتى يُطبق القانون عليه في قضية، فيدفع بعدم دستوريته (<strong>صفة دفاعية</strong>).</td></tr><tr><td><strong>الأثر القانوني</strong></td><td>يصدر القاضي حكماً <strong>بإلغاء القانون</strong> فيصبح باطلاً ولا يُطبق مستقبلاً.</td><td><strong>يمتنع</strong> القاضي عن تطبيقه في النزاع الحالي فقط، ويبقى القانون سارياً في النزاعات الأخرى.</td></tr><tr><td><strong>حجية الحكم</strong></td><td><strong>حجية عامة ومطلقة</strong> (تسري على الجميع).</td><td><strong>حجية نسبية</strong> (تقتصر على أطراف النزاع).</td></tr></tbody></table></li></ol></li></ul>",
+                "arSummary": "تتدرج طرق وضع الدساتير نحو المشاركة الشعبية، وتضمن الرقابة السياسية (الوقائية) والقضائية (اللاحقة) سمو الدستور على القوانين العادية.",
+                "idTrans": "<p>Empat cara pembuatan konstitusi: Hibah/Pemberian (contoh: Saudi 1992), Kontrak (contoh: Magna Carta 1215, Kuwait 1962), Dewan Konstituante (paling populer), dan Referendum Rakyat. Konstitusi Fleksibel diubah seperti UU biasa, sedangkan Kaku butuh prosedur khusus. Pengawasan konstitusi: Politik/Preventif (sebelum UU terbit, contoh: Prancis) dan Yudikatif/Represif (setelah UU terbit), terbagi menjadi Gugatan Langsung/Pembatalan (ofensif, UU batal mutlak bagi semua) dan Eksepsi/Penolakan (defensif, hakim tidak menerapkan pada kasus itu saja, mengikat relatif).</p>",
+                "idSyarah": "<p><strong>Koreksi penting dari PDF:</strong> Tabel di halaman 24 PDF sebelumnya terbalik kolomnya! Di tabel di atas sudah diperbaiki: <strong>الدعوى الأصلية</strong> = ofensif, membatalkan UU secara mutlak (<em>حجية عامة</em>); <strong>الدفع الفرعي</strong> = defensif, sekadar tidak menerapkan pada kasus itu (<em>حجية نسبية</em>).</p>",
+                "examTrap": "ID: Pengawasan Politik = الرقابة الوقائية (sebelum UU terbit). Pengawasan Yudikatif = الرقابة اللاحقة (setelah UU terbit). | AR: الرقابة السياسية (وقائية قبل الصدور)، والقضائية (لاحقة بعد الصدور) وتنقسم إلى إلغاء (حجية مطلقة) وامتناع (حجية نسبية)."
+              }
+            ]
+          }
+        ]
       },
-
-      // ==================== BRANCH 1: BAB 1 ====================
       {
-        id: 'b1',
-        branch: 'b1',
-        arTitle: 'الباب الأول: المبادئ العامة للقانون الدستوري والنظم السياسية',
-        idTitle: 'Bab 1: Prinsip Umum Hukum Konstitusi dan Sistem Politik',
-        arSyarah: `
-          <p>يمثل الباب الأول المدخل النظري والتأسيسي لفهم القانون الدستوري والنظم السياسية بوجه عام، ويتكون من خمسة فصول رئيسة:</p>
-          <ul>
-            <li><strong>الفصل الأول:</strong> القانون الدستوري (النشأة، المفهوم، المصادر).</li>
-            <li><strong>الفصل الثاني:</strong> المقومات القانونية لقيام الدولة الوطنية.</li>
-            <li><strong>الفصل الثالث:</strong> أشكال الدول والحكومات.</li>
-            <li><strong>الفصل الرابع:</strong> الأنظمة السياسية المعاصرة.</li>
-            <li><strong>الفصل الخامس:</strong> الدستور والرقابة على دستورية القوانين.</li>
-          </ul>
-        `,
-        arSummary:
-          'يضع الباب الأول القواعد والمفاهيم الدستورية العامة التي تُبنى عليها دراسة النظام السياسي والدستوري لأي دولة معاصرة.',
-        idTrans: `
-          <p>Bab Pertama merupakan pengantar teoritis dan fondasi untuk memahami Hukum Konstitusi dan Sistem Politik secara umum, yang terdiri dari lima <em>fashl</em> utama: Hukum Konstitusi, Syarat Hukum Berdirinya Negara Nasional, Bentuk Negara dan Pemerintahan, Sistem Politik Kontemporer, serta Konstitusi.</p>
-        `,
-        idSyarah: `
-          <p>Anggap Bab 1 ini sebagai "kamus dan teori dasar" ilmu tata negara dunia. Memahami istilah di Bab 1 (seperti negara kesatuan vs federal, sistem parlementer vs presidensial, hingga arti konstitusi) akan sangat memudahkan kita saat masuk ke Bab 2 yang membahas penerapan spesifiknya di Kerajaan Arab Saudi.</p>
-        `,
-        examTrap:
-          'ID: Seluruh isi Bab 1 (Fashl 1 sampai Fashl 5) masuk dalam materi ujian tanpa ada bagian yang dihapus. | AR: جميع فصول الباب الأول (من الفصل الأول إلى الخامس) مقررة بالكامل ولا يوجد فيها أي حذف.',
-        children: [
+        "id": "b2",
+        "branch": "b2",
+        "arTitle": "الباب الثاني: بناء الدولة العربية السعودية ونظامها السياسي والدستوري",
+        "idTitle": "Bab 2: Pembangunan Negara Arab Saudi serta Sistem Politik dan Konstitusinya",
+        "arSyarah": "<p>ينقل هذا الباب المبادئ النظرية من الباب الأول إلى الواقع الدستوري للمملكة العربية السعودية، ويشمل المقرر منه ثلاثة فصول رئيسة:</p>\n<ul><li><strong>الفصل السابع:</strong> القانون الدستوري السعودي (النشأة والمصادر).</li><li><strong>الفصل الثامن:</strong> المقومات القانونية (الدستورية) لقيام المملكة العربية السعودية.</li><li><strong>الفصل التاسع:</strong> النظام الأساسي للحكم (ابتداءً من المبحث الثاني: السمات العامة).</li></ul>",
+        "arSummary": "يبرز الباب الثاني خصوصية النظام الدستوري السعودي القائم على الجمع بين الأصالة الإسلامية (مرجعية الشريعة) والمعاصرة المؤسسية.",
+        "idTrans": "<p>Bab Kedua menerapkan teori Bab 1 pada realitas ketatanegaraan Arab Saudi melalui tiga fashl yang masuk silabus: Hukum Konstitusi Saudi (Fashl 7), Syarat Hukum Berdirinya Kerajaan (Fashl 8), dan Sistem Dasar Pemerintahan (Fashl 9 mulai Mabhast 2).</p>",
+        "idSyarah": "<p>Bab 2 adalah inti mata kuliah ini. Di sinilah kita melihat bagaimana Arab Saudi memadukan Syariat Islam, tradisi lokal, dan institusi modern.</p>",
+        "examTrap": "ID: Bab ini berfokus pada Fashl 7, Fashl 8, dan Fashl 9 (mulai dari السمات العامة). | AR: يتركز المقرر في هذا الباب على الفصول السابع والثامن والتاسع (من المبحث الثاني).",
+        "children": [
           {
-            id: 'b1_1',
-            branch: 'b1',
-            arTitle: 'الفصل الأول: القانون الدستوري: النشأة، المفهوم، المصادر',
-            idTitle: 'Bab 1.1: Hukum Konstitusi: Sejarah, Konsep, dan Sumber',
-            arSyarah: `
-              <ul>
-                <li>
-                  <strong>المبحث الأول: نشأة وتطور القانون الدستوري:</strong>
-                  <ul>
-                    <li>تطور الفكر السياسي الأوروبي منذ العصور اليونانية والرومانية والوسطى وصولاً إلى عصر النهضة.</li>
-                    <li>برز القانون الدستوري كفرع مستقل عن العلوم القانونية في القرنين الثامن عشر والتاسع عشر بفضل <strong>الثورة الفرنسية (1830م)</strong> وتأسيس أول كرسي تدريسي للقانون الدستوري بجامعة باريس <strong>(1834م)</strong>.</li>
-                    <li>تأثر كذلك بـ <strong>الثورة الأمريكية (1776م)</strong> وأفكار الفلاسفة السياسيين مثل: <strong>جون لوك</strong>، و<strong>مونتسكيو</strong>، و<strong>جان جاك روسو</strong>.</li>
-                  </ul>
-                </li>
-                <li>
-                  <strong>المبحث الثاني: مفهوم وتعريف القانون الدستوري (تعريفات هامة):</strong>
-                  <ul>
-                    <li><strong>تعريف الدستور:</strong> وثيقة أو مجموعة وثائق رسمية تحدد شكل الدولة، وتنظيم السلطات العامة، والعلاقات بينها، وحقوق الأفراد وحرياتهم.</li>
-                    <li><strong>تعريف النظام الدستوري:</strong> الممارسة الفعلية والواقعية للسلطة السياسية وفقاً للقواعد والأحكام الدستورية المقررة.</li>
-                    <li><strong>تعريف القانون الدستوري:</strong> مجموعة القواعد القانونية التي تبين نظام الحكم في الدولة، وتنظيم السلطات العامة وصلاحياتها، وتحدد العلاقة بين السلطة والحريات العامة (تنسيق التوازن بين السلطة والحرية).</li>
-                  </ul>
-                </li>
-                <li>
-                  <strong>المبحث الثالث: مصادر القانون الدستوري:</strong>
-                  <ol>
-                    <li>
-                      <strong>المصادر المباشرة:</strong>
-                      <ul>
-                        <li><strong>العرف الدستوري:</strong> يتكون من ركنين أساسيين: <strong>الركن المادي</strong> (التكرار والاستمرار في الممارسة) و<strong>الركن المعنوي</strong> (الشعور بالإلزام القانوني).</li>
-                        <li><strong>الوثيقة الدستورية (الدستور المكتوب):</strong> النص الرسمي المكتوب للدستور.</li>
-                        <li><strong>الأنظمة / القوانين الأساسية:</strong> القوانين التنظيمية ذات القيمة الدستورية التي تصدر لتنظيم سلطات الدولة أو الحقوق العامة.</li>
-                      </ul>
-                    </li>
-                    <li><strong>المصادر غير المباشرة:</strong> القضاء، والقواعد الفقهية الدستورية.</li>
-                    <li><strong>القانون الدولي العام:</strong> المعاهدات والقواعد الدولية المؤثرة في النظام الداخلي.</li>
-                  </ol>
-                </li>
-              </ul>
-            `,
-            arSummary:
-              'نشأ القانون الدستوري كأداة قانونية لتقييد سلطة الحاكم وحماية حقوق الأفراد، وتتنوع مصادره بين مدونة مكتوبة وأعراف مستقرة وقوانين أساسية تكفل التوازن بين السلطة والحرية.',
-            idTrans: `
-              <ul>
-                <li><strong>Sejarah Pertumbuhan:</strong> Pemikiran politik Eropa berkembang dari era Yunani, Romawi, dan Abad Pertengahan hingga era Renaisans. Hukum Konstitusi berdiri mandiri pada abad ke-18 dan ke-19 berkat Revolusi Prancis (1830) dan pendirian kursi pengajaran pertama di Universitas Paris (1834), serta dipengaruhi Revolusi Amerika (1776) dan pemikir seperti John Locke, Montesquieu, dan Jean-Jacques Rousseau.</li>
-                <li><strong>Definisi Penting:</strong> <em>Konstitusi</em> adalah dokumen resmi yang menentukan bentuk negara, lembaga kekuasaan, dan hak individu. <em>Sistem Konstitusional</em> adalah praktik nyata kekuasaan politik sesuai konstitusi. <em>Hukum Konstitusi</em> adalah kumpulan kaidah hukum yang menjelaskan sistem pemerintahan, wewenang kekuasaan, serta menyeimbangkan kekuasaan dan kebebasan.</li>
-                <li><strong>Sumber-sumber:</strong> Sumber Langsung (Kebiasaan Konstitusional dengan unsur materiil dan moril, Dokumen Konstitusi, dan UU Dasar/Organik), Sumber Tidak Langsung (Peradilan dan doktrin fikih konstitusi), serta Hukum Internasional Umum (perjanjian internasional).</li>
-              </ul>
-            `,
-            idSyarah: `
-              <p>Untuk menghafal 3 definisi penting di atas dengan cepat, pegang kata kuncinya:</p>
-              <ul>
-                <li><strong>الدستور (Konstitusi)</strong> = <em>Watsiqah</em> (Dokumen fisiknya).</li>
-                <li><strong>النظام الدستوري (Sistem Konstitusional)</strong> = <em>Mumarasah Fi'liyyah</em> (Praktik nyatanya di lapangan).</li>
-                <li><strong>القانون الدستوري (Hukum Konstitusi)</strong> = <em>Qawa'id Qanuniyyah</em> (Kaidah hukumnya yang bertujuan menciptakan <em>tawazun</em>/keseimbangan antara kekuasaan penguasa dan kebebasan rakyat).</li>
-              </ul>
-              <p>Adapun <em>'Urf</em> (kebiasaan) tidak bisa menjadi sumber hukum jika baru dilakukan sekali; ia wajib punya <em>Rukn Maddi</em> (dilakukan berulang-ulang) dan <em>Rukn Ma'nawi</em> (diyakini wajib/mengikat).</p>
-            `,
-            examTrap:
-              "ID: Sering tertukar antara definisi Ad-Dustur (dokumen), An-Nidham ad-Dusturi (praktik nyata), dan Al-Qanun ad-Dusturi (kaidah hukum). Ingat juga dua rukun 'Urf: Maddi (pengulangan) dan Ma'nawi (rasa mengikat). | AR: يكثر الخلط في الاختبارات بين تعريف (الدستور = وثيقة)، و(النظام الدستوري = ممارسة فعلية)، و(القانون الدستوري = قواعد قانونية)، كما يجب التمييز الدقيق بين الركن المادي والركن المعنوي للعرف الدستوري.",
+            "id": "b2_1",
+            "branch": "b2",
+            "arTitle": "الفصل السابع: القانون الدستوري السعودي",
+            "idTitle": "Fashl 7: Hukum Konstitusi Arab Saudi",
+            "arSyarah": "<p>يتناول هذا الفصل نشأة القانون الدستوري السعودي وتطوره من المرحلة الشفوية العرفية في الدولتين الأولى والثانية إلى التدوين المؤسسي في الدولة الثالثة، ثم يستعرض مصادره التي تتصدرها الشريعة الإسلامية.</p>",
+            "arSummary": "يستمد القانون الدستوري السعودي خصوصيته من جعل الشريعة الإسلامية حاكمة على جميع الأنظمة، مع الجمع بين الأعراف المستقرة والأنظمة الأساسية الحديثة.",
+            "idTrans": "<p>Bab ini membahas perkembangan Hukum Konstitusi Saudi dari fase tidak tertulis pada Negara Saudi I–II menuju kodifikasi modern pada Negara Saudi III, serta lima sumber hukumnya yang dipimpin Syariat Islam.</p>",
+            "idSyarah": "<p>Ciri khas Saudi: perpaduan <strong>الأصالة</strong> (orisinalitas Islam &amp; tradisi) dan <strong>المعاصرة</strong> (kodifikasi modern).</p>",
+            "examTrap": "ID: Di Arab Saudi, istilah resmi untuk undang-undang adalah النظام (An-Nidham), bukan Qanun. | AR: يُستخدم في المملكة مصطلح (النظام) بدلاً من (القانون)، وتتصدر الشريعة الإسلامية كافة المصادر.",
+            "children": [
+              {
+                "id": "b2_1_1",
+                "branch": "b2",
+                "arTitle": "المبحث الأول: نشأة وتطور القانون الدستوري السعودي",
+                "idTitle": "Sejarah Pertumbuhan dan Perkembangan Hukum Konstitusi Saudi",
+                "arSyarah": "<ul><li><strong>المطلب الأول: الدولتان السعوديتان الأولى والثانية:</strong><ul><li><strong>سبب غياب هياكل دستورية معقدة آنذاك (أمران):</strong> (1) عدم شيوع متطلبات الدولة الوطنية الحديثة والدساتير المكتوبة آنذاك، (2) عدم تطبيق القوانين الدستورية العثمانية في <strong>نجد</strong> بخلاف <strong>الحجاز</strong> الذي تأثر بها.</li><li><strong>اتفاق الدرعية:</strong> الاتفاق الشفوي بين الإمام محمد بن سعود والشيخ محمد بن عبدالوهاب شكل النواة الدستورية الأولى (دولة موحدة مركزية في الدرعية، هويتها إسلامية، حكمها ملكي وراثي، والقضاء مسند للشيخ وأتباعه).</li></ul></li><li><strong>المطلب الثاني: القانون الدستوري السعودي المعاصر (التدوين والمعاصرة):</strong><ul><li>بدأت العصرنة بدخول الملك عبدالعزيز الحجاز، فأنشأ <strong>النيابة العامة</strong> ثم أصدر <strong>التعليمات الأساسية للمملكة الحجازية (1345هـ / 1926م)</strong> في <strong>79 مادة</strong> موزعة على 9 أقسام، ثم <strong>مجلس الوكلاء (1350هـ / 1931م)</strong>، ثم <strong>مجلس الوزراء (1373هـ / 1953م)</strong>، وصولاً إلى <strong>الأنظمة الأساسية (1412هـ / 1992م)</strong>.</li><li><strong>استنتاجات أربعة من التعليمات الأساسية للمملكة الحجازية (79 مادة):</strong><ol><li>تُصنف دستوراً شكلاً وموضوعاً (أول تدوين لموضوعات دستورية).</li><li>جعلت شكل الدولة أقرب إلى <strong>الاتحاد الفعلي (الحقيقي)</strong> لأنها خُصصت للحجاز دون بقية الأقاليم.</li><li>لم تتعرض لموضوعي الفصل بين السلطات والحريات العامة.</li><li>لم تتعرض للسلطة القضائية.</li></ol></li></ul></li></ul>",
+                "arSummary": "انتقل القانون الدستوري السعودي من الممارسة العرفية القائمة على اتفاق الدرعية إلى التدوين المؤسسي الحديث بدءاً بالتعليمات الأساسية عام 1345هـ.",
+                "idTrans": "<p>Pada Negara Saudi I–II belum ada struktur konstitusi modern karena dua sebab: konsep negara modern belum lazim dan UU Utsmani tidak berlaku di Najd. Perjanjian Dir'iyyah menjadi inti konstitusi awal. Era modern dimulai dengan masuknya Raja Abdulaziz ke Hijaz dan terbitnya <em>At-Ta'limat al-Asasiyyah</em> (1345H/1926M, 79 pasal) yang merupakan konstitusi pertama namun hanya untuk Hijaz (mirip Perserikatan Riil) serta belum membahas pemisahan kekuasaan, kebebasan umum, dan yudikatif.</p>",
+                "idSyarah": "<p>Hafalkan angka <strong>79 pasal</strong> dan 4 kesimpulan dari <em>التعليمات الأساسية</em>—terutama bahwa ia membuat bentuk negara saat itu mirip <strong>الاتحاد الفعلي (Perserikatan Riil)</strong>.</p>",
+                "examTrap": "ID: Dua alasan tidak adanya struktur konstitusi rumit di Saudi I–II sering keluar dalam soal \"Jelaskan sebabnya (علل)\". | AR: التعليمات الأساسية (79 مادة) تُصنف دستوراً شكلاً وموضوعاً، وجعلت شكل الدولة آنذاك أقرب إلى (الاتحاد الفعلي)."
+              },
+              {
+                "id": "b2_1_2",
+                "branch": "b2",
+                "arTitle": "المبحث الثاني: مصادر القانون الدستوري السعودي",
+                "idTitle": "Sumber-sumber Hukum Konstitusi Saudi",
+                "arSyarah": "<ul><li><strong>تعريف القانون الدستوري السعودي:</strong> مجموعة القواعد القانونية التي تحدد شكل الدولة السعودية ونظام الحكم فيها وطريقة ممارسة السلطة والعلاقة بين الدولة والأفراد والحقوق والحريات، والمستمدة من الشريعة الإسلامية والأنظمة الوطنية.</li><li><strong>المصادر الخمسة الرئيسة:</strong><ol><li><strong>الشريعة الإسلامية:</strong> المرجعية العليا والأساسية (القرآن والسنة)؛ لا يجوز إصدار أي نظام أو لائحة يتعارض معها.</li><li><strong>الأعراف الدستورية المحلية:</strong> كالشورى، والمجلس المفتوح، والبيعة.</li><li><strong>الأنظمة (القوانين) الدستورية الوطنية:</strong> القاعدة النظامية الصادرة بأمر ملكي أو مرسوم ملكي، وتنقسم إلى:<ul><li><strong>أنظمة أساسية:</strong> يصدر بعضها <strong>بأمر ملكي</strong> (النظام الأساسي للحكم، هيئة البيعة، مجلس الوزراء، مجلس الشورى، المناطق) وبعضها <strong>بمرسوم ملكي</strong> (نظاما الجنسية والقضاء). <em>(وقد أحالت <strong>54 مادة</strong> من النظام الأساسي للحكم إلى أنظمة أخرى أو الشريعة تجنباً للإطالة)</em>.</li><li><strong>أنظمة عادية:</strong> تصدر غالبيتها بمراسيم ملكية وهي الأكثر وضوحاً وتحديداً.</li></ul></li><li><strong>أحكام وقواعد القانون الدستوري العام:</strong> المبادئ المستقرة التي لا تتصادم مع الشريعة.</li><li><strong>أحكام وقواعد القانون الدولي العام:</strong> المعاهدات والاتفاقيات الدولية المصدق عليها بمرسوم ملكي.</li></ol></li></ul>",
+                "arSummary": "تتصدر الشريعة الإسلامية مصادر القانون الدستوري السعودي، وتتكامل مع الأعراف والأنظمة الوطنية (الأساسية والعادية) والقانونين الدستوري والدولي.",
+                "idTrans": "<p>Lima sumber Hukum Konstitusi Saudi: (1) Syariat Islam (rujukan tertinggi), (2) Kebiasaan konstitusi lokal (Syura, Majelis Terbuka, Baiat), (3) Peraturan Nasional—terbagi menjadi Peraturan Dasar (via <em>Amr Malaki</em> seperti UUD, Baiat, Kabinet, Syura, Daerah; atau <em>Marsum Malaki</em> seperti Kewarganegaraan &amp; Peradilan; tercatat 54 pasal UUD merujuk ke peraturan lain/Syariat) dan Peraturan Biasa (mayoritas via <em>Marsum Malaki</em>), (4) Kaidah Hukum Konstitusi Umum, dan (5) Hukum Internasional/Traktat.</p>",
+                "idSyarah": "<p>Perhatikan pembedaan yang sangat halus ini: <strong>نظاما الجنسية والقضاء</strong> (UU Kewarganegaraan &amp; Peradilan) adalah <em>Anzhimah Asasiyyah</em> yang terbit dengan <strong>مرسوم ملكي</strong>, sedangkan 5 pilar utama (Hukm, Bai'ah, Wuzara', Syura, Manathiq) terbit dengan <strong>أمر ملكي</strong>.</p>",
+                "examTrap": "ID: Ada 54 pasal dalam النظام الأساسي للحكم yang merujuk (أحالت) ke peraturan lain atau Syariat. | AR: الأنظمة الأساسية قد تصدر بأمر ملكي (الحكم، البيعة، الوزراء، الشورى) أو بمرسوم ملكي (الجنسية والقضاء)."
+              }
+            ]
           },
           {
-            id: 'b1_2',
-            branch: 'b1',
-            arTitle: 'الفصل الثاني: المقومات القانونية لقيام الدولة الوطنية',
-            idTitle: 'Bab 1.2: Syarat Hukum Berdirinya Negara Nasional',
-            arSyarah: `
-              <ul>
-                <li>
-                  <strong>المبحث الأول: نظريات نشأة الدولة:</strong>
-                  <ol>
-                    <li><strong>نظرية القوة والشوكة:</strong> نشأة الدولة عن طريق الغلبة والقسر من القوي على الضعيف.</li>
-                    <li><strong>النظريات الثيوقراطية (الدينية):</strong> إرجاع السلطة ونشأة الدولة إلى الإرادة الإلهية.</li>
-                    <li><strong>نظرية العقد الاجتماعي:</strong> نشأة الدولة بناءً على اتفاق وعقد بين الأفراد أو بين الأفراد والحاكم.</li>
-                    <li><strong>نظرية تطور الأسرة:</strong> تطور الدولة تدريجياً من الأسرة إلى العشيرة ثم القبيلة فالدولة.</li>
-                    <li><strong>نظرية التطور التاريخي / الطبيعي:</strong> نشأة الدولة نتيجة تفاعل عوامل تاريخية واجتماعية واقتصادية متعددة بشكل طبيعي.</li>
-                  </ol>
-                </li>
-                <li>
-                  <strong>المبحث الثاني: مفهوم وتعريف الدولة الوطنية:</strong>
-                  <ul>
-                    <li><strong>تعريف الدولة:</strong> مجموعة من الأفراد يقطنون على وجه الدوام والاستقرار إقليماً جغرافياً معيناً، وخاضعون لسلطة سياسية ذات سيادة، وتتمتع بالشخصية المعنوية المستقلة.</li>
-                  </ul>
-                </li>
-                <li>
-                  <strong>المبحث الثالث: أركان الدولة الوطنية:</strong>
-                  <ol>
-                    <li><strong>الشعب:</strong> العنصر البشري المرتبط بالدولة برابطة الجنسية.</li>
-                    <li><strong>الإقليم:</strong> النطاق الجغرافي المخصص للدولة، ويشمل: <strong>الإقليم الأرضي</strong>، و<strong>الإقليم المائي</strong>، و<strong>الإقليم الجوي</strong>.</li>
-                    <li><strong>السلطة السياسية (الحكومة):</strong> الهيئة الحاكمة ذات السيادة التي تمارس الحكم وتنظم الشؤون العامة.</li>
-                  </ol>
-                </li>
-                <li>
-                  <strong>المبحث الرابع: الاعتراف بالدولة:</strong>
-                  <table>
-                    <thead>
-                      <tr>
-                        <th>النظرية</th>
-                        <th>المفهوم والأثر القانوني</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr>
-                        <td><strong>النظرية المنشئة</strong></td>
-                        <td>الاعتراف شرط أساسي ومُنشِئ لوجود الدولة القانوني في المجتمع الدولي.</td>
-                      </tr>
-                      <tr>
-                        <td><strong>النظرية المقررة (الإعلانية)</strong></td>
-                        <td>وجود الدولة يثبت بمجرد اكتمال أركانها الثلاثة، والاعتراف مجرد كشف وإعلان لوجودها بصفة رسمية.</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </li>
-              </ul>
-            `,
-            arSummary:
-              'تقوم الدولة الوطنية على ثلاثة أركان جوهرية (الشعب، الإقليم، والسلطة الحاكمة)، ويسهم الاعتراف الدولي في تمكينها من ممارسة دورها القانوني على الساحة الدولية.',
-            idTrans: `
-              <ul>
-                <li><strong>Teori Lahirnya Negara:</strong> Teori Kekuatan (penaklukan), Teori Teokrasi (kehendak Ilahi), Teori Kontrak Sosial (kesepakatan), Teori Evolusi Keluarga (keluarga → klan → suku → negara), dan Teori Evolusi Sejarah/Alami (interaksi berbagai faktor).</li>
-                <li><strong>Definisi Negara:</strong> Kumpulan individu yang menetap secara permanen di wilayah geografis tertentu, tunduk pada otoritas politik yang berdaulat, dan memiliki kepribadian hukum mandiri.</li>
-                <li><strong>3 Rukun Negara:</strong> Rakyat (terikat kewarganegaraan), Wilayah (darat, laut/perairan, udara), dan Otoritas Politik/Pemerintah.</li>
-                <li><strong>Pengakuan Negara:</strong> Teori Konstitutif (<em>Al-Munsyi'ah</em>) menganggap pengakuan menciptakan status hukum negara; sedangkan Teori Deklaratif (<em>Al-Muqarrirah/Al-I'laniyyah</em>) menganggap negara sudah sah begitu 3 rukunnya lengkap, dan pengakuan hanyalah pengumuman resmi.</li>
-              </ul>
-            `,
-            idSyarah: `
-              <p>Cara mudah memahami dua teori pengakuan negara: Bayangkan bayi yang baru lahir. Menurut <strong>Teori Deklaratif (المقررة)</strong>, bayi itu sudah sah ada di dunia sejak ia lahir (3 rukun terpenuhi), dan akta kelahiran (pengakuan internasional) hanyalah catatan resmi. Sedangkan menurut <strong>Teori Konstitutif (المنشئة)</strong>, bayi itu dianggap belum eksis secara hukum sebelum akta kelahirannya diterbitkan.</p>
-            `,
-            examTrap:
-              "ID: Jangan tertukar antara Al-Munsyi'ah (menciptakan eksistensi hukum) dan Al-Muqarrirah/Al-I'laniyyah (sekadar mengumumkan eksistensi yang sudah ada). Ingat pula 3 dimensi wilayah: Ardi (darat), Ma'i (air), Jawwi (udara). | AR: فرّق جيداً بين النظرية المنشئة (الاعتراف ينشئ الدولة قانونياً) والنظرية المقررة/الإعلانية (الاعتراف يكشف فقط عن وجودها بعد اكتمال الأركان الثلاثة).",
+            "id": "b2_2",
+            "branch": "b2",
+            "arTitle": "الفصل الثامن: المقومات القانونية (الدستورية) لقيام المملكة",
+            "idTitle": "Fashl 8: Syarat Hukum Berdirinya Kerajaan Arab Saudi",
+            "arSyarah": "<p>تمت عملية التأسيس والبناء في المملكة على مرحلتين امتدتا لأكثر من نصف قرن: <strong>المرحلة الأولى</strong> (التوحيد الجغرافي والسياسي والأمن والانصهار الاجتماعي)، و<strong>المرحلة الثانية</strong> (بناء المؤسسات الدستورية والسياسية والإدارية)، وتُعرض عبر أربعة مباحث: الشعب، الإقليم، الهيئة الحاكمة، وإعلان التوحيد.</p>",
+            "arSummary": "اكتملت للمملكة كافة الأركان القانونية للدولة الحديثة، وتُوجت بإعلان التوحيد عام 1351هـ / 1932م.",
+            "idTrans": "<p>Pembangunan Arab Saudi berlangsung dalam dua tahap (penyatuan wilayah/sosial lalu pembangunan institusi) selama lebih dari setengah abad, memenuhi tiga rukun negara dan dimahkotai Deklarasi Penyatuan 1932M.</p>",
+            "idSyarah": "<p>Fashl 8 adalah penerapan langsung dari Fashl 2 ke dalam sejarah nyata Kerajaan Arab Saudi.</p>",
+            "examTrap": "ID: Hafalkan detail مشروع الهجر, نظام الجنسية, البحر الإقليمي (6→12 mil), dan الأمر الملكي 2716. | AR: ركز في هذا الفصل على طرق اكتساب الجنسية السعودية، وتطور الأجهزة التنفيذية، وآثار إعلان التوحيد.",
+            "children": [
+              {
+                "id": "b2_2_1",
+                "branch": "b2",
+                "arTitle": "المبحث الأول والثاني: الشعب (ونظام الجنسية) والإقليم",
+                "idTitle": "Rakyat (Sistem Kewarganegaraan) dan Wilayah",
+                "arSyarah": "<ul><li><strong>أولاً: الشعب ونظام الجنسية السعودية:</strong><ul><li>تحولت الجزيرة العربية من منطقة طرد سكاني (بسبب الحروب والجفاف والأوبئة) إلى منطقة جذب بفضل: توقف الحروب، انتهاء الأوبئة، ظهور البترول، وميل السعوديين للاستقرار.</li><li><strong>مشروع بناء الهجر:</strong> أطلقه الملك عبدالعزيز لتشجيع البدو الرحل على الاستيطان الدائم بالزراعة وتزويدهم بالأئمة والوعاظ؛ وبلغت <strong>122 هجرة</strong> (أولها هجرة الأرطاوية 1330هـ).</li><li><strong>تطور أنظمة الجنسية:</strong> نظام التابعية الحجازية ← نظام التابعية الحجازية النجدية ← نظام الجنسية العربية السعودية.</li><li><strong>طرق اكتساب الجنسية السعودية (3 طرق):</strong><ol><li><strong>جنسية التأسيس:</strong> (من كانت تابعيته عثمانية من السكان الأصليين، أو العثمانيون المولودون/المقيمون فيها دون جنسية أجنبية، أو غير العثمانيين المقيمين فيها دون جنسية أجنبية).</li><li><strong>الجنسية الأصلية:</strong> تثبت بـ <strong>حق الدم</strong> (أساسي من جهة الأب، ثانوي/مقيد من جهة الأم) أو <strong>حق الإقليم</strong> (ثانوي لمن وُلد على إقليم المملكة لأبوين مجهولين).</li><li><strong>الجنسية الطارئة (المكتسبة):</strong> عبر <strong>التجنيس العادي</strong> (بشروط نظامية)، أو <strong>التجنيس الخاص</strong> (من وُلد بالمملكة لأب أجنبي وأم سعودية)، أو <strong>التجنيس الاستثنائي</strong> (بأمر ملكي دون التقيد بالشروط).</li></ol></li></ul></li><li><strong>ثانياً: الإقليم السعودي:</strong><ul><li><strong>الإقليم الأرضي:</strong> ساعد غياب الحواجز الطبيعية والدينية واللغوية على توحيد الأقاليم وترسيم الحدود مع الدول المجاورة.</li><li><strong>الإقليم المائي:</strong> حُدد بدايةً بـ <strong>6 أميال بحرية</strong> ثم ضوعف ليصبح <strong>12 ميلاً بحرياً</strong>، وشاركت المملكة بفاعلية في مؤتمر الأمم المتحدة الثالث لقانون البحار.</li><li><strong>الإقليم الجوي:</strong> أصدرت المملكة أنظمة الملاحة الجوية وانضمت لاتفاقية الطيران المدني الدولي (<strong>شيكاغو 1944م</strong>).</li></ul></li></ul>",
+                "arSummary": "رسخ مشروع الهجر ونظام الجنسية ركن الشعب، بينما أكملت المملكة سيادتها الإقليمية براً وبحراً (12 ميلاً) وجواً (اتفاقية شيكاغو 1944م).",
+                "idTrans": "<p>Jazirah Arab berubah dari wilayah pengusir penduduk menjadi penarik penduduk berkat keamanan, berakhirnya wabah, minyak, dan stabilitas. Proyek <em>Hijar</em> (122 permukiman) memukimkan suku Badui. Kewarganegaraan Saudi diperoleh melalui 3 jalur: Pendirian (<em>Ta'sis</em>), Asli (hak darah ayah/ibu atau hak wilayah bagi anak tak dikenal orang tuanya), dan Perolehan/Naturalisasi (biasa, khusus bagi anak ayah asing-ibu Saudi, dan istimewa via <em>Amr Malaki</em>). Wilayah laut awalnya 6 mil lalu digandakan menjadi 12 mil laut; wilayah udara terikat Konvensi Chicago 1944.</p>",
+                "idSyarah": "<p>Pahami bagan 3 jalur kewarganegaraan ini dengan baik: <strong>تأسيسية</strong> (pendiri awal) → <strong>أصلية</strong> (darah/wilayah saat lahir) → <strong>طارئة/مكتسبة</strong> (naturalisasi setelah lahir: biasa, khusus, istimewa).</p>",
+                "examTrap": "ID: Laut teritorial Saudi awalnya 6 mil, lalu digandakan menjadi 12 mil laut. Naturalisasi anak dari ibu Saudi & ayah asing disebut التجنيس الخاص. | AR: بدأ البحر الإقليمي السعودي بـ (6) أميال ثم ضوعف إلى (12) ميلاً؛ وبلغ عدد الهجر (122) هجرة."
+              },
+              {
+                "id": "b2_2_2",
+                "branch": "b2",
+                "arTitle": "المبحث الثالث والرابع: الهيئة الحاكمة وإعلان التوحيد (1932م)",
+                "idTitle": "Otoritas Pemerintahan dan Deklarasi Penyatuan (1932M)",
+                "arSyarah": "<ul><li><strong>تطور ألقاب الملك عبدالعزيز والإدارة المحلية:</strong> سلطان نجد ← سلطان نجد وملك الحجاز ← ملك الحجاز ونجد وملحقاتها ← ملك المملكة العربية السعودية.<ul><li>اتسم النظام الإداري المحلي إبان التأسيس بطابع <strong>الإدارة الشخصية</strong> <em>(موضع سؤال صح/خطأ)</em>: ففي نجد (الأمير سعود)، والأحساء (الأمير عبدالله بن جلوي)، والحجاز (مجالس محلية لوجود الحرمين).</li><li><strong>أسباب إعاقة الدمج الإداري الفوري (4):</strong> (1) التركيز على الأمن والعسكرية والخارجية، (2) مراعاة الظروف البيئية والاجتماعية، (3) نقص الكوادر الوطنية المدربة، (4) قلة الموارد المالية.</li></ul></li><li><strong>الأجهزة المؤسسية في مرحلة البناء (1343–1373هـ):</strong><ol><li><strong>المجلس الأهلي (1343هـ / 1924م):</strong> 14 عضواً، اختص بالشؤون الداخلية فقط (البلدية، المحاكم، الأوقاف، الأمن، التعليم، التجارة)، ثم دُمج بالمجلس الاستشاري وتحول اسمه إلى <strong>مجلس الشورى</strong>.</li><li><strong>الهيئة التأسيسية (1344هـ / 1926م):</strong> 51 عضواً (لجنة من 8 منتخبين + 5 معينين من الملك)، صاغت <strong>التعليمات الأساسية للمملكة الحجازية</strong> خلال 7 أشهر.</li><li><strong>النيابة العامة (1344هـ):</strong> برئاسة الأمير فيصل بن عبدالعزيز، وضمت 5 شعب (التحرير، التسجيل، تبييض الأوراق، الأوراق، الترجمة)، وتحولت لاحقاً بموجب مجلس الوكلاء إلى <strong>وزارة الداخلية</strong>.</li><li><strong>مجلس الوكلاء (1350هـ / 1931م)</strong> ثم <strong>مجلس الوزراء (1373هـ / 1953م)</strong>؛ علماً بأن <strong>أول سلطة أُنشئت هي السلطة القضائية</strong>.</li></ol></li><li><strong>إعلان توحيد المملكة العربية السعودية:</strong><ul><li>صدر <strong>الأمر الملكي رقم (2716)</strong> بتاريخ 17 جمادى الأولى 1351هـ (<strong>23 سبتمبر 1932م</strong>) بتغيير الاسم إلى <strong>المملكة العربية السعودية</strong>.</li><li><strong>العناصر الثلاثة للإعلان الدولي:</strong> تعبير جماعة عن إرادة ذاتية، إنباء الأشخاص الدولية باكتمال العناصر، صدوره عن جهة مختصة.</li><li><strong>أهم المضامين الدستورية للأمر الملكي (2716):</strong> (1) سريان المعاهدات والأنظمة السابقة (استمرار الشخصية القانونية الدولية)، (2) بقاء التشكيلات الحكومية على حالها مؤقتاً، (3) تكليف مجلس الوكلاء بوضع نظام أساسي للمملكة.</li></ul></li></ul>",
+                "arSummary": "تدرجت الهيئة الحاكمة من الإدارة الشخصية والمجالس المبكرة إلى مجلس الوزراء، وأقر إعلان التوحيد عام 1932م استمرار الشخصية القانونية الدولية للمملكة.",
+                "idTrans": "<p>Administrasi lokal masa awal bersifat personal (<em>الإدارة الشخصية</em>), dengan 4 kendala penyatuan langsung. Evolusi lembaga (1343–1373H): <em>Majlis Ahli</em> (14 anggota, urusan dalam negeri → Majelis Syura), <em>Hay'ah Ta'sisiyyah</em> (51 anggota, menyusun Instruksi Dasar), <em>Niyabah 'Ammah</em> (diketuai Pangeran Faisal → Kemendagri), <em>Majlis Wukala'</em>, lalu <em>Majlis Wuzara'</em>; kekuasaan pertama yang dibentuk adalah Yudikatif. Perintah Raja No. 2716 (23 Sept 1932) menyatukan nama negara, menegaskan keberlanjutan traktat/kepribadian hukum internasional, dan menugaskan penyusunan UUD.</p>",
+                "idSyarah": "<p>Perhatikan fakta-fakta \"pertama\" yang sering jadi soal: kekuasaan pertama yang dibentuk = <strong>السلطة القضائية</strong>; cikal bakal Kemendagri = <strong>النيابة العامة</strong>; cikal bakal Majelis Syura = <strong>المجلس الأهلي</strong>.</p>",
+                "examTrap": "ID: Soal final yang pernah keluar: \"Sistem administrasi daerah pada masa awal bersifat الإدارة الشخصية (benar)\". Deklarasi 1932 tidak membatalkan perjanjian internasional sebelumnya. | AR: اتسمت الإدارة المحلية إبان التأسيس بطابع (الإدارة الشخصية)؛ وأول سلطة أُنشئت هي (السلطة القضائية)."
+              }
+            ]
           },
           {
-            id: 'b1_3',
-            branch: 'b1',
-            arTitle: 'الفصل الثالث: أشكال الدول والحكومات',
-            idTitle: 'Bab 1.3: Bentuk-bentuk Negara dan Pemerintahan',
-            arSyarah: `
-              <ul>
-                <li>
-                  <strong>المبحث الأول والثاني: أشكال الدول:</strong>
-                  <ul>
-                    <li><strong>الدولة الموحدة (البسيطة):</strong> الدولة التي تتمركز فيها السلطة السياسية في هيئة حاكمة واحدة، ولها دستور واحد وحكومة مركزية واحدة، وتتوحد فيها مظاهر السيادة الداخلية والخارجية دون تجزئة.</li>
-                    <li>
-                      <strong>الدولة المركبة:</strong> اتحاد عدة دول أو أقاليم، وتتخذ أربع صور:
-                      <table>
-                        <thead>
-                          <tr>
-                            <th>نوع الاتحاد</th>
-                            <th>الخصائص الأساسية</th>
-                          </tr>
-                        </thead>
-                        <tbody>
-                          <tr>
-                            <td><strong>الاتحاد الشخصي</strong></td>
-                            <td>رئيس واحد لدولتين أو أكثر مع احتفاظ كل دولة بسيادتها ودستورها المستقل (يزول بزوال الرئيس).</td>
-                          </tr>
-                          <tr>
-                            <td><strong>الاتحاد الحقيقي (الفعلي)</strong></td>
-                            <td>اندماج المظهر الخارجي للسيادة تحت رئيس واحد مع بقاء القوانين والدساتير الداخلية مستقلة.</td>
-                          </tr>
-                          <tr>
-                            <td><strong>الاتحاد التعاهدي (الكونفدرالي)</strong></td>
-                            <td>معاهدة بين دول ذات سيادة دون خلق دولة جديدة، مع احتفاظ كل دولة بسيادتها الكاملة.</td>
-                          </tr>
-                          <tr>
-                            <td><strong>الاتحاد المركزي (الفيدرالي)</strong></td>
-                            <td>اندماج دائم ينشئ دولة فيدرالية جديدة ذات دستور مركزي وسلطات مشتركة، مع احتفاظ الولايات باستقلال داخلي.</td>
-                          </tr>
-                        </tbody>
-                      </table>
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <strong>المبحث الثالث: أشكال تصنيف الحكومات:</strong>
-                  <table>
-                    <thead>
-                      <tr>
-                        <th>معيار التصنيف</th>
-                        <th>أنواع الحكومات</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr>
-                        <td><strong>من حيث طريقة اختيار رئيس الدولة</strong></td>
-                        <td><strong>حكومة ملكية</strong> (بالوراثة) / <strong>حكومة جمهورية</strong> (بالانتخاب).</td>
-                      </tr>
-                      <tr>
-                        <td><strong>من حيث مصدر السيادة</strong></td>
-                        <td><strong>حكومة فردية (أوتوقراطية)</strong> / <strong>حكومة أقلية (أوليغاركية)</strong> / <strong>حكومة ديمقراطية</strong> (الشعب).</td>
-                      </tr>
-                      <tr>
-                        <td><strong>من حيث الخضوع للقانون</strong></td>
-                        <td><strong>حكومة استبدادية</strong> (لا تتقيد بالقانون) / <strong>حكومة قانونية (دستورية)</strong> (تخضع لسيادة القانون).</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </li>
-              </ul>
-            `,
-            arSummary:
-              'تتنوع أشكال الدول بين موحدة ومركبة بحسب توزيع السيادة والسلطة فيها، وتتعدد أشكال الحكومات وفقاً لمعايير اختيار القيادة ومصدر السيادة ومدى الالتزام بسيادة القانون.',
-            idTrans: `
-              <ul>
-                <li><strong>Bentuk Negara:</strong> <em>Negara Kesatuan (Sederhana)</em> memiliki kekuasaan terpusat pada satu lembaga, satu konstitusi, dan satu pemerintahan pusat dengan kedaulatan utuh. <em>Negara Gabungan (Serikat)</em> terdiri dari: Perserikatan Personal (satu kepala negara, masing-masing berdaulat penuh), Perserikatan Riil (urusan luar negeri bersatu, dalam negeri terpisah), Konfederasi (berdasarkan traktat tanpa melahirkan negara baru), dan Federal (melebur membentuk negara baru dengan UUD pusat dan otonomi negara bagian).</li>
-                <li><strong>Klasifikasi Pemerintahan:</strong> Berdasarkan pemilihan kepala negara (Monarki vs Republik), sumber kedaulatan (Otokrasi, Oligarki, Demokrasi), dan kepatuhan hukum (Otoriter vs Konstitusional).</li>
-              </ul>
-            `,
-            idSyarah: `
-              <p>Kunci membedakan <em>Bentuk Negara</em> dan <em>Bentuk Pemerintahan</em>:</p>
-              <ul>
-                <li><strong>Bentuk Negara (أشكال الدول)</strong> menjawab: <em>"Bagaimana wilayah dan kedaulatannya disusun?"</em> (Kesatuan atau Serikat).</li>
-                <li><strong>Bentuk Pemerintahan (أشكال الحكومات)</strong> menjawab: <em>"Siapa yang memimpin dan bagaimana cara ia berkuasa?"</em> (Monarki/Republik, Otokrasi/Demokrasi, Otoriter/Konstitusional).</li>
-              </ul>
-            `,
-            examTrap:
-              'ID: Pembeda paling tajam antara Konfederasi (التعاهدي) dan Federal (المركزي): Konfederasi lahir dari perjanjian (معاهدة) dan tidak melahirkan negara baru; sedangkan Federal melahirkan negara baru di atas negara-negara bagian. | AR: الفرق الجوهري بين الاتحاد التعاهدي (الكونفدرالي) والفيدرالي هو أن التعاهدي يقوم على معاهدة ولا ينشئ دولة جديدة، بينما الفيدرالي ينشئ دولة جديدة ذات شخصية دولية واحدة.',
-          },
-          {
-            id: 'b1_4',
-            branch: 'b1',
-            arTitle: 'الفصل الرابع: الأنظمة السياسية المعاصرة',
-            idTitle: 'Bab 1.4: Sistem-sistem Politik Kontemporer',
-            arSyarah: `
-              <ul>
-                <li>
-                  <strong>المبحث الأول والثاني: مفهوم النظام السياسي والعلاقة بين السلطات:</strong>
-                  <ul>
-                    <li>يشمل النظام السياسي مجموعة المؤسسات والأجهزة والقواعد التي تمارس السلطة السياسية.</li>
-                    <li>يقوم على مبدأين أساسيين: <strong>مبدأ الفصل بين السلطات</strong> و<strong>مبدأ التعاون والتوازن بين السلطات</strong>.</li>
-                  </ul>
-                </li>
-                <li>
-                  <strong>المبحث الثالث إلى السادس: أنواع الأنظمة السياسية المعاصرة:</strong>
-                  <table>
-                    <thead>
-                      <tr>
-                        <th>النظام السياسي</th>
-                        <th>طبيعة العلاقة بين السلطات</th>
-                        <th>أبرز الخصائص</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr>
-                        <td><strong>النظام البرلماني</strong></td>
-                        <td><strong>فصل مرن</strong> بين التنفيذية والتشريعية</td>
-                        <td>ثنائية السلطة التنفيذية (رئيس دولة شرفي + رئيس وزراء فعلي)، ومسؤولية الوزارة سياسياً أمام البرلمان.</td>
-                      </tr>
-                      <tr>
-                        <td><strong>النظام المجلسي (حكومة الجمعية)</strong></td>
-                        <td><strong>هيمنة تشريعية</strong> مطلقة</td>
-                        <td>تتركز السلطة بيد المجلس التشريعي، والسلطة التنفيذية مجرد أداة منفذة لرغبات المجلس.</td>
-                      </tr>
-                      <tr>
-                        <td><strong>النظام الرئاسي</strong></td>
-                        <td><strong>فصل صلب</strong> بين السلطات</td>
-                        <td>أحادية السلطة التنفيذية (الرئيس يجمع بين رئاسة الدولة والحكومة)، ولا يخضع للمسؤولية السياسية أمام البرلمان.</td>
-                      </tr>
-                      <tr>
-                        <td><strong>النظام المختلط (شبه الرئاسي)</strong></td>
-                        <td><strong>مزيج</strong> بين الرئاسي والبرلماني</td>
-                        <td>رئيس دولة منتخب شعبياً بصلاحيات فعلية، مع وجود رئيس وزراء وحكومة مسؤولة أمام البرلمان.</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </li>
-              </ul>
-            `,
-            arSummary:
-              'تتصنف الأنظمة السياسية المعاصرة بحسب نمط العلاقة بين السلطتين التنفيذية والتشريعية؛ إما فصل مرن (برلماني)، أو فصل صلب (رئاسي)، أو هيمنة تشريعية (مجلسي)، أو نظام يجمع بينهما (مختلط).',
-            idTrans: `
-              <p>Sistem politik mencakup seluruh lembaga dan aturan pelaksanaan kekuasaan yang bertumpu pada prinsip pemisahan kekuasaan serta kerja sama dan keseimbangan. Jenisnya ada empat: Parlementer (pemisahan lentur, eksekutif ganda, kabinet bertanggung jawab pada parlemen), Majelis (dominasi penuh parlemen, eksekutif hanya alat pelaksana), Presidensial (pemisahan kaku, presiden sekaligus kepala negara dan pemerintahan, tidak bertanggung jawab secara politik pada parlemen), dan Campuran/Semi-Presidensial (presiden dipilih rakyat dengan kekuasaan nyata, berdampingan dengan perdana menteri yang bertanggung jawab pada parlemen).</p>
-            `,
-            idSyarah: `
-              <p>Rumus cepat menghafal 4 sistem politik:</p>
-              <ul>
-                <li><strong>Parlementer</strong> = Lentur (<em>Marin</em>) + Eksekutif Ganda + Parlemen bisa jatuhkan kabinet.</li>
-                <li><strong>Presidensial</strong> = Kaku (<em>Shulb</em>) + Eksekutif Tunggal + Saling independen.</li>
-                <li><strong>Majelis</strong> = Parlemen "bos besar", Eksekutif hanya "pegawai".</li>
-                <li><strong>Campuran</strong> = Presiden kuat (seperti Presidensial) + Perdana Menteri (seperti Parlementer).</li>
-              </ul>
-            `,
-            examTrap:
-              'ID: Jangan terbalik: Fashl Marin (pemisahan lentur) adalah ciri Parlementer, sedangkan Fashl Shulb (pemisahan kaku) adalah ciri Presidensial. | AR: انتبه للتمييز: الفصل المرن سمة النظام البرلماني، أما الفصل الصلب وعدم مسؤولية الرئيس أمام البرلمان فسمة النظام الرئاسي.',
-          },
-          {
-            id: 'b1_5',
-            branch: 'b1',
-            arTitle: 'الفصل الخامس: الدستور',
-            idTitle: 'Bab 1.5: Konstitusi',
-            arSyarah: `
-              <ul>
-                <li>
-                  <strong>المبحث الأول: تعريف الدستور ومفهومه:</strong>
-                  <ul>
-                    <li><strong>تعريف الدستور:</strong> القانون الأعلى في الدولة الذي يحدد شكل الدولة ونظام الحكم فيها، وينظم السلطات العامة ويبين صلاحياتها، ويكفل حقوق وحريات الأفراد.</li>
-                  </ul>
-                </li>
-                <li>
-                  <strong>المبحث الثاني: أنواع الدساتير وطرق وضعها ومزاياها:</strong>
-                  <ul>
-                    <li><strong>من حيث الشكل:</strong> دستور عرفي (غير مكتوب) ودستور مكتوب (مدوّن).</li>
-                    <li>
-                      <strong>مزايا الدساتير المكتوبة:</strong>
-                      <ol>
-                        <li><strong>الدقة والوضوح:</strong> يُصاغ بلغة سهلة ومفهومة تحدد بوضوح اختصاصات السلطات في مواجهة حقوق الأفراد.</li>
-                        <li><strong>مواكبة التطورات:</strong> إمكانية تعديل نصوصه أو إلغائها واستبدالها لمواكبة الظروف الطارئة وتحقيق التجديد.</li>
-                      </ol>
-                    </li>
-                    <li>
-                      <strong>طرق وضع الدساتير المكتوبة:</strong>
-                      <ol>
-                        <li><strong>طريقة المنحة:</strong> يصدر الدستور بإرادة منفردة من الحاكم.</li>
-                        <li><strong>طريقة العقد:</strong> اتفاق وعقد بين الحاكم والشعب.</li>
-                        <li><strong>طريقة الجمعية التأسيسية:</strong> وضع الدستور عن طريق هيئة منتخبة من الشعب.</li>
-                        <li><strong>طريقة الاستفتاء الشعبي:</strong> وضع مشروع الدستور ثم عرضه على الشعب للتصويت عليه.</li>
-                      </ol>
-                    </li>
-                    <li><strong>من حيث طرق التعديل:</strong> دستور <strong>مرن</strong> (يُعدّل بإجراءات القوانين العادية) ودستور <strong>جامد</strong> (يتطلب إجراءات خاصة ومعقدة للتعديل).</li>
-                  </ul>
-                </li>
-                <li>
-                  <strong>المبحث الثالث: الرقابة على دستورية القوانين:</strong>
-                  <table>
-                    <thead>
-                      <tr>
-                        <th>نوع الرقابة</th>
-                        <th>الجهة والتوقيت والآلية</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr>
-                        <td><strong>الرقابة السياسية</strong></td>
-                        <td>تتولاها هيئة سياسية <strong>قبل</strong> إصدار القانون (رقابة وقائية).</td>
-                      </tr>
-                      <tr>
-                        <td><strong>الرقابة القضائية</strong></td>
-                        <td>تتولاها المحاكم والجهات القضائية <strong>بعد</strong> صدور القانون، عبر طريقين: (1) <strong>دعوى الإلغاء الأصلية</strong> (الطعن المباشر لبطلان القانون)، و(2) <strong>الدفع بعدم الدستورية / الامتناع</strong> (إثارة الدفع أثناء نظر قضية فرعية أمام المحكمة).</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </li>
-              </ul>
-            `,
-            arSummary:
-              'الدستور هو الوثيقة القانونية الأسمى في الدولة، وتضمن الرقابة على دستورية القوانين عدم صدور أي تشريع عادي يخالف أحكامه وقواعده السامية.',
-            idTrans: `
-              <p>Konstitusi adalah hukum tertinggi negara yang mengatur bentuk negara, sistem pemerintahan, wewenang kekuasaan, serta hak dan kebebasan individu. Berdasarkan bentuknya ada konstitusi tidak tertulis (<em>'urfi</em>) dan tertulis (<em>maktub</em>). Keunggulan konstitusi tertulis adalah ketepatan/kejelasan (<em>ad-diqqah wal wudhuh</em>) serta kemampuan mengikuti perkembangan zaman (<em>muwakabah at-tathawwurat</em>). Empat cara penyusunannya: Pemberian/Hibah (<em>Minhah</em>), Kontrak (<em>'Aqd</em>), Dewan Konstituante (<em>Jam'iyyah Ta'sisiyyah</em>), dan Referendum (<em>Istifta' Sya'bi</em>). Berdasarkan cara amandemennya ada yang fleksibel (<em>marin</em>) dan kaku (<em>jamid</em>). Pengawasan konstitusionalitas UU terbagi menjadi Pengawasan Politik (sebelum UU disahkan) dan Pengawasan Yudikatif (melalui gugatan pembatalan langsung atau eksepsi inkonstitusionalitas dalam sidang).</p>
-            `,
-            idSyarah: `
-              <p>Empat cara penyusunan konstitusi sebenarnya mencerminkan tingkat demokrasi: dari yang paling otoriter (<strong>المنحة</strong> — murni pemberian raja), kompromi (<strong>العقد</strong> — raja dan rakyat), perwakilan (<strong>الجمعية التأسيسية</strong> — dewan terpilih), hingga demokrasi langsung (<strong>الاستفتاء الشعبي</strong> — rakyat voting langsung).</p>
-            `,
-            examTrap:
-              "ID: Bedakan waktu pengawasan: الرقابة السياسية terjadi sebelum UU disahkan, sedangkan الرقابة القضائية terjadi setelah UU berlaku (via Da'wa al-Ilgha' atau Ad-Daf' bi 'Adam ad-Dusturiyyah). | AR: الرقابة السياسية تكون سابقة (قبل إصدار القانون)، أما الرقابة القضائية فتكون لاحقة، ولها صورتان: دعوى الإلغاء الأصلية، والدفع بعدم الدستورية (الامتناع).",
-          },
-        ],
+            "id": "b2_3",
+            "branch": "b2",
+            "arTitle": "الفصل التاسع: النظام الأساسي للحكم",
+            "idTitle": "Fashl 9: Sistem Dasar Pemerintahan",
+            "arSyarah": "<p>يمثل <strong>النظام الأساسي للحكم</strong> الصادر بالأمر الملكي رقم <strong>(أ/90)</strong> بتاريخ <strong>27/8/1412هـ (1992م)</strong> الوثيقة الدستورية المكتوبة للمملكة العربية السعودية. وتبدأ الدراسة المقررة فيه من المبحث الثاني (السمات العامة) مروراً بمقومات المجتمع والحكم وهيئة البيعة والملك وولي العهد، وصولاً إلى سلطات الدولة والحقوق والواجبات والشؤون المالية.</p>",
+            "arSummary": "ينظم النظام الأساسي للحكم (1412هـ) هيكلية الدولة وسلطاتها وحقوق الأفراد في إطار مرجعية الشريعة الإسلامية ومبادئ العدل والشورى والمساواة.",
+            "idTrans": "<p>Sistem Dasar Pemerintahan (<em>Nidham Asasi lil Hukm</em>) yang terbit via Perintah Raja No. A/90 tanggal 27/8/1412H (1992M) adalah konstitusi tertulis Arab Saudi yang mengatur karakteristik negara, suksesi, wewenang Raja, tiga kekuasaan, hak-kewajiban, dan keuangan negara.</p>",
+            "idSyarah": "<p>Fashl 9 adalah bagian terpenting dari Bab 2. Pastikan menghafal nomor Perintah Raja (<strong>أ/90</strong>), kuorum <em>Hay'at al-Bai'ah</em> (<strong>ثلثين</strong> vs <strong>نصف</strong>), dan 4 instrumen perintah Raja.</p>",
+            "examTrap": "ID: Pahami pecahan kuorum sebelum menghafal bab ini: النصف (1/2), الثلث (1/3), الثلثان (2/3). | AR: صدر النظام الأساسي للحكم بالأمر الملكي رقم (أ/90) بتاريخ 27/8/1412هـ، وتبدأ المادة المقررة من المبحث الثاني.",
+            "children": [
+              {
+                "id": "b2_3_1",
+                "branch": "b2",
+                "arTitle": "المبحث الثاني إلى الرابع: السمات العامة ومقومات المجتمع والحكم",
+                "idTitle": "Karakteristik Umum, Fondasi Masyarakat, dan Prinsip Pemerintahan",
+                "arSyarah": "<ul><li><strong>الخصائص العامة للنظام الأساسي للحكم:</strong><ul><li><strong>شكلياً:</strong> دستور مكتوب، صدر بطريقة <strong>المنحة</strong>، مختصر، ودائم.</li><li><strong>موضوعياً:</strong> يأخذ بالاتجاه العربي والإسلامي، ويحترم الملكيتين العامة والخاصة، ويقيم حكومة <strong>وراثية وشورية</strong>.</li></ul></li><li><strong>السمات الأربع الرئيسة:</strong><ol><li><strong>الانتماء العربي والإسلامي:</strong> المادة (1) دولة عربية إسلامية دينها الإسلام ودستورها كتاب الله وسنة رسوله؛ المادة (2) عيدا الفطر والأضحى؛ المادة (3) علم الدولة تتوسطه (لا إله إلا الله محمد رسول الله).</li><li><strong>صيانة الحقوق وكفالة الحريات:</strong> النص عليها لحسم إلزاميتها (والسكوت عن حق لا يعني نفيه). وتنحصر <strong>الواجبات العامة في 4 مسائل:</strong> (1) الدفاع عن العقيدة والمجتمع والوطن، (2) حماية الأموال العامة، (3) التقيد بالأنظمة والآداب العامة، (4) الحفاظ على الوحدة الوطنية.</li><li><strong>المرونة وعدم الجمود:</strong> يُعدل بأمر ملكي بسهولة، مع <strong>جمود مطلق</strong> في النصوص القطعية (سمو الشريعة، نظام الحكم، الحقوق والحريات).</li><li><strong>التحديث والتطوير:</strong> النهوض بالمجتمع والمراجعة المستمرة للنصوص.</li></ol></li><li><strong>مقومات المجتمع:</strong> <strong>الأسرة</strong> هي نواة المجتمع وركيزته، تُربى على العقيدة والولاء وحب الوطن، وتكفل الدولة المواطن وأسرته في الطوارئ والمرض والعجز والشيخوخة والضمان الاجتماعي.</li><li><strong>مقومات الحكم (3 مبادئ وفق الشريعة):</strong> <strong>العدل</strong> (للجميع حكاماً ومحكومين)، و<strong>الشورى</strong> (تأسست مؤسسياً بعد دخول مكة)، و<strong>المساواة</strong> (للمواطنين وكذلك للأجانب المقيمين في الحقوق والحريات).</li></ul>",
+                "arSummary": "يجمع النظام الأساسي بين مرونة التحديث وثبات الهوية الإسلامية، مرتكزاً على الأسرة كمقوم للمجتمع وعلى العدل والشورى والمساواة كمقومات للحكم.",
+                "idTrans": "<p>Secara formil, UUD Saudi tertulis, melalui metode hibah (<em>Minhah</em>), ringkas, dan permanen; secara materiil bercorak Arab-Islam, menghormati milik umum/pribadi, dan berbentuk monarki-syura. Empat cirinya: Identitas Arab-Islam (Pasal 1, 2, 3), Jaminan Hak &amp; 4 Kewajiban Umum, Fleksibilitas (diubah via <em>Amr Malaki</em>, kecuali hukum qathi' Syariat), dan Modernisasi. Fondasi masyarakat adalah Keluarga; fondasi pemerintahan adalah Keadilan, Syura, dan Kesetaraan (termasuk bagi ekspatriat/penduduk asing).</p>",
+                "idSyarah": "<p>Perhatikan <strong>4 Kewajiban Umum</strong> dan fakta bahwa prinsip <strong>المساواة (Kesetaraan)</strong> juga mencakup orang asing yang tinggal di Arab Saudi (<em>الأجانب المقيمين</em>).</p>",
+                "examTrap": "ID: UUD Saudi bersifat مرن (Fleksibel) secara prosedural (cukup Amr Malaki), namun جامد مطلقاً (Kaku mutlak) pada prinsip Syariat, sistem pemerintahan, dan HAM. | AR: لم يستثن النظام الأساسي للحكم الأجانب المقيمين من حق المساواة في الحقوق والحريات."
+              },
+              {
+                "id": "b2_3_2",
+                "branch": "b2",
+                "arTitle": "المبحث الخامس إلى الثامن: هيئة البيعة، توارث الحكم، صلاحيات الملك، وولاية العهد",
+                "idTitle": "Dewan Baiat, Suksesi, Wewenang Raja, dan Putra Mahkota",
+                "arSyarah": "<ul><li><strong>هيئة البيعة:</strong> هيئة مكلفة بالدعوة لمبايعة ولي العهد ملكاً، واختيار ولي العهد، وتشكيل مجلس مؤقت للحكم.<ul><li><strong>التشكيل:</strong> (1) أبناء الملك عبدالعزيز، (2) أحد أبناء كل متوفى/معتذر/عاجز، (3) اثنان يعينهما الملك (من أبنائه ومن أبناء ولي العهد).</li><li><strong>شروط العضوية ومدتها:</strong> من أبناء المؤسس أو أحفاده، <strong>العمر ≥ 22 سنة</strong>، الصلاح والكفاية. مدتها <strong>4 سنوات غير قابلة للتجديد</strong> (إلا باتفاق إخوته وموافقة الملك). يرأسها <strong>أكبر الأعضاء سناً</strong> من أبناء المؤسس ثم من أبناء الأبناء.</li><li><strong>الاجتماعات والتصويت:</strong> اجتماعاتها <strong>سرية</strong> بموافقة الملك، والتصويت <strong>بالاقتراع السري</strong>. النصاب: في العادية <strong>ثلثا (2/3)</strong> الأعضاء وتصدر القرارات بأغلبية الحاضرين (وعند التساوي يرجح صوت الرئيس)؛ في الطارئة <strong>نصف (1/2)</strong> الأعضاء وتصدر القرارات بموافقة <strong>ثلثي (2/3)</strong> الحاضرين.</li><li><strong>المجلس المؤقت للحكم (5 أعضاء):</strong> يُشكل عند عجز الملك وولي العهد معاً (بتقرير <strong>اللجنة الطبية</strong>: المسؤول الطبي للعيادات الملكية + المدير الطبي لمستشفى الملك فيصل التخصصي + 3 عمداء كليات طب) أو وفاتهما معاً؛ ولا يجوز له تعديل النظام الأساسي أو حل مجلسي الوزراء أو الشورى، وتختار الهيئة الملك الجديد خلال <strong>7 أيام</strong>.</li><li><strong>التحقيق مع العضو:</strong> لجنة تحقيق من 3 أعضاء ← رفع للهيئة ← التوصية بإسقاط العضوية وعرضها على الملك. <em>(وللهيئة أمين عام يعينه الملك)</em>.</li></ul></li><li><strong>توارث الحكم وشروط الملك وولي العهد (3):</strong> الذكورية، النسب (سلالة الملك عبدالعزيز)، والأصلح (جسداً ونفساً وديناً ودنيا).</li><li><strong>صلاحيات الملك وأساليب ممارستها (الأدوات الأربع — مهم جداً للاختبار):</strong><ul><li>الملك هو رئيس الدولة ورئيس مجلس الوزراء والقائد الأعلى للقوات المسلحة ومرجع السلطات الثلاث، ويعاونه <strong>الديوان الملكي</strong> كهمزة وصل.</li></ul><table><thead><tr><th>الأداة الملكية</th><th>التعريف والفرق الجوهري</th></tr></thead><tbody><tr><td><strong>المرسوم الملكي</strong></td><td>قرار مكتوب يصدره الملك بصفته رئيساً للدولة <strong>بعد عرض الموضوع وإقراره من مجلسي الشورى والوزراء</strong>.</td></tr><tr><td><strong>الأمر الملكي</strong></td><td>قرار مكتوب يعبر عن الإرادة الملكية <strong>دون مشاركة مجلسي الشورى والوزراء</strong> (كتعيين الوزراء وإصدار الأنظمة الأساسية).</td></tr><tr><td><strong>الأمر السامي</strong></td><td>إرادة ملكية في شأن من شؤون الدولة تصدر <strong>شفاهة أو كتابة</strong>.</td></tr><tr><td><strong>التوجيه الملكي</strong></td><td>إرادة ملكية <strong>شفاهة أو كتابة بلا شكل معين</strong> لمتابعة أحوال المواطنين أو نشاط الأجهزة الحكومية.</td></tr></tbody></table></li><li><strong>ولاية العهد:</strong> يختار الملك (1 أو 2 أو 3) أو يطلب من الهيئة الترشيح خلال <strong>10 أيام</strong> من مبايعته؛ وإذا اختلفا تصوّت الهيئة بين مرشحها ومرشح الملك. ولي العهد متفرغ لولاية العهد وما يكلفه به الملك (التفويض، النيابة عند سفر الملك، تولي منصب عام).</li></ul>",
+                "arSummary": "تضمن هيئة البيعة انتقال الحكم بسلاسة وشرعية، بينما يمارس الملك صلاحياته الدستورية عبر أربع أدوات نظامية دقيقة لكل منها نطاقها.",
+                "idTrans": "<p>Dewan Baiat (<em>Hay'at al-Bai'ah</em>) terdiri dari putra/cucu Raja Abdulaziz (syarat umur ≥22 thn, masa jabatan 4 thn). Rapat rahasia; kuorum biasa 2/3 (keputusan mayoritas), kuorum darurat 1/2 (keputusan 2/3). Jika Raja &amp; Putra Mahkota berhalangan tetap/wafat bersamaan (via Komite Medis 5 orang), dibentuk Dewan Pemerintahan Sementara (5 anggota; dilarang ubah UUD atau bubarkan Kabinet/Syura) dan Raja baru dipilih dalam 7 hari. Empat instrumen Raja: <em>Marsum Malaki</em> (lewat Syura &amp; Kabinet), <em>Amr Malaki</em> (langsung tanpa Syura/Kabinet), <em>Amr Sami</em> (lisan/tertulis untuk urusan negara), dan <em>Tawjih Malaki</em> (lisan/tertulis tanpa format baku untuk pantau rakyat/instansi). Putra Mahkota dipilih dalam 10 hari pasca-baiat Raja.</p>",
+                "idSyarah": "<p><strong>Wajib hafal untuk ujian final:</strong> Perbedaan <strong>المرسوم الملكي</strong> (harus lewat Majelis Syura &amp; Kabinet dulu) vs <strong>الأمر الملكي</strong> (langsung dari Raja tanpa lewat keduanya). Hafalkan juga angka: umur Dewan Baiat <strong>22 thn</strong>, pilih Raja baru <strong>7 hari</strong>, pilih Putra Mahkota <strong>10 hari</strong>.</p>",
+                "examTrap": "ID: Dewan Pemerintahan Sementara (5 anggota) tidak boleh mengubah UUD atau membubarkan Dewan Menteri/Majelis Syura. | AR: أساليب ممارسة الملك لصلاحياته الأربع (المرسوم، الأمر الملكي، الأمر السامي، التوجيه الملكي) غالباً لا يخلو منها أي اختبار نهائي."
+              },
+              {
+                "id": "b2_3_3",
+                "branch": "b2",
+                "arTitle": "المبحث التاسع إلى الرابع عشر: سلطات الدولة، الحقوق والواجبات، والشؤون المالية",
+                "idTitle": "Lembaga Kekuasaan Negara, Hak-Kewajiban, dan Keuangan",
+                "arSyarah": "<ul><li><strong>سلطات الدولة الثلاث (تتعاون وتتكامل ويكون الملك مرجعها):</strong><ol><li><strong>السلطة القضائية:</strong> تتولاها المحاكم المستقلة وتطبق أحكام الشريعة الإسلامية.</li><li><strong>السلطة التنفيذية:</strong> يتولاها مجلس الوزراء والوزارات والهيئات الحكومية.</li><li><strong>السلطة التنظيمية:</strong> <em>(ولا تُسمى تشريعية لأن المشرع هو الله)</em>، يتولاها مجلس الوزراء ومجلس الشورى لإصدار الأنظمة واللوائح.</li></ol></li><li><strong>الحقوق والواجبات:</strong> تكفل الدولة حقوق الإنسان والأمن والعمل والرعاية الاجتماعية والصحية والتعليم وحرمة المساكن والملكية الخاصة؛ مقابل التزام المواطن بالدفاع عن الدين والوطن والحفاظ على الوحدة الوطنية.</li><li><strong>الشؤون المالية والإدارية:</strong> تنظيم الميزانية العامة للدولة، وجباية الزكاة والضرائب وفق الأنظمة، وخضوع جميع التصرفات المالية للرقابة المالية والإدارية.</li></ul>",
+                "arSummary": "تتكامل السلطات الثلاث تحت مظلة الملك مع استقلال القضاء، وتكفل الدولة الحقوق وتخضع المال العام للرقابة النظامية.",
+                "idTrans": "<p>Tiga kekuasaan negara di bawah rujukan Raja: Yudikatif (Pengadilan independen berbasis Syariat), Eksekutif (Dewan Menteri dan kementerian), dan Regulasi/<em>Tandhimiyyah</em> (Dewan Menteri &amp; Majelis Syura). Negara menjamin HAM, keamanan, pekerjaan, kesehatan, pendidikan, dan milik pribadi; warga wajib membela agama, negara, dan persatuan. Urusan keuangan mengatur APBN, zakat/pajak, dan audit keuangan.</p>",
+                "idSyarah": "<p>Ingat filosofi penamaan di Saudi: legislatif disebut <strong>السلطة التنظيمية</strong> (kekuasaan pengatur), bukan <em>Tasyri'iyyah</em>, karena pembuat syariat mutlak hanyalah Allah SWT.</p>",
+                "examTrap": "ID: Bagian ini melengkapi potongan akhir Fashl 9 yang terlewat di PDF NAJ.M agar 100% sesuai silabus (hal. 206–243). | AR: تُسمى السلطة المختصة بإصدار الأنظمة في المملكة (السلطة التنظيمية) ويتولاها مجلسا الوزراء والشورى."
+              }
+            ]
+          }
+        ]
       },
-
-      // ==================== BRANCH 2: BAB 2 ====================
       {
-        id: 'b2',
-        branch: 'b2',
-        arTitle: 'الباب الثاني: بناء الدولة العربية السعودية ونظامها السياسي والدستوري',
-        idTitle: 'Bab 2: Pembangunan Negara Arab Saudi serta Sistem Politik dan Konstitusinya',
-        arSyarah: `
-          <p>يتناول هذا الباب الخصوصية السياسية والدستورية للمملكة العربية السعودية عبر ثلاثة فصول مقررة (بعد حذف الفصل السادس بالكامل):</p>
-          <ul>
-            <li><strong>الفصل السابع:</strong> القانون الدستوري السعودي (النشأة والتطور والمصادر، ص 157–172).</li>
-            <li><strong>الفصل الثامن:</strong> المقومات القانونية (الدستورية) لقيام المملكة العربية السعودية (ص 173–200).</li>
-            <li><strong>الفصل التاسع:</strong> النظام الأساسي للحكم (بدءاً من المبحث الثاني، ص 206–243).</li>
-          </ul>
-        `,
-        arSummary:
-          'يجمع النظام السياسي والدستوري السعودي بين الأصالة الإسلامية المتمثلة في حاكمية الشريعة، والمعاصرة المتمثلة في البناء المؤسسي والأنظمة الأساسية الحديثة.',
-        idTrans: `
-          <p>Bab ini membahas kekhususan politik dan konstitusi Kerajaan Arab Saudi melalui tiga <em>fashl</em> aktif (setelah penghapusan penuh Bab 6): Hukum Konstitusi Saudi (Bab 7), Syarat Hukum Berdirinya Kerajaan Arab Saudi (Bab 8), dan Sistem Dasar Pemerintahan (Bab 9, mulai Mabhath 2).</p>
-        `,
-        idSyarah: `
-          <p>Jika Bab 1 adalah teori umum, maka Bab 2 adalah "studi kasus" langsung pada Kerajaan Arab Saudi. Benang merah seluruh Bab 2 adalah bagaimana Syariat Islam menjadi konstitusi tertinggi yang dipadukan dengan lembaga negara modern.</p>
-        `,
-        examTrap:
-          'ID: Kunci jawaban untuk setiap pertanyaan tentang perbedaan sistem Saudi dengan sistem Barat adalah: المرجعية العليا للشريعة الإسلامية (Rujukan tertinggi adalah Syariat Islam). | AR: تذكّر دائماً أن الفصل السادس محذوف بالكامل، وأن خصوصية النظام السعودي تنبع من المرجعية العليا للشريعة الإسلامية.',
-        children: [
+        "id": "b3",
+        "branch": "b3",
+        "arTitle": "الباب الثالث: السلطات العامة في المملكة العربية السعودية",
+        "idTitle": "Bab 3: Lembaga-lembaga Kekuasaan Umum di Kerajaan Arab Saudi",
+        "arSyarah": "<p>يركز المقرر في الباب الثالث على الهيئتين الرئيسيتين الممارستين للسلطتين التنفيذية والتنظيمية في المملكة العربية السعودية:</p>\n<ul><li><strong>الفصل الحادي عشر:</strong> مجلس الوزراء كسلطة تنفيذية وتنظيمية.</li><li><strong>الفصل الثاني عشر:</strong> مجلس الشورى.</li></ul>",
+        "arSummary": "يكشف الباب الثالث عن البناء المؤسسي الدقيق وآليات العمل الداخلي لمجلسي الوزراء والشورى في النظام السعودي.",
+        "idTrans": "<p>Bab Ketiga membahas secara rinci dua lembaga utama pelaksana kekuasaan eksekutif dan regulasi di Arab Saudi yang masuk silabus: Dewan Menteri (Fashl 11) dan Majelis Syura (Fashl 12).</p>",
+        "idSyarah": "<p>Fokus Bab 3 adalah membandingkan detail teknis (syarat umur, kuorum, sifat rapat, komite, dan wewenang) antara <strong>مجلس الوزراء</strong> dan <strong>مجلس الشورى</strong>.</p>",
+        "examTrap": "ID: Bandingkan selalu antara Dewan Menteri dan Majelis Syura (umur, sifat rapat terbuka/tertutup, dan kuorum darurat). | AR: انتبه للمقارنة المستمرة بين مجلس الوزراء ومجلس الشورى في الشروط والنصاب وعلنية الجلسات.",
+        "children": [
           {
-            id: 'b2_1',
-            branch: 'b2',
-            arTitle: 'الفصل السابع: القانون الدستوري السعودي',
-            idTitle: 'Bab 2.1: Hukum Konstitusi Arab Saudi',
-            arSyarah: `
-              <ul>
-                <li>
-                  <strong>المبحث الأول: نشأة وتطور القانون الدستوري السعودي (بدءاً من ص 157):</strong>
-                  <ul>
-                    <li><strong>الدولتان الأولى والثانية:</strong> قامت الدولة على <strong>اتفاق الدرعية</strong> التاريخي بين <strong>الإمام محمد بن سعود</strong> و<strong>الشيخ محمد بن عبدالوهاب</strong>، واعتمدت المرجعية على القرآن والسنة والأعراف السائدة ونظام الإمامة.</li>
-                    <li>
-                      <strong>القانون الدستوري السعودي المعاصر (عهد الملك عبدالعزيز وما بعده):</strong>
-                      <ul>
-                        <li><strong>1345هـ / 1926م:</strong> صدور <strong>التعليمات الأساسية للمملكة الحجازية</strong>.</li>
-                        <li><strong>1350هـ / 1931م:</strong> تأسيس <strong>النيابة العامة</strong> و<strong>مجلس الوكلاء</strong>.</li>
-                        <li><strong>1373هـ / 1953م:</strong> إنشاء <strong>مجلس الوزراء</strong>.</li>
-                        <li><strong>1412هـ / 1992م:</strong> إصدار <strong>الأنظمة الأساسية</strong>.</li>
-                      </ul>
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <strong>المبحث الثاني: مصادر القانون الدستوري السعودي:</strong>
-                  <ul>
-                    <li><strong>تعريف القانون الدستوري السعودي:</strong> مجموعة القواعد القانونية التي تحدد شكل الدولة السعودية، ونظام الحكم فيها، وطريقة ممارسة السلطة، والعلاقة بين الدولة والأفراد، والحقوق والحريات العامة، <strong>والمستمدة من الشريعة الإسلامية والأنظمة الوطنية</strong>.</li>
-                    <li>
-                      <strong>المصادر الرئيسية الخمسة:</strong>
-                      <ol>
-                        <li><strong>الشريعة الإسلامية:</strong> المرجعية العليا والأساسية لكل الأنظمة (القرآن الكريم والسنة النبوية).</li>
-                        <li><strong>الأعراف الدستورية المحلية:</strong> مثل مبدأ الشورى، والمجلس المفتوح، ونظام الملازمة والبيعة.</li>
-                        <li>
-                          <strong>الأنظمة (القوانين) الدستورية الوطنية:</strong>
-                          <ul>
-                            <li><strong>تعريف النظام:</strong> القواعد التنظيمية المكتوبة الصادرة من السلطة المختصة (<strong>أمر ملكي</strong> أو <strong>مرسوم ملكي</strong>).</li>
-                            <li>تشمل <strong>الأنظمة الأساسية الخمسة:</strong> (1) النظام الأساسي للحكم، (2) نظام مجلس الوزراء، (3) نظام مجلس الشورى، (4) نظام المناطق، (5) نظام هيئة البيعة.</li>
-                          </ul>
-                        </li>
-                        <li><strong>أحكام وقواعد القانون الدستوري العام:</strong> المبادئ المستقرة التي لا تتصادم مع الشريعة.</li>
-                        <li><strong>المعاهدات والاتفاقيات الدولية:</strong> التي انضمت إليها المملكة وصادقت عليها بمرسوم ملكي.</li>
-                      </ol>
-                    </li>
-                  </ul>
-                </li>
-              </ul>
-            `,
-            arSummary:
-              'يستمد القانون الدستوري السعودي خصوصيته من جعل الشريعة الإسلامية حاكمة على جميع الأنظمة، مع الجمع بين الأعراف المستقرة والتنظيمات الحديثة المتمثلة في الأنظمة الأساسية الصادرة عن ولي الأمر.',
-            idTrans: `
-              <ul>
-                <li><strong>Sejarah &amp; Perkembangan:</strong> Pada Negara Saudi Pertama dan Kedua, negara berdiri di atas <em>Perjanjian Dir'iyyah</em> antara Imam Muhammad bin Saud dan Syekh Muhammad bin Abdul Wahhab dengan rujukan Al-Qur'an, Sunnah, kebiasaan lokal, dan sistem Imamah. Di era modern (Raja Abdulaziz dst.), lahir <em>Instruksi Dasar Kerajaan Hijaz</em> (1345 H/1926 M), <em>Perwakilan Umum</em> &amp; <em>Dewan Agen</em> (1350 H/1931 M), <em>Dewan Menteri</em> (1373 H/1953 M), hingga <em>Peraturan-peraturan Dasar</em> (1412 H/1992 M).</li>
-                <li><strong>Definisi &amp; Sumber:</strong> Hukum Konstitusi Saudi adalah kaidah hukum penentu bentuk negara, pemerintahan, kekuasaan, dan hak warga yang bersumber dari Syariat Islam dan peraturan nasional. Lima sumbernya: (1) Syariat Islam, (2) Kebiasaan konstitusional lokal (Syura, Majelis Terbuka, Baiat), (3) Peraturan Nasional (<em>Nidham</em>, dikeluarkan via <em>Amr Malaki</em> atau <em>Marsum Malaki</em>, mencakup 5 Peraturan Dasar), (4) Prinsip Hukum Konstitusi Umum yang selaras Syariat, dan (5) Perjanjian Internasional yang diratifikasi via Dekrit Raja.</li>
-              </ul>
-            `,
-            idSyarah: `
-              <p>Hafalkan 4 tahun emas evolusi kelembagaan Saudi: <strong>1345 H</strong> (Instruksi Dasar Hijaz) → <strong>1350 H</strong> (Dewan Agen) → <strong>1373 H</strong> (Dewan Menteri) → <strong>1412 H</strong> (5 Peraturan Dasar/UUD). Perhatikan pula mengapa Saudi tidak memakai kata <em>Qanun</em>: karena <em>Qanun</em> berkonotasi hukum buatan manusia yang lepas dari wahyu, sehingga mereka memakai kata <strong>النظام (An-Nidham)</strong> yang tunduk di bawah Syariat.</p>
-            `,
-            examTrap:
-              'ID: Di Arab Saudi, istilah resmi untuk undang-undang adalah النظام (An-Nidham), bukan Al-Qanun. Hafalkan juga daftar 5 Peraturan Dasar (الأنظمة الأساسية الخمسة). | AR: يُستخدم في المملكة مصطلح (النظام) بدلاً من (القانون)، ويصدر بأمر ملكي أو مرسوم ملكي، والأنظمة الأساسية خمسة: الحكم، مجلس الوزراء، مجلس الشورى، المناطق، وهيئة البيعة.',
+            "id": "b3_1",
+            "branch": "b3",
+            "arTitle": "الفصل الحادي عشر: مجلس الوزراء كسلطة تنفيذية وتنظيمية",
+            "idTitle": "Fashl 11: Dewan Menteri sebagai Kekuasaan Eksekutif dan Regulasi",
+            "arSyarah": "<p>يحتل مجلس الوزراء هرم السلطة التنفيذية والتنظيمية في المملكة، ويشارك الملك في رسم السياسة الداخلية والخارجية، وقد تدرج في نشأته من النيابة العامة فمجلس الوكلاء حتى أصبح بصورته المؤسسية الحالية.</p>",
+            "arSummary": "يمارس مجلس الوزراء السلطتين التنفيذية والتنظيمية عبر هيكل إداري ولجان وأجهزة متخصصة تضمن كفاءة العمل الحكومي.",
+            "idTrans": "<p>Dewan Menteri menduduki puncak kekuasaan eksekutif dan regulasi, merumuskan kebijakan dalam dan luar negeri bersama Raja, berevolusi dari <em>Niyabah 'Ammah</em> dan <em>Majlis Wukala'</em>.</p>",
+            "idSyarah": "<p>Dewan Menteri unik karena memegang dua fungsi sekaligus: <strong>تنفيذية</strong> (eksekutif) dan <strong>تنظيمية</strong> (regulasi/legislasi).</p>",
+            "examTrap": "ID: Raja Abdulaziz wafat satu bulan setelah membentuk Dewan Menteri pertama sebelum dewan sempat bersidang. | AR: توفي الملك عبدالعزيز بعد مضي شهر على تأسيس أول مجلس للوزراء قبل أن يبدأ مزاولة أعماله.",
+            "children": [
+              {
+                "id": "b3_1_1",
+                "branch": "b3",
+                "arTitle": "نشأة مجلس الوزراء (من مجلس الوكلاء) وتشكيله وشروط عضويته",
+                "idTitle": "Sejarah (dari Dewan Agen), Komposisi, dan Syarat Keanggotaan",
+                "arSyarah": "<ul><li><strong>مجلس الوكلاء (مارس مهامه 23 عاماً):</strong> شُكل برئاسة النائب العام (الأمير فيصل) وعضوية وكلاء الخارجية والمالية ومجلس الشورى. كان يجتمع ليلياً (مرة أسبوعياً) ثم يومياً (مرتين أسبوعياً على الأقل)، ويصدر قراراته بالأكثرية.</li><li><strong>نشأة مجلس الوزراء وتشكيله (لا يوجد سقف محدد لعدد الوزراء):</strong><ol><li><strong>رئيس مجلس الوزراء</strong> (الملك).</li><li><strong>نواب رئيس المجلس</strong> (جرى العرف على نائبين: أول وثانٍ).</li><li><strong>الوزراء العاملون</strong> (أصحاب الحقائب الوزارية).</li><li><strong>وزراء الدولة</strong> (وزراء بلا حقيبة يعينون بأمر ملكي).</li><li><strong>مستشارو الملك</strong> المعينون أعضاءً بأمر ملكي.</li></ol></li><li><strong>شروط العضوية (3):</strong> سعودي الجنسية بالأصل والمنشأ، مشهود له بالصلاح والكفاية، غير محكوم بجريمة مخلة بالدين والشرف. <em>(لاحظ: لم يشترط النظام سناً محددة بخلاف الشورى)</em>.</li><li><strong>أداء القسم:</strong> أمام الملك أو نائبه قبل مباشرة العمل؛ وتُعاد عند النقل لوزارة أخرى، <strong>ولا تُعاد</strong> عند التكليف بالنيابة.</li><li><strong>المدة والمحظورات:</strong> مدة التشكيلة <strong>4 سنوات</strong> (ويستمر إن لم يُعد تشكيله). ويُحظر على الوزير: (1) الجمع مع وظيفة حكومية أخرى إلا لضرورة يراها الرئيس، (2) شراء/استئجار أملاك الدولة، (3) بيع/تأجير أملاكه للحكومة، (4) مزاولة عمل تجاري أو مالي أو إدارة شركة. ويُحاكم الوزراء بموجب نظام خاص.</li></ul>",
+                "arSummary": "خلف مجلس الوزراء مجلس الوكلاء بعد 23 عاماً، ويتشكل من خمس فئات لمدة 4 سنوات مع شروط صارمة للقسم والمحظورات.",
+                "idTrans": "<p>Dewan Agen bertugas 23 tahun sebelum digantikan Dewan Menteri. Komposisi Dewan Menteri (tanpa batas jumlah): Raja sebagai Ketua, Wakil Ketua (biasanya 2), Menteri berportofolio, Menteri Negara (tanpa portofolio, via <em>Amr Malaki</em>), dan Penasihat Raja (via <em>Amr Malaki</em>). Syarat: WNA Saudi asli, saleh/kompeten, tak pernah dipidana pelanggaran agama/kehormatan. Sumpah diulang jika pindah kementerian, tidak diulang jika hanya pelaksana tugas. Masa jabatan 4 tahun; dilarang rangkap jabatan, transaksi properti dengan negara, atau berbisnis/mengelola perusahaan.</p>",
+                "idSyarah": "<p>Pembeda penting untuk ujian: Dewan Menteri <strong>tidak</strong> mensyaratkan batas usia minimal 30 tahun (berbeda dengan Majelis Syura yang wajib ≥ 30 tahun).</p>",
+                "examTrap": "ID: Menteri yang diangkat dengan Amr Malaki sebagai anggota kabinet tanpa portofolio: وزراء الدولة dan مستشارو الملك. | AR: يُعاد القسم عند نقل الوزير لوزارة أخرى، ولا يُعاد عند شغل الحقيبة بالنيابة (التكليف)."
+              },
+              {
+                "id": "b3_1_2",
+                "branch": "b3",
+                "arTitle": "صلاحيات الرئيس والوزراء، اختصاصات المجلس، مراحل إصدار النظام والاتفاقيات",
+                "idTitle": "Wewenang Presiden & Menteri, Tugas Dewan, Tahap Legislasi & Traktat",
+                "arSyarah": "<ul><li><strong>صلاحيات رئيس المجلس:</strong> رئاسة الجلسات، تعيين وإعفاء الأعضاء، مساءلة الأعضاء، توجيه السياسة العامة، التوقيع على القرارات، الإشراف على الوزارات، ومراقبة التنفيذ.</li><li><strong>صلاحيات الوزير (5 أنواع):</strong> سياسية، نظامية (اقتراح الأنظمة)، تنظيمية، إدارية، وتفويضية. <em>(التفويض يكون بقرار مكتوب، لا يعفي من المسؤولية، لا يجوز تفويض الغير إلا بموافقة الوزير، وينتهي بـ 5 حالات: انتهاء المدة، انتهاء الغرض، الإلغاء، شغور الوظيفة، <strong>مضي 3 أشهر</strong> على تعيين وزير جديد)</em>. وتترتب مسؤولية جماعية وفردية.</li><li><strong>اختصاصات المجلس:</strong> تنظيمية (إقرار وتعديل الأنظمة والمعاهدات)، تنفيذية (مراقبة التنفيذ، إحداث المصالح العامة، لجان التحري)، مالية (القروض، الميزانية السنوية، الحساب الختامي)، وخارجية (السيادة، الأمن الدولي، التضامن العربي والإسلامي).</li><li><strong>مراحل إصدار النظام بمرسوم ملكي (5 مراحل — مهم جداً):</strong><ol><li><strong>الاقتراح:</strong> يُعرض كمشروع، فإن قُبل أُحيل للجان المختصة وهيئة الخبراء (وإن رُفض لا يُعاد إلا لضرورة).</li><li><strong>المناقشة والتصويت:</strong> مناقشة تقرير اللجنة والتصويت عليه.</li><li><strong>الإقرار:</strong> موافقة مجلس الوزراء على المشروع.</li><li><strong>التصديق:</strong> موافقة الملك وإصداره بمرسوم ملكي.</li><li><strong>النشر والنفاذ:</strong> النشر في الجريدة الرسمية (<strong>أم القرى</strong>).</li></ol></li><li><strong>إجراءات عقد الاتفاقيات الدولية (ملخص الـ 13 خطوة):</strong> لا توقيع إلا بتفويض ← الرفع للديوان الملكي بتقرير ونسخ معتمدة وترجمة مختومة ← الدراسة بمجلس الوزراء وتفويض التوقيع ← رفع النسخة الموقعة ← الإحالة لمجلس الشورى لإبداء الرأي ← حفظ الأصل بالمركز الوطني للوثائق ← النشر في (أم القرى) <em>(وعدم النشر لا يحول دون التطبيق)</em> ← التنفيذ والمخاطبة عبر وزارة الخارجية ← التعديل/الإنهاء بالطريقة ذاتها مع إبلاغ الديوان الملكي، وبما لا يخل باتفاقية فيينا.</li></ul>",
+                "arSummary": "تخضع عملية إصدار الأنظمة لخمس مراحل دقيقة تنتهي بالنشر في (أم القرى)، كما تمر الاتفاقيات الدولية بإجراءات نظامية وتفويضية محكمة.",
+                "idTrans": "<p>Menteri memiliki 5 wewenang (politik, regulasi, organisasi, administratif, delegasi—delegasi tertulis, tak menghapus tanggung jawab, berakhir dalam 5 kondisi termasuk 3 bulan setelah menteri baru dilantik). Dewan Menteri berwenang di bidang regulasi, eksekutif, keuangan (pinjaman, APBN, laporan akhir), dan luar negeri. Lima tahap legislasi via <em>Marsum Malaki</em>: Usulan → Diskusi &amp; Voting → Pengesahan Dewan Menteri → Ratifikasi Raja → Publikasi di Lembaran Resmi (<em>Ummul Qura</em>). Perjanjian internasional melewati 13 prosedur dari mandat penandatanganan, Kajian Kabinet &amp; Syura, penyimpanan arsip, hingga publikasi di <em>Ummul Qura</em>.</p>",
+                "idSyarah": "<p>Hafalkan urutan <strong>5 Tahap Legislasi</strong>: <strong>الاقتراح ← المناقشة والتصويت ← الإقرار ← التصديق ← النشر والنفاذ</strong>. Bedakan: <strong>الإقرار</strong> = persetujuan Dewan Menteri; <strong>التصديق</strong> = persetujuan/ratifikasi Raja.</p>",
+                "examTrap": "ID: Delegasi wewenang menteri tidak menghapus tanggung jawab (التفويض لا يعفي من المسؤولية) dan berakhir setelah 3 bulan (مضي ثلاثة أشهر) pergantian menteri. | AR: الجريدة الرسمية للدولة هي (أم القرى)، وعدم نشر الاتفاقية الدولية لا يحول دون تطبيق أحكامها."
+              },
+              {
+                "id": "b3_1_3",
+                "branch": "b3",
+                "arTitle": "التنظيم الداخلي، اللجان، المجالس العليا، الأمانة العامة، هيئة الخبراء، والوزارات",
+                "idTitle": "Tata Kerja Internal, Komite, Dewan Tinggi, Sekretariat, Pakar, dan Kementerian",
+                "arSyarah": "<ul><li><strong>التنظيم الداخلي:</strong> يجتمع أسبوعياً في منتصف الأسبوع، <strong>مداولاته سرية</strong> (والأصل سرية الجلسات)، وحق التصويت للأعضاء فقط. <strong>النصاب:</strong> عادية = <strong>ثلثا (2/3)</strong> الأعضاء (القرار بأغلبية الحاضرين وعند التساوي يرجح الرئيس)؛ استثنائية = <strong>نصف (1/2)</strong> الأعضاء (القرار بـ <strong>ثلثي 2/3</strong> الحاضرين). ولا يُتخذ قرار يخص وزارة إلا بحضور وزيرها أو نائبه.</li><li><strong>اللجان والمجالس العليا:</strong><ul><li><strong>اللجنة العامة لمجلس الوزراء:</strong> حلت محل اللجنة التحضيرية (بعد دمج لجان الأنظمة والمالية والإدارية)، تتكون من رئيس و<strong>13 عضواً</strong>، تجتمع أسبوعياً بنصاب <strong>8 أعضاء</strong> منهم الرئيس، وتبت في المعاملات عدا ما يتطلب مرسوماً ملكياً. وتتفرع عنها <strong>اللجنة الفرعية</strong> (رئيس + 4 وزراء دولة). ومن أقدم اللجان: <strong>اللجنة العليا للإصلاح الإداري</strong>.</li><li><strong>المجلسان المرتبطان بمجلس الوزراء (بعد إلغاء 12 مجلساً ولجنة لتفادي الازدواجية):</strong> (1) <strong>مجلس الشؤون السياسية والأمنية</strong> (رئيس + 8 أعضاء)، و(2) <strong>مجلس الشؤون الاقتصادية والتنموية</strong> (رئيس + 21 عضواً).</li></ul></li><li><strong>التشكيلات الإدارية المساندة (جهازان):</strong><ol><li><strong>الأمانة العامة لمجلس الوزراء:</strong> يرأسها أمين عام بمرتبة وزير؛ تختص بالتحضير للجلسات وجداول الأعمال وطباعة القرارات والربط بالجهات الإدارية. <em>(الأمين العام ينظم هيكل الأمانة وميزانيتها ويحضر الجلسات)</em>.</li><li><strong>هيئة الخبراء (سابقاً: شعبة الخبراء):</strong> تضم مستشارين قانونيين وتختص ببحث المعاملات، تحضير ومراجعة مشروعات الأنظمة، دراسة الاتفاقيات، و<strong>وضع الصيغ المناسبة للأوامر السامية والمراسيم الملكية</strong>.</li></ol></li><li><strong>الوزارات:</strong> أكبر أقسام الجهاز التنفيذي (لا قيد على عددها). نشأت <strong>وزارات السيادة</strong> (الخارجية، الداخلية، الدفاع، المالية) <strong>قبل</strong> إنشاء مجلس الوزراء. وتختص بوضع سياستها، تمثيل الدولة، وضع مسودة أنظمتها، التوقيع بالأحرف الأولى على الاتفاقيات، وصياغة اللوائح التنفيذية والتفسيرية.</li></ul>",
+                "arSummary": "تدار أعمال مجلس الوزراء بسرية ونصاب محدد، وتسانده اللجنة العامة ومجلسا الشؤون والأمانة العامة وهيئة الخبراء والوزارات.",
+                "idTrans": "<p>Rapat Dewan Menteri mingguan dan <strong>rahasia</strong>; kuorum biasa 2/3 (keputusan mayoritas), darurat 1/2 (keputusan 2/3). Komite Umum (ketua + 13 anggota, kuorum 8) menangani urusan selain <em>Marsum Malaki</em>, dibantu Sub-komite (ketua + 4 menteri negara). Dua Dewan Tinggi pengganti 12 dewan lama: Dewan Urusan Politik &amp; Keamanan (ketua + 8) dan Dewan Ekonomi &amp; Pembangunan (ketua + 21). Dua badan pendukung: Sekretariat Jenderal (administrasi rapat) dan Badan Pakar/Eksper (perumusan draf UU &amp; teks Dekrit Raja). Kementerian Kedaulatan (Luar Negeri, Dalam Negeri, Pertahanan, Keuangan) berdiri <strong>sebelum</strong> Dewan Menteri.</p>",
+                "idSyarah": "<p>Bedakan peran 2 badan pendukung: <strong>الأمانة العامة</strong> = urusan sekretariat/jadwal/notulen; <strong>هيئة الخبراء</strong> = urusan perumusan bahasa hukum (<em>صياغة الأنظمة</em>).</p>",
+                "examTrap": "ID: Kementerian Kedaulatan (وزارات السيادة) berdiri sebelum Dewan Menteri terbentuk. Rapat Dewan Menteri bersifat rahasia (سرية), berbeda dengan Majelis Syura yang terbuka. | AR: نشأت وزارات السيادة (الخارجية، الداخلية، الدفاع، المالية) قبل إنشاء مجلس الوزراء؛ وفرّق بين اختصاصات الأمانة العامة واختصاصات الأمين العام."
+              }
+            ]
           },
           {
-            id: 'b2_2',
-            branch: 'b2',
-            arTitle: 'الفصل الثامن: المقومات القانونية لقيام المملكة العربية السعودية',
-            idTitle: 'Bab 2.2: Syarat Hukum Berdirinya Kerajaan Arab Saudi',
-            arSyarah: `
-              <ul>
-                <li><strong>المبحث الأول: الشعب:</strong> العنصر البشري الأساسي للدولة، وينظمه قانوناً <strong>نظام الجنسية السعودية</strong> الذي يحدد شروط التمتع بالجنسية وحقوق المواطنة والالتزامات المترتبة عليها.</li>
-                <li>
-                  <strong>المبحث الثاني: الإقليم:</strong> النطاق الجغرافي الذي تمارس عليه الدولة سيادتها الكاملة، ويشمل:
-                  <ul>
-                    <li><strong>الإقليم الأرضي:</strong> الحدود البرية المحددة بموجب معاهدات دولية.</li>
-                    <li><strong>الإقليم المائي:</strong> البحر الإقليمي الممتد لـ <strong>12 ميلاً بحرياً</strong> وفق قواعد قانون البحار الدولي.</li>
-                    <li><strong>الإقليم الجوي:</strong> الطبقات الهوائية التي تعلو الإقليمين البري والمائي.</li>
-                  </ul>
-                </li>
-                <li>
-                  <strong>المبحث الثالث: الهيئة الحاكمة (التطور المؤسسي للسلطة):</strong>
-                  <ul>
-                    <li><strong>المجلس الأهلي (1343هـ / 1924م)</strong> و<strong>الهيئة التأسيسية (1344هـ / 1926م)</strong>.</li>
-                    <li><strong>النيابة العامة (1344هـ)</strong> التي تطورت لاحقاً لتصبح <strong>وزارة الداخلية</strong>.</li>
-                    <li><strong>مجلس الوكلاء (1350هـ / 1931م)</strong>.</li>
-                    <li><strong>مجلس الوزراء (1373هـ / 1953م)</strong> كجهة مركزية للممارسة التنفيذية والإدارية.</li>
-                  </ul>
-                </li>
-                <li>
-                  <strong>المبحث الرابع: إعلان توحيد المملكة العربية السعودية:</strong>
-                  <ul>
-                    <li>صدر <strong>الأمر الملكي رقم (2716)</strong> بتاريخ <strong>17 جمادى الأولى 1351هـ (23 سبتمبر 1932م)</strong> بتغيير اسم الدولة من <em>«المملكة الحجازية والنجدية وملحقاتها»</em> إلى <strong>«المملكة العربية السعودية»</strong>.</li>
-                    <li><strong>الأثر القانوني:</strong> ترتب على هذا الإعلان <strong>استمرار الشخصية القانونية الدولية</strong> للدولة والالتزام بالمعاهدات والاتفاقيات الدولية السابقة.</li>
-                  </ul>
-                </li>
-              </ul>
-            `,
-            arSummary:
-              'اكتملت للمملكة العربية السعودية كافة الأركان القانونية للدولة الحديثة (شعب، إقليم، سلطة حاكمة)، وتوج ذلك بالأمر الملكي لتوحيد المملكة عام 1932م الذي أقر كينونتها القانونية والسياسية المستقلة.',
-            idTrans: `
-              <ul>
-                <li><strong>Rakyat:</strong> Diatur secara hukum melalui <em>Sistem Kewarganegaraan Saudi</em>.</li>
-                <li><strong>Wilayah:</strong> Mencakup daratan (berdasarkan perjanjian internasional), perairan (laut teritorial sepanjang 12 mil laut sesuai hukum laut internasional), dan ruang udara di atas keduanya.</li>
-                <li><strong>Otoritas Pemerintahan:</strong> Berevolusi dari <em>Dewan Rakyat</em> (1343 H/1924 M) dan <em>Dewan Konstituante</em> (1344 H/1926 M), <em>Perwakilan Umum</em> (1344 H, cikal bakal Kemendagri), <em>Dewan Agen</em> (1350 H/1931 M), hingga <em>Dewan Menteri</em> (1373 H/1953 M).</li>
-                <li><strong>Deklarasi Penyatuan:</strong> Melalui <em>Perintah Raja No. 2716</em> tanggal 17 Jumadil Awal 1351 H (23 September 1932 M), nama negara berubah dari "Kerajaan Hijaz, Najd, dan Wilayah Taklukannya" menjadi "Kerajaan Arab Saudi". Dampak hukumnya adalah berlanjutnya kepribadian hukum internasional negara tersebut beserta seluruh perjanjian internasional sebelumnya.</li>
-              </ul>
-            `,
-            idSyarah: `
-              <p>Bab 8 ini membuktikan bahwa Arab Saudi memenuhi seluruh syarat negara modern dari Bab 2. Poin penting yang sering ditanyakan adalah efek hukum dari Deklarasi Penyatuan 1932: perubahan nama negara <strong>tidak membatalkan</strong> perjanjian-perjanjian internasional yang sudah diteken sebelumnya, karena kepribadian hukum negaranya tetap berlanjut (<em>istimrar asy-syakhshiyyah al-qanuniyyah</em>).</p>
-            `,
-            examTrap:
-              'ID: Hafalkan angka-angka kunci: Laut teritorial = 12 mil laut; Nomor Perintah Raja Penyatuan = 2716; Tanggal = 17 Jumadil Awal 1351 H / 23 September 1932 M (Hari Nasional Saudi). | AR: احفظ الأرقام المحورية: البحر الإقليمي (12 ميلاً بحرياً)، الأمر الملكي للتوحيد رقم (2716) بتاريخ (17 جمادى الأولى 1351هـ / 23 سبتمبر 1932م)، والأثر المترتب عليه (استمرار الشخصية القانونية الدولية).',
-          },
-          {
-            id: 'b2_3',
-            branch: 'b2',
-            arTitle: 'الفصل التاسع: النظام الأساسي للحكم',
-            idTitle: 'Bab 2.3: Sistem Dasar Pemerintahan (UUD Arab Saudi)',
-            arSyarah: `
-              <p><em>(ملاحظة: ص 201 إلى ص 205 محذوفة، والبداية المقررة من المبحث الثاني ص 206)</em></p>
-              <ul>
-                <li>
-                  <strong>المبحث الثاني: السمات العامة للنظام الأساسي للحكم:</strong>
-                  <ul>
-                    <li><strong>تعريف النظام الأساسي للحكم:</strong> الوثيقة الدستورية المكتوبة الصادرة بـ <strong>الأمر الملكي رقم (أ/90)</strong> بتاريخ <strong>27/8/1412هـ (1992م)</strong>، والتي تحدد شكل الدولة ونظام الحكم والسلطات العامة وحقوق الأفراد وواجباتهم وفق الشريعة الإسلامية.</li>
-                    <li>
-                      <strong>أبرز السمات:</strong>
-                      <ol>
-                        <li><strong>الانتماء العربي والإسلامي:</strong> (المادة الأولى: المملكة دولة عربية إسلامية ذات سيادة تامة، دينها الإسلام، <strong>ودستورها كتاب الله وسنة رسوله</strong>).</li>
-                        <li><strong>كفالة الحقوق والحريات:</strong> حماية الملكية الخاصة، وحرمة المساكن، وتوفير الرعاية الصحية والتعليم.</li>
-                        <li><strong>المرونة:</strong> إمكانية تعديل أحكامه بأمر ملكي، <strong>مع عدم جواز تعديل القواعد الثابتة المستمدة من قطعية الشريعة</strong>.</li>
-                        <li><strong>التطوير والتحديث:</strong> الجمع بين الأصالة الإسلامية والمعاصرة في إدارة الدولة.</li>
-                      </ol>
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <strong>المبحث الثالث والرابع: مقومات المجتمع والحكم:</strong>
-                  <ul>
-                    <li><strong>مقومات المجتمع:</strong> <strong>الأسرة</strong> هي نواة المجتمع السعودي، وتُربى على العقيدة الإسلامية والولاء للطاعة وحب الوطن.</li>
-                    <li><strong>مقومات الحكم:</strong> يقوم الحكم على ثلاثة مبادئ رئيسية: <strong>العدل</strong>، و<strong>الشورى</strong>، و<strong>المساواة</strong> وفق الشريعة الإسلامية.</li>
-                  </ul>
-                </li>
-                <li>
-                  <strong>المبحث الخامس إلى الثامن: نظام الحكم ورئاسة الدولة وولاية العهد:</strong>
-                  <ul>
-                    <li><strong>نظام الحكم:</strong> ملكي في أبناء الملك المؤسس عبدالعزيز بن عبدالرحمن الفيصل آل سعود وأبناء الأبناء.</li>
-                    <li><strong>هيئة البيعة:</strong> هيئة تتولى اختيار الملك وولي العهد لضمان استقرار وانتقال الحكم بسلاسة وشرعية.</li>
-                    <li><strong>صلاحيات الملك:</strong> رئيس الدولة، ورئيس مجلس الوزراء، والقائد الأعلى للقوات المسلحة، والمرجع الرئيسي للسلطات الثلاث.</li>
-                  </ul>
-                </li>
-                <li>
-                  <strong>المبحث التاسع: سلطات الدولة (تتكامل وتتعاون تحت مظلة قيادة الملك):</strong>
-                  <ol>
-                    <li><strong>السلطة القضائية:</strong> تتولاها المحاكم المستقلة وتطبق أحكام الشريعة الإسلامية.</li>
-                    <li><strong>السلطة التنفيذية:</strong> يتولاها مجلس الوزراء والوزارات والهيئات الحكومية.</li>
-                    <li><strong>السلطة التنظيمية:</strong> يتولاها <strong>مجلس الوزراء</strong> و<strong>مجلس الشورى</strong> لإصدار الأنظمة واللوائح.</li>
-                  </ol>
-                </li>
-                <li>
-                  <strong>المبحث العاشر إلى الرابع عشر: الحقوق والواجبات والتنظيم المالي:</strong>
-                  <ul>
-                    <li><strong>الحقوق والواجبات:</strong> حماية حقوق الإنسان، وتوفير الأمن والعمل والرعاية الاجتماعية؛ مقابل التزام المواطن بالدفاع عن الوطن والدين والحفاظ على الوحدة الوطنية.</li>
-                    <li><strong>الشؤون المالية والإدارية:</strong> تنظيم الميزانية العامة، جباية الزكاة والضرائب وفق الأنظمة، وخضوع التصرفات المالية للرقابة المالية والإدارية.</li>
-                  </ul>
-                </li>
-              </ul>
-            `,
-            arSummary:
-              'يمثل النظام الأساسي للحكم (1412هـ) الدستور المكتوب للمملكة العربية السعودية، حيث ينظم هيكلية السلطات وتوزيع الاختصاصات، ويؤكد مرجعية الشريعة الإسلامية، ويكفل الحقوق والواجبات وفق مبادئ العدل والشورى والمساواة.',
-            idTrans: `
-              <p><em>Sistem Dasar Pemerintahan</em> adalah dokumen konstitusi tertulis Arab Saudi yang diterbitkan melalui Perintah Raja No. (A/90) tanggal 27/8/1412 H (1992 M). Empat ciri utamanya: Identitas Arab-Islam (Pasal 1: konstitusinya adalah Kitabullah dan Sunnah Rasul-Nya), jaminan hak dan kebebasan, fleksibilitas amandemen via Perintah Raja (kecuali aturan <em>qath'i</em> dari Syariat), serta modernisasi. Pilar masyarakatnya adalah keluarga, sedangkan tiga pilar pemerintahannya adalah Keadilan, Musyawarah (<em>Syura</em>), dan Kesetaraan. Sistem pemerintahannya monarki pada keturunan Raja Abdulaziz dengan <em>Dewan Baiat</em> sebagai pengatur suksesi. Tiga kekuasaan negara di bawah naungan Raja adalah Yudikatif (Pengadilan), Eksekutif (Dewan Menteri), dan Regulasi/Organisasional (<em>Tandhimiyyah</em> — Dewan Menteri &amp; Majelis Syura). Bab ini juga mengatur hak/kewajiban warga serta pengelolaan APBN, zakat, pajak, dan audit keuangan.</p>
-            `,
-            idSyarah: `
-              <p>Ada dua hal yang sangat unik di <em>Nidham Asasi lil Hukm</em> ini:</p>
-              <ol>
-                <li>Sifat <strong>Fleksibel (المرونة)</strong> di sini bersyarat: pasal-pasal administratif bisa diubah dengan <em>Amr Malaki</em>, tetapi aturan yang berasal dari hukum pasti (<em>qath'i</em>) dalam Al-Qur'an dan Sunnah bersifat permanen dan tidak boleh diubah.</li>
-                <li>Untuk lembaga pembuat aturan, Saudi sengaja menyebutnya <strong>السلطة التنظيمية (Kekuasaan Regulasi/Penataan)</strong>, bukan <em>As-Sulthah at-Tasyri'iyyah</em> (Legislatif/Pembuat Syariat), karena dalam keyakinan Islam pembuat syariat mutlak hanyalah Allah SWT.</li>
-              </ol>
-            `,
-            examTrap:
-              'ID: Jangan terkecoh oleh istilah السلطة التشريعية; istilah resmi di UUD Arab Saudi adalah السلطة التنظيمية (dipegang bersama oleh Dewan Menteri dan Majelis Syura). Ingat juga nomor Perintah Raja: (أ/90) tanggal 27/8/1412 H. | AR: يُستخدم مصطلح (السلطة التنظيمية) بدلاً من (التشريعية)، ومرونة النظام الأساسي للحكم لا تشمل القواعد الثابتة المستمدة من قطعية الشريعة الإسلامية.',
-          },
-        ],
-      },
-    ],
-  },
+            "id": "b3_2",
+            "branch": "b3",
+            "arTitle": "الفصل الثاني عشر: مجلس الشورى",
+            "idTitle": "Fashl 12: Majelis Syura",
+            "arSyarah": "<p>يمثل مجلس الشورى السعودي التطبيق المؤسسي المعاصر لمبدأ الشورى الإسلامي، ويشارك في ممارسة السلطة التنظيمية ومناقشة الخطط التنموية وتقارير الوزارات، ويتمتع باستقلالية مالية وإدارية واضحة.</p>",
+            "arSummary": "تطور مجلس الشورى من المجلس الأهلي بمكة حتى أصبح هيئة تنظيمية متكاملة تضم 150 عضواً وتتمتع باستقلال مالي وإداري.",
+            "idTrans": "<p>Majelis Syura adalah wujud institusional prinsip musyawarah Islam di Arab Saudi yang berpartisipasi dalam kekuasaan regulasi, pembahasan rencana pembangunan, dan laporan kementerian secara independen.</p>",
+            "idSyarah": "<p>Fashl 12 adalah bab penutup silabus Anda. Fokuskan hafalan pada angka-angka (150 anggota, 20% perempuan, usia ≥30 thn, cuti 45 hari, batas hadiah, dan waktu bicara 5 menit).</p>",
+            "examTrap": "ID: Anggota Majelis Syura tidak memiliki imunitas hukum (لا توجد حصانة) jika melakukan pelanggaran hukum di luar sistem majelis. | AR: لا توجد حصانة لعضو مجلس الشورى في حال ارتكابه مخالفة نظامية خارج نطاق نظام المجلس.",
+            "children": [
+              {
+                "id": "b3_2_1",
+                "branch": "b3",
+                "arTitle": "نشأة المجلس، تشكيله، شروط عضويته، وحقوق وواجبات الأعضاء (وضوابط الهدايا)",
+                "idTitle": "Sejarah, Komposisi, Syarat, Hak-Kewajiban, dan Aturan Hadiah",
+                "arSyarah": "<ul><li><strong>النشأة والتشكيل والمدة:</strong> نواته <strong>المجلس الأهلي</strong> بمكة ثم حل محله مجلس الشورى بموجب التعليمات الأساسية، وتطور في عهد الملك فهد. يتكون حالياً من <strong>رئيس و150 عضواً وعضوة</strong> (بدأ بـ 60 عضواً). شاركت <strong>المرأة في دورته السادسة</strong> بنسبة <strong>20% (30 عضوة)</strong>.<ul><li><strong>قاعدة التجديد:</strong> يُراعى عند التشكيل الجديد اختيار أعضاء جدد لا يقلون عن <strong>نصف</strong> العدد (للجمع بين خبرة القدامى ورؤية الجدد).</li><li><strong>المدة:</strong> <strong>4 سنوات هجرية</strong> (يُشكل المجلس الجديد قبل انتهاء سلفه بشهرين على الأقل).</li></ul></li><li><strong>شروط العضوية والقسم والإعفاء:</strong> سعودي بالأصل والمنشأ، الصلاح والكفاية، <strong>العمر ≥ 30 سنة</strong> <em>(للنضج والوعي والخبرة — وهو الفرق عن مجلس الوزراء)</em>. يؤدي القسم أمام الملك؛ وطلب الإعفاء يُرفع عبر الرئيس إلى <strong>الملك</strong> (لأن التعيين بأمر ملكي).</li><li><strong>الحقوق:</strong> (أ) <strong>برلمانية:</strong> إبداء الرأي، اقتراح نظام/تعديل، مناقشة المسؤولين. (ب) <strong>مالية:</strong> مكافأة شهرية مقطوعة، معاملة المرتبة <strong>15</strong> في البدلات، الاحتفاظ بالمرتبة الوظيفية السابقة، <strong>لا يجوز الجمع</strong> بين المكافأة ومرتب الوظيفة (إن زاد المرتب يُصرف له الفرق من المجلس، وإن زادت مزايا الوظيفة يستمر في الحصول عليها)، وإجازة سنوية <strong>45 يوماً</strong>.</li><li><strong>الواجبات والعقوبات:</strong> الحياد، حضور الجلسات، التصويت؛ ويُحظر استغلال الوظيفة أو الجمع مع وظيفة حكومية/شركة إلا بموافقة الملك.<ul><li><strong>الإخلال بالواجبات:</strong> لجنة تحقيق (3 أعضاء يختارهم الرئيس) ← رفع للهيئة العامة ← لجنة محاكمة (3 أعضاء من الهيئة العامة ليس بينهم الرئيس أو نائبه أو مساعده). <strong>العقوبات (3):</strong> اللوم كتابة، حسم مكافأة شهر، أو <strong>إسقاط العضوية</strong> (يُرفع للملك).</li></ul></li><li><strong>ضوابط قبول الهدايا:</strong> ألا تكون نقدية، ولا شبهة، ومقبولة عرفاً، ولا تسيء الظن ولا مصلحة لمقدمها، وتُحفظ بمقر المجلس. <strong>الاستثناءات (يجب الإبلاغ عنها خلال 30 يوماً):</strong> (1) سريعة التلف، (2) من جهة حكومية/دولية أقل من <strong>5,000 ريال</strong> (للعضو والأمين العام) أو أقل من <strong>10,000 ريال</strong> (للرئيس ونائبه ومساعده)، (3) من أشخاص/جهات خاصة أقل من <strong>2,000 ريال</strong> (للعضو/الأمين) أو أقل من <strong>4,000 ريال</strong> (للرئيس/نائبه/مساعده).</li></ul>",
+                "arSummary": "يضم مجلس الشورى 150 عضواً (20% نساء) بشرط سن الثلاثين، مع تنظيم دقيق لحقوقهم المالية وتأديبهم وضوابط الهدايا.",
+                "idTrans": "<p>Majelis Syura berawal dari <em>Majlis Ahli</em>, kini beranggotakan Ketua + 150 orang (perempuan ikut sejak periode ke-6 sebesar 20% = 30 orang), minimal separuh anggota baru tiap periode (4 tahun Hijriah, dibentuk minimal 2 bulan sebelumnya). Syarat usia ≥30 tahun. Hak finansial setara golongan 15, cuti 45 hari, dilarang dobel gaji (selisih dibayar Majelis). Pelanggaran ditangani Komite Investigasi (3 orang) lalu Komite Pengadilan (3 orang); sanksi: teguran tertulis, potong 1 bulan tunjangan, atau pemecatan (via Raja). Hadiah non-tunai disimpan di Majelis, kecuali barang mudah rusak atau di bawah batas nominal (instansi pemerintah: &lt;5.000 riyal / pimpinan &lt;10.000 riyal; swasta: &lt;2.000 riyal / pimpinan &lt;4.000 riyal) dengan lapor dalam 30 hari.</p>",
+                "idSyarah": "<p>Perhatikan koreksi angka dari PDF: mata uang pada aturan hadiah adalah <strong>ريال (Riyal)</strong>, bukan typo <code>ياك</code>. Ingat juga bedanya 2 komite disiplin: Komite 1 (Investigasi) dibentuk <strong>Ketua Majelis</strong>, Komite 2 (Pengadilan) dibentuk <strong>Badan Umum (<em>الهيئة العامة</em>)</strong>.</p>",
+                "examTrap": "ID: Perbedaan syarat umur: Dewan Baiat (≥22 thn), Dewan Menteri (tidak ada batas), Majelis Syura (≥30 thn). | AR: تشارك المرأة بنسبة (20% = 30 عضوة) منذ الدورة السادسة؛ وفرق بين اللجنة الأولى (التحقيق) واللجنة الثانية (المحاكمة)."
+              },
+              {
+                "id": "b3_2_2",
+                "branch": "b3",
+                "arTitle": "الاختصاصات، التنظيم الداخلي، اللجان، الهيئة العامة، ومظاهر الاستقلالية",
+                "idTitle": "Wewenang, Tata Kerja Internal, Komite, Badan Umum, dan Independensi",
+                "arSyarah": "<ul><li><strong>اختصاصات المجلس (4):</strong> مناقشة خطة التنمية، دراسة الأنظمة واللوائح والمعاهدات والامتيازات، تفسير الأنظمة واقتراح تعديلها، مناقشة التقارير السنوية للوزارات. <em>(وللمجلس رئيس، ونائب رئيس، ومساعد رئيس عند غيابهما، وأمين عام للسكرتارية والشؤون المالية والإدارية)</em>.</li><li><strong>التنظيم الداخلي والاجتماعات:</strong><ul><li><strong>النصاب:</strong> <strong>ثلثا (2/3)</strong> الأعضاء بمن فيهم الرئيس أو نائبه <strong>في الحالتين العادية والاستثنائية</strong> <em>(خلافاً لمجلس الوزراء)</em>.</li><li><strong>علنية الجلسات:</strong> <strong>الأصل علنية</strong> ما لم يرد الموضوع سراً <em>(خلافاً لمجلس الوزراء السري)</em>. ويفتتح الملك الجلسات سنوياً بخطاب السياسة العامة.</li><li><strong>التصويت وتباين الرأي:</strong> القرار بأغلبية الأعضاء (إن لم تتحقق يُعاد في الجلسة التالية، فإن لم تتحقق يُرفع للملك). وإذا <strong>تباينت وجهات نظر مجلسي الوزراء والشورى</strong> يُعاد للشورى ليبدي رأيه ثم <strong>يُرفع للملك</strong> للبت فيه.</li><li><strong>نظام الجلسات:</strong> جلسة عادية كل أسبوع (<strong>الأحد</strong>؛ سابقاً كل أسبوعين)، طلب الكلام كتابة، مدة الكلام <strong>≤ 5 دقائق</strong> إلا بإذن الرئيس، ولا يقاطع المتكلم غير الرئيس.</li></ul></li><li><strong>اللجان المتخصصة والهيئة العامة:</strong><ul><li><strong>اللجان المتخصصة:</strong> لا يقل أعضاؤها عن <strong>5 أعضاء</strong>، مدتها <strong>سنة</strong> (يجوز إعادة ترشيح الرئيس ونائبه مرة واحدة فقط)، اجتماعاتها <strong>غير علنية</strong>، وتصدر توصياتها بأغلبية الحاضرين.</li><li><strong>الهيئة العامة للمجلس (أهم جهاز تنظيمي):</strong> تتكون من الرئيس ونائبه ومساعده ورؤساء اللجان (بحضور الأمين العام). نصابها <strong>ثلثا (2/3)</strong> الأعضاء. تختص بوضع الخطة وجدول الأعمال، قواعد العمل، و<strong>الرقابة المالية اللاحقة للصرف</strong>.</li></ul></li><li><strong>مظاهر استقلالية مجلس الشورى (3 مجالات):</strong><ol><li><strong>الاستقلال المالي:</strong> لا يخضع للرقابة السابقة من وزارة المالية (تتولاها إدارة رقابة مالية <strong>داخل المجلس</strong>) ولا للرقابة اللاحقة من ديوان المراقبة (تتولاها <strong>الهيئة العامة للمجلس</strong>).</li><li><strong>الاستقلال الإداري:</strong> له أمين عام يشرف على شؤونه الإدارية والمالية.</li><li><strong>الاستقلال الوظيفي:</strong> يُعيّن أعضاؤه مباشرة من الملك.</li></ol></li></ul>",
+                "arSummary": "يعمل مجلس الشورى بجلسات علنية ونصاب الثلثين في كل الأحوال، وتضمن هيئته العامة وإدارته الداخلية استقلاله المالي والإداري التام.",
+                "idTrans": "<p>Majelis Syura membahas rencana pembangunan, draf UU/traktat, penafsiran UU, dan laporan tahunan kementerian. Rapat bersifat <strong>terbuka</strong> (kecuali materi rahasia) dengan kuorum <strong>2/3 baik kondisi biasa maupun darurat</strong>. Jika pandangan Dewan Menteri dan Majelis Syura berbeda, dikembalikan ke Syura lalu diputuskan Raja. Rapat rutin tiap Ahad, durasi bicara maksimal 5 menit. Komite khusus minimal 5 anggota (masa 1 tahun, rapat tertutup). Badan Umum (Pimpinan + Ketua Komite, kuorum 2/3) menyusun agenda dan melakukan <strong>audit keuangan pasca-belanja</strong>. Independensi Majelis: tidak diaudit pra-belanja oleh Kemenkeu (diaudit unit internal) dan tidak diaudit pasca-belanja oleh BPK/Diwan Muraqabah (diaudit Badan Umum).</p>",
+                "idSyarah": "<p>Bandingkan langsung <strong>مجلس الوزراء</strong> vs <strong>مجلس الشورى</strong> untuk mengunci nilai ujian:</p>\n<ul><li>Sifat rapat: Kabinet = <strong>سرية</strong> (Rahasia) | Syura = <strong>علنية</strong> (Terbuka).</li><li>Kuorum darurat: Kabinet = <strong>نصف (1/2)</strong> | Syura = tetap <strong>ثلثين (2/3)</strong>.</li></ul>",
+                "examTrap": "ID: Poin sangat penting: audit pasca-belanja (الرقابة المالية اللاحقة) Majelis Syura dilakukan oleh الهيئة العامة للمجلس, bukan oleh BPK (ديوان المراقبة)! | AR: لا يخضع مجلس الشورى لرقابة وزارة المالية السابقة ولا ديوان المراقبة اللاحقة؛ ونصابه (الثلثان) في الحالتين العادية والاستثنائية."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 };
