@@ -33,7 +33,7 @@ export const OutlineView = React.memo(function OutlineView({
         isOutlineMode ? 'block' : 'hidden'
       }`}
     >
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-6 pb-[max(4rem,env(safe-area-inset-bottom))]">
+      <div className="max-w-5xl mx-auto pl-[max(1rem,env(safe-area-inset-left))] pr-[max(1rem,env(safe-area-inset-right))] sm:pl-[max(1.5rem,env(safe-area-inset-left))] sm:pr-[max(1.5rem,env(safe-area-inset-right))] py-5 sm:py-6 short:py-4 pb-[max(4rem,env(safe-area-inset-bottom))]">
         <div className="flex flex-wrap items-center justify-between gap-3 mb-6 no-print">
           <div>
             <h2 className="font-ar-title text-lg sm:text-2xl font-bold text-[#1e3a5f] dark:text-sky-300">

@@ -191,30 +191,45 @@ export function MindMapViewer({ course }: MindMapViewerProps) {
     const rect = container.getBoundingClientRect();
     if (rect.width <= 0 || rect.height <= 0) return;
 
-    const nextScale = 0.78;
+    const isShortLandscape = window.innerHeight <= 520;
+    const nextScale = isShortLandscape ? 0.7 : 0.78;
     // Place root card comfortably near the right side so its left children peek into view
-    const rightMargin = 20;
+    const rightMargin = isShortLandscape ? 28 : 20;
     const nextX = rect.width - rightMargin - (rootPos.x + rootPos.width) * nextScale;
-    const nextY = rect.height * 0.42 - (rootPos.y + rootPos.height / 2) * nextScale;
+    const verticalAnchor = isShortLandscape ? 0.5 : 0.42;
+    const nextY = rect.height * verticalAnchor - (rootPos.y + rootPos.height / 2) * nextScale;
     setTransform({ x: nextX, y: nextY, scale: nextScale });
   }, [layout.positions, course.tree.id, fitToScreen]);
 
-  // Center on a specific node, accounting for RTL/LTR side drawer on desktop
+  // Center on a specific node, accounting for RTL/LTR side drawer and mobile portrait/landscape
   const centerOnNode = useCallback(
     (nodeId: string) => {
       const pos = layout.positions.get(nodeId);
       const container = canvasRef.current;
       if (!pos || !container) return;
       const rect = container.getBoundingClientRect();
-      const isMobile = window.innerWidth < 640;
-      const drawerW =
-        window.innerWidth >= 1024 ? 540 : window.innerWidth >= 640 ? 480 : 0;
-      const nextScale = isMobile
-        ? Math.max(transformRef.current.scale, 0.8)
-        : Math.max(transformRef.current.scale, 0.85);
-      const visibleW = rect.width - drawerW;
-      const centerX = lang === 'ar' ? drawerW + visibleW / 2 : visibleW / 2;
-      const centerY = isMobile ? rect.height * 0.16 : rect.height / 2;
+      const isShortLandscape = window.innerHeight <= 520;
+      const isMobilePortrait = window.innerWidth < 640 && !isShortLandscape;
+      const drawerW = isShortLandscape
+        ? Math.min(460, Math.round(window.innerWidth * 0.9))
+        : window.innerWidth >= 1024
+          ? 540
+          : window.innerWidth >= 640
+            ? 480
+            : 0;
+      const nextScale = isShortLandscape
+        ? Math.max(transformRef.current.scale, 0.72)
+        : isMobilePortrait
+          ? Math.max(transformRef.current.scale, 0.8)
+          : Math.max(transformRef.current.scale, 0.85);
+      const visibleW = Math.max(rect.width - drawerW, 0);
+      const centerX =
+        visibleW < 120
+          ? rect.width / 2
+          : lang === 'ar'
+            ? drawerW + visibleW / 2
+            : visibleW / 2;
+      const centerY = isMobilePortrait ? rect.height * 0.16 : rect.height / 2;
       const nextX = centerX - (pos.x + pos.width / 2) * nextScale;
       const nextY = centerY - (pos.y + pos.height / 2) * nextScale;
       setTransform({ x: nextX, y: nextY, scale: nextScale });
@@ -222,18 +237,52 @@ export function MindMapViewer({ course }: MindMapViewerProps) {
     [layout.positions, lang]
   );
 
-  // Initial framing on mount only (avoids resetting user zoom on mobile keyboard/bar resize)
+  // Initial framing on mount + automatic re-framing on portrait <-> landscape rotation
   const didInitFit = useRef(false);
+  const lastViewportWidthRef = useRef<number>(0);
+
   useEffect(() => {
     if (!didInitFit.current && !isOutlineMode) {
       didInitFit.current = true;
-      if (window.innerWidth < 640) {
+      lastViewportWidthRef.current = window.innerWidth;
+      if (window.innerWidth < 640 || window.innerHeight <= 520) {
         focusRootForMobile();
       } else {
         fitToScreen();
       }
     }
   }, [fitToScreen, focusRootForMobile, isOutlineMode]);
+
+  useEffect(() => {
+    if (isOutlineMode) return;
+    let rafId = 0;
+
+    const handleOrientationOrWidthChange = () => {
+      const nextW = window.innerWidth;
+      // Ignore height-only resizes (mobile soft keyboard / URL bar) so user zoom isn't reset
+      if (Math.abs(nextW - lastViewportWidthRef.current) < 60) return;
+      lastViewportWidthRef.current = nextW;
+
+      cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(() => {
+        if (selectedNodeId) {
+          centerOnNode(selectedNodeId);
+        } else if (window.innerWidth < 640 || window.innerHeight <= 520) {
+          focusRootForMobile();
+        } else {
+          fitToScreen();
+        }
+      });
+    };
+
+    window.addEventListener('resize', handleOrientationOrWidthChange);
+    window.addEventListener('orientationchange', handleOrientationOrWidthChange);
+    return () => {
+      cancelAnimationFrame(rafId);
+      window.removeEventListener('resize', handleOrientationOrWidthChange);
+      window.removeEventListener('orientationchange', handleOrientationOrWidthChange);
+    };
+  }, [isOutlineMode, selectedNodeId, centerOnNode, focusRootForMobile, fitToScreen]);
 
   // Execute deferred fit/center AFTER layout recomputes (fixes stale closure bug!)
   useEffect(() => {
@@ -806,10 +855,10 @@ export function MindMapViewer({ course }: MindMapViewerProps) {
           </div>
         </div>
 
-        {/* Floating Canvas Controls (Safe Area aware + 40px mobile touch targets) */}
+        {/* Floating Canvas Controls (Safe Area aware + compact in short landscape) */}
         <div
           id="canvas-controls"
-          className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] left-3 sm:left-4 z-30 flex items-center gap-1 bg-white/95 dark:bg-slate-900/95 backdrop-blur p-1.5 rounded-2xl shadow-lg border border-slate-200 dark:border-slate-700"
+          className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] short:bottom-[max(0.5rem,env(safe-area-inset-bottom))] left-[max(0.75rem,env(safe-area-inset-left))] sm:left-[max(1rem,env(safe-area-inset-left))] z-30 flex items-center gap-1 bg-white/95 dark:bg-slate-900/95 backdrop-blur p-1.5 short:p-1 rounded-2xl shadow-lg border border-slate-200 dark:border-slate-700"
         >
           <button
             type="button"
@@ -818,7 +867,7 @@ export function MindMapViewer({ course }: MindMapViewerProps) {
             }
             aria-label={t.zoomOutLabel}
             title={t.zoomOutLabel}
-            className="w-10 h-10 sm:w-8 sm:h-8 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center font-bold text-slate-700 dark:text-slate-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/70"
+            className="w-10 h-10 sm:w-8 sm:h-8 short:w-8 short:h-8 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center font-bold text-slate-700 dark:text-slate-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/70"
           >
             −
           </button>
@@ -832,7 +881,7 @@ export function MindMapViewer({ course }: MindMapViewerProps) {
             }
             aria-label={t.zoomInLabel}
             title={t.zoomInLabel}
-            className="w-10 h-10 sm:w-8 sm:h-8 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center font-bold text-slate-700 dark:text-slate-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/70"
+            className="w-10 h-10 sm:w-8 sm:h-8 short:w-8 short:h-8 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center font-bold text-slate-700 dark:text-slate-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/70"
           >
             +
           </button>
@@ -840,14 +889,14 @@ export function MindMapViewer({ course }: MindMapViewerProps) {
           <button
             type="button"
             onClick={fitToScreen}
-            className="px-3 sm:px-2.5 h-10 sm:h-8 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/70"
+            className="px-3 sm:px-2.5 h-10 sm:h-8 short:h-8 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/70"
           >
             {t.fitScreen}
           </button>
         </div>
 
-        {/* Dynamic Branch Legend (Desktop/Tablet) */}
-        <div className="hidden md:flex fixed bottom-4 right-4 z-20 items-center gap-3 bg-white/90 dark:bg-slate-900/90 backdrop-blur px-3.5 py-2 rounded-2xl shadow border border-slate-200 dark:border-slate-700 text-[11px] font-semibold text-slate-600 dark:text-slate-300">
+        {/* Dynamic Branch Legend (Desktop/Large Tablet with tall viewport only — never collides in mobile landscape) */}
+        <div className="hidden lg:flex short:hidden fixed bottom-4 right-[max(1rem,env(safe-area-inset-right))] z-20 items-center gap-3 bg-white/90 dark:bg-slate-900/90 backdrop-blur px-3.5 py-2 rounded-2xl shadow border border-slate-200 dark:border-slate-700 text-[11px] font-semibold text-slate-600 dark:text-slate-300">
           {course.branches
             .filter((b) => b.id !== 'root')
             .map((b) => (

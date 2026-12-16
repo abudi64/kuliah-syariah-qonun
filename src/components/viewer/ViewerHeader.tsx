@@ -103,7 +103,7 @@ export const ViewerHeader = React.memo(function ViewerHeader({
       id="top-header"
       className="no-print fixed top-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-slate-200 dark:border-slate-800 shadow-sm"
     >
-      <div className="max-w-full mx-auto px-3 sm:px-5 py-2 sm:py-2.5 flex flex-wrap lg:flex-nowrap items-center justify-between gap-2">
+      <div className="max-w-full mx-auto pl-[max(0.75rem,env(safe-area-inset-left))] pr-[max(0.75rem,env(safe-area-inset-right))] sm:pl-[max(1.25rem,env(safe-area-inset-left))] sm:pr-[max(1.25rem,env(safe-area-inset-right))] py-2 sm:py-2.5 short:py-1.5 flex flex-wrap lg:flex-nowrap items-center justify-between gap-2">
         {/* Brand, Back to Portal & Progress */}
         <div className="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-1 lg:flex-initial">
           <Link
@@ -218,7 +218,7 @@ export const ViewerHeader = React.memo(function ViewerHeader({
             </button>
 
             {mobileMenuOpen && (
-              <div className="absolute end-0 mt-2 w-64 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl p-3 space-y-2.5 z-50">
+              <div className="absolute end-0 mt-2 w-64 max-h-[calc(100dvh-4.25rem)] overflow-y-auto overscroll-contain custom-scroll rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl p-3 short:p-2.5 space-y-2.5 short:space-y-2 z-50">
                 <div className="text-[11px] font-bold uppercase tracking-wide text-slate-400 dark:text-slate-500 px-1">
                   {t.settingsTitle}
                 </div>
@@ -375,7 +375,7 @@ export const ViewerHeader = React.memo(function ViewerHeader({
 
           {/* Search Dropdown */}
           {searchOpen && searchQuery.trim() && (
-            <div className="absolute inset-x-0 mt-1.5 max-h-72 sm:max-h-80 overflow-y-auto custom-scroll bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl shadow-xl z-50 divide-y divide-slate-100 dark:divide-slate-800">
+            <div className="absolute inset-x-0 mt-1.5 max-h-[min(20rem,calc(100dvh-8.5rem))] overflow-y-auto overscroll-contain custom-scroll bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl shadow-xl z-50 divide-y divide-slate-100 dark:divide-slate-800">
               {searchMatches.length === 0 ? (
                 <div className="p-4 text-center text-xs text-slate-500">
                   {t.searchNoResults(searchQuery)}

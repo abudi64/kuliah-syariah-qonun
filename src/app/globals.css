@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
+@custom-variant short (@media (max-height: 520px));
 
 :root {
   --bg-canvas: #f8fafc;

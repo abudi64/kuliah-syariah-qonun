@@ -73,7 +73,7 @@ export function PortalHome() {
     <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100">
       {/* Top Navbar */}
       <header className="sticky top-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-slate-200 dark:border-slate-800 shadow-sm">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between gap-2.5">
+        <div className="max-w-6xl mx-auto pl-[max(1rem,env(safe-area-inset-left))] pr-[max(1rem,env(safe-area-inset-right))] sm:pl-[max(1.5rem,env(safe-area-inset-left))] sm:pr-[max(1.5rem,env(safe-area-inset-right))] py-2.5 sm:py-3 short:py-1.5 flex items-center justify-between gap-2.5">
           <div className="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1">
             <div
               aria-hidden="true"
@@ -157,7 +157,7 @@ export function PortalHome() {
       </header>
 
       {/* Main Content */}
-      <main className="max-w-6xl mx-auto px-4 sm:px-6 py-5 sm:py-8 pb-[max(2rem,env(safe-area-inset-bottom))] space-y-6 sm:space-y-8">
+      <main className="max-w-6xl mx-auto pl-[max(1rem,env(safe-area-inset-left))] pr-[max(1rem,env(safe-area-inset-right))] sm:pl-[max(1.5rem,env(safe-area-inset-left))] sm:pr-[max(1.5rem,env(safe-area-inset-right))] py-5 sm:py-8 short:py-4 pb-[max(2rem,env(safe-area-inset-bottom))] space-y-6 sm:space-y-8">
         {/* Search & Semester Filter Bar */}
         <section className="space-y-3.5 sm:space-y-4">
           <div className="relative max-w-lg">

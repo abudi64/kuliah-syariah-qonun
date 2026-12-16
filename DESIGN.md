@@ -88,13 +88,14 @@ Gunakan urutan warna berikut saat mendefinisikan `branches` pada mata kuliah bar
   4. Tombol Menu Overflow (`⋮`, `40×40px`) yang membuka popover pengaturan: Switcher Bahasa, Toggle Label Bilingual, `Buka Semua` / `Tutup Semua`, dan Dark/Light Mode.
 
 ### 4.3. Kanvas & Node Mind Map (`MindMapViewer`)
-- **Pembingkaian Awal Adaptif:**
-  - **Desktop (`>= 640px`):** `fitToScreen()` menampilkan keseluruhan peta secara proporsional.
-  - **Mobile (`< 640px`):** Memfokuskan tampilan awal pada node `root` dan cabang pertamanya pada skala terbaca (`0.78`) di sisi kanan viewport, bukan mengecilkan seluruh pohon hingga teks tidak terbaca.
+- **Pembingkaian Awal & Rotasi Adaptif:**
+  - **Desktop (`>= 640px`, tinggi `> 520px`):** `fitToScreen()` menampilkan keseluruhan peta secara proporsional.
+  - **Mobile Portrait (`< 640px`):** Memfokuskan tampilan awal pada node `root` dan cabang pertamanya pada skala terbaca (`0.78`) di sisi kanan viewport.
+  - **Mobile Landscape (`max-height: 520px` / variant `short:`):** Memfokuskan node `root` di tengah vertikal pada skala `0.70`, serta otomatis *re-frame* saat ponsel diputar (*portrait ↔ landscape*) tanpa me-reset zoom ketika keyboard virtual muncul.
 - **Gestur Sentuh & Navigasi:**
   - **1-Finger Pan dari mana saja:** Dapat digeser walau sentuhan dimulai di atas kartu node menggunakan *drag threshold* `8px` (geser `>= 8px` = pan kanvas; tap `< 8px` = buka drawer).
   - **2-Finger Pinch-to-Zoom + Pan:** Skala mengikuti jarak dua jari sekaligus menggeser titik tengah (*midpoint*) secara real-time, dengan transisi mulus bila satu jari dilepas.
-  - **Kontrol Zoom Mengambang:** Diposisikan dengan `bottom-[max(1rem,env(safe-area-inset-bottom))]` dan tombol `40×40px` di mobile (`32×32px` di desktop).
+  - **Kontrol Zoom & Legenda:** Kontrol zoom menghormati `env(safe-area-inset-bottom)` & `env(safe-area-inset-left)` dengan ukuran ringkas pada mode `short:`. Legenda cabang hanya tampil pada layar lebar dan tinggi (`hidden lg:flex short:hidden`) agar tidak bertabrakan dengan kontrol zoom di mobile landscape.
 - **Struktur Node:**
   - Lebar tetap `264px` dengan tinggi dinamis (`estimateNodeHeight`, minimal `88px`, `V_GAP = 20px`) agar tidak pernah tumpang tindih.
   - Border kanan (`border-right: 5px solid <branch.hex>`) sebagai penanda cabang.
@@ -102,12 +103,16 @@ Gunakan urutan warna berikut saat mendefinisikan `branches` pada mata kuliah bar
   - Tombol expand/collapse (`−` atau `+N`) berukuran visual `32×32px` dengan **hit-area sentuh `48×48px`** (`before:-inset-2`).
 
 ### 4.4. Detail Syarah Drawer (`SyarahDrawer`)
-- **Mobile (`< 640px`):**
+- **Mobile Portrait (`< 640px`, tinggi `> 520px`):**
   - Bottom sheet setinggi `85dvh` (`rounded-t-3xl`) dengan backdrop gelap dan `overscroll-contain` pada area scroll.
   - **Swipe-Down to Close:** Menarik *grab handle* atau header drawer ke bawah (> `90px`) menutup drawer secara langsung.
   - **4 Tab Tampilan:** Dapat di-scroll horizontal secara halus tanpa memotong label di layar `360px`, dan menjadi `sm:grid-cols-4` di layar lebih besar.
-  - **Footer Aman & Lega:** Padding bawah `pb-[max(0.875rem,env(safe-area-inset-bottom))]`, seluruh tombol `min-h-[44px]`, tombol `Sebelumnya` / `Berikutnya` menggunakan ikon panah ringkas di `< 640px` agar tombol utama `Tandai Sudah Paham` selalu muat satu baris.
-- **Desktop (`>= 640px`):** Side panel selebar `480px` (`lg: 540px`):
+  - **Footer Aman & Lega:** Padding bawah `pb-[max(0.75rem,env(safe-area-inset-bottom))]`, seluruh tombol `min-h-[44px]`, tombol `Sebelumnya` / `Berikutnya` menggunakan ikon panah ringkas di `< 640px` agar tombol utama `Tandai Sudah Paham` selalu muat satu baris.
+- **Mobile Landscape (`max-height: 520px` / `short:`):**
+  - Side panel penuh dari atas ke bawah (`top-0 bottom-0`, `w-[min(460px,90vw)]`) dengan backdrop gelap agar bisa ditutup dengan tap di luar.
+  - Header diringkas menjadi 1 baris tipis (4 tab + tombol tutup `✕`), sedangkan badge cabang dan judul Arab/ID ikut di-scroll di bagian atas body sehingga ~73% tinggi layar tersedia untuk membaca syarah.
+  - Footer dirampingkan (`min-h-[38px]`) dengan padding *safe area* bawah dan tepi horizontal (`env(safe-area-inset-left/right)`).
+- **Desktop (`>= 640px`, tinggi `> 520px`):** Side panel selebar `480px` (`lg: 540px`):
   - Saat mode **Arab (RTL):** muncul dari sisi **kiri** (`left-0`) agar tidak menutupi root & cabang utama yang berada di kanan.
   - Saat mode **Indonesia (LTR):** muncul dari sisi **kanan** (`right-0`).
 
@@ -126,7 +131,8 @@ Gunakan urutan warna berikut saat mendefinisikan `branches` pada mata kuliah bar
 
 ### 5.2. Target Sentuh & Safe Area
 - Target sentuh mobile minimal `40–44px` (`min-h-[40px]` hingga `min-h-[44px]`).
-- Seluruh kontrol menempel di bawah layar wajib menghormati `env(safe-area-inset-bottom)`.
+- Seluruh kontrol dan kontainer wajib menghormati `env(safe-area-inset-bottom)` serta `env(safe-area-inset-left/right)` untuk notch/Dynamic Island pada posisi landscape.
+- Menu overflow dan dropdown pencarian wajib membatasi tinggi terhadap `100dvh` (`overflow-y-auto overscroll-contain`) agar tidak terpotong di layar pendek.
 
 ### 5.3. Aksesibilitas (WCAG AA)
 - **Focus Indicator:** Semua tombol, tautan, dan node interaktif wajib memiliki `:focus-visible` (`focus-visible:ring-2` / `focus-visible:ring-4`).
