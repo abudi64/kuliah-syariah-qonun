@@ -45,6 +45,14 @@ export interface UiStrings {
   zoomInLabel: string;
   zoomOutLabel: string;
   referenceLabel: string;
+  searchToggleLabel: string;
+  menuLabel: string;
+  settingsTitle: string;
+  expandBranchLabel: string;
+  collapseBranchLabel: string;
+  prevAriaLabel: string;
+  nextAriaLabel: string;
+  scrollTableHint: string;
 }
 
 export const UI_STRINGS: Record<UiLang, UiStrings> = {
@@ -94,6 +102,14 @@ export const UI_STRINGS: Record<UiLang, UiStrings> = {
     zoomInLabel: 'تكبير',
     zoomOutLabel: 'تصغير',
     referenceLabel: 'المرجع:',
+    searchToggleLabel: 'بحث في المقرر',
+    menuLabel: 'خيارات العرض',
+    settingsTitle: 'إعدادات العرض',
+    expandBranchLabel: 'فتح الفرع',
+    collapseBranchLabel: 'طي الفرع',
+    prevAriaLabel: 'المحور السابق',
+    nextAriaLabel: 'المحور التالي',
+    scrollTableHint: 'اسحب الجدول أفقياً',
   },
   id: {
     portalTitle: 'Mufakkirah — Catatan & Mind Map Syariah & Qonun',
@@ -140,5 +156,13 @@ export const UI_STRINGS: Record<UiLang, UiStrings> = {
     zoomInLabel: 'Perbesar',
     zoomOutLabel: 'Perkecil',
     referenceLabel: 'Referensi:',
+    searchToggleLabel: 'Cari materi',
+    menuLabel: 'Opsi tampilan',
+    settingsTitle: 'Pengaturan Tampilan',
+    expandBranchLabel: 'Buka cabang',
+    collapseBranchLabel: 'Tutup cabang',
+    prevAriaLabel: 'Topik sebelumnya',
+    nextAriaLabel: 'Topik berikutnya',
+    scrollTableHint: 'Geser tabel ke samping',
   },
 };

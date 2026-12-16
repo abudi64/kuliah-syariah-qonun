@@ -73,22 +73,25 @@ export function PortalHome() {
     <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100">
       {/* Top Navbar */}
       <header className="sticky top-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-slate-200 dark:border-slate-800 shadow-sm">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-[#1e3a5f] text-white flex items-center justify-center font-ar-title font-bold text-xl shadow-sm shrink-0">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between gap-2.5">
+          <div className="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1">
+            <div
+              aria-hidden="true"
+              className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#1e3a5f] text-white flex items-center justify-center font-ar-title font-bold text-lg sm:text-xl shadow-sm shrink-0"
+            >
               م
             </div>
-            <div>
-              <h1 className="font-ar-title font-bold text-base sm:text-lg text-[#1e3a5f] dark:text-sky-300 leading-tight">
+            <div className="min-w-0">
+              <h1 className="font-ar-title font-bold text-sm sm:text-lg text-[#1e3a5f] dark:text-sky-300 leading-tight truncate">
                 {t.portalTitle}
               </h1>
-              <p className="text-xs text-slate-500 dark:text-slate-400">
+              <p className="hidden sm:block text-xs text-slate-500 dark:text-slate-400 truncate">
                 {t.portalSubtitle}
               </p>
             </div>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             {/* Language Switcher */}
             <div
               className="inline-flex items-center p-0.5 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
@@ -97,8 +100,9 @@ export function PortalHome() {
             >
               <button
                 type="button"
+                aria-pressed={lang === 'ar'}
                 onClick={() => setLang('ar')}
-                className={`px-2.5 py-1 rounded-lg text-xs font-bold transition font-ar-title ${
+                className={`px-2.5 min-h-[36px] sm:min-h-[32px] rounded-lg text-xs font-bold transition font-ar-title focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/70 ${
                   lang === 'ar'
                     ? 'bg-[#1e3a5f] text-white shadow-sm'
                     : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
@@ -108,8 +112,9 @@ export function PortalHome() {
               </button>
               <button
                 type="button"
+                aria-pressed={lang === 'id'}
                 onClick={() => setLang('id')}
-                className={`px-2.5 py-1 rounded-lg text-xs font-bold transition font-latin ${
+                className={`px-2.5 min-h-[36px] sm:min-h-[32px] rounded-lg text-xs font-bold transition font-latin focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/70 ${
                   lang === 'id'
                     ? 'bg-[#1e3a5f] text-white shadow-sm'
                     : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
@@ -125,10 +130,10 @@ export function PortalHome() {
               onClick={toggleTheme}
               aria-label={t.toggleThemeLabel}
               title={t.toggleThemeLabel}
-              className="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-amber-300 border border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700 transition"
+              className="w-10 h-10 sm:w-9 sm:h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-amber-300 border border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700 transition flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/70"
             >
               {isDark ? (
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg aria-hidden="true" className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -137,7 +142,7 @@ export function PortalHome() {
                   />
                 </svg>
               ) : (
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg aria-hidden="true" className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -152,11 +157,12 @@ export function PortalHome() {
       </header>
 
       {/* Main Content */}
-      <main className="max-w-6xl mx-auto px-4 sm:px-6 py-8 space-y-8">
+      <main className="max-w-6xl mx-auto px-4 sm:px-6 py-5 sm:py-8 pb-[max(2rem,env(safe-area-inset-bottom))] space-y-6 sm:space-y-8">
         {/* Search & Semester Filter Bar */}
-        <section className="space-y-4">
+        <section className="space-y-3.5 sm:space-y-4">
           <div className="relative max-w-lg">
             <svg
+              aria-hidden="true"
               className="w-4 h-4 text-slate-400 absolute start-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
               fill="none"
               stroke="currentColor"
@@ -174,28 +180,33 @@ export function PortalHome() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={t.portalSearchPlaceholder}
-              className="w-full ps-10 pe-9 py-2.5 text-sm rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500/40 focus:border-blue-500"
+              className="w-full ps-10 pe-11 py-2.5 text-base sm:text-sm rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500/40 focus:border-blue-500"
             />
             {query && (
               <button
                 type="button"
                 onClick={() => setQuery('')}
                 aria-label={t.clearSearchLabel}
-                className="absolute end-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 text-sm font-bold"
+                className="absolute end-1.5 top-1/2 -translate-y-1/2 w-9 h-9 rounded-xl flex items-center justify-center text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/70"
               >
                 ✕
               </button>
             )}
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
+          <div
+            role="group"
+            aria-label={t.allSemesters}
+            className="flex flex-nowrap overflow-x-auto no-scrollbar items-center gap-2 -mx-4 px-4 pb-1 sm:mx-0 sm:px-0 sm:pb-0 sm:flex-wrap sm:overflow-visible"
+          >
             <button
               type="button"
+              aria-pressed={selectedSemester === 'all'}
               onClick={() => setSelectedSemester('all')}
-              className={`px-3.5 py-1.5 rounded-xl text-xs font-bold border transition ${
+              className={`shrink-0 px-3.5 min-h-[38px] sm:min-h-[34px] rounded-xl text-xs font-bold border transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/70 ${
                 selectedSemester === 'all'
                   ? 'bg-[#1e3a5f] text-white border-[#1e3a5f] shadow-sm'
-                  : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'
+                  : 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
               {t.allSemesters} ({COURSES.length})
@@ -207,13 +218,14 @@ export function PortalHome() {
                 <button
                   key={sem}
                   type="button"
+                  aria-pressed={active}
                   onClick={() => setSelectedSemester(sem)}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
+                  className={`shrink-0 px-3 min-h-[38px] sm:min-h-[34px] rounded-xl text-xs font-semibold border transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/70 ${
                     active
                       ? 'bg-[#1e3a5f] text-white border-[#1e3a5f] shadow-sm'
                       : count > 0
                         ? 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'
-                        : 'bg-slate-100/70 dark:bg-slate-900/40 text-slate-400 dark:text-slate-500 border-slate-200/70 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800'
+                        : 'bg-slate-100/80 dark:bg-slate-900/50 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-800 hover:bg-slate-200/70 dark:hover:bg-slate-800'
                   }`}
                 >
                   {t.semesterLabel(sem)}
@@ -273,18 +285,23 @@ export function PortalHome() {
                           </div>
 
                           <div>
-                            <h3
-                              dir="rtl"
-                              className="font-ar-title font-bold text-xl text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-sky-300 transition"
+                            <Link
+                              href={`/materi/${course.slug}`}
+                              className="block rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/70"
                             >
-                              {course.arTitle}
-                            </h3>
-                            <p
-                              dir="ltr"
-                              className="font-latin font-semibold text-sm text-slate-600 dark:text-slate-400 mt-0.5"
-                            >
-                              {course.idTitle}
-                            </p>
+                              <h3
+                                dir="rtl"
+                                className="font-ar-title font-bold text-xl text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-sky-300 transition"
+                              >
+                                {course.arTitle}
+                              </h3>
+                              <p
+                                dir="ltr"
+                                className="font-latin font-semibold text-sm text-slate-600 dark:text-slate-400 mt-0.5"
+                              >
+                                {course.idTitle}
+                              </p>
+                            </Link>
                           </div>
 
                           <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -335,7 +352,7 @@ export function PortalHome() {
 
                           <Link
                             href={`/materi/${course.slug}`}
-                            className="px-4 py-2 rounded-xl bg-[#1e3a5f] hover:bg-slate-800 dark:bg-sky-600 dark:hover:bg-sky-500 text-white text-xs font-bold shadow-sm transition shrink-0"
+                            className="px-4 min-h-[40px] inline-flex items-center justify-center rounded-xl bg-[#1e3a5f] hover:bg-slate-800 dark:bg-sky-600 dark:hover:bg-sky-500 text-white text-xs font-bold shadow-sm transition shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/70 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900"
                           >
                             {t.openMindMap}
                           </Link>

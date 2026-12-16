@@ -57,6 +57,16 @@ html[lang="id"] body {
   box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.55), 0 10px 25px -5px rgba(0, 0, 0, 0.15) !important;
 }
 
+/* Hide scrollbar on mobile horizontal filter strips */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 /* Custom Scrollbar */
 .custom-scroll::-webkit-scrollbar {
   width: 6px;
@@ -105,6 +115,7 @@ html[lang="id"] body {
 
 .syarah-content table {
   width: 100%;
+  max-width: 100%;
   border-collapse: collapse;
   margin-top: 0.65rem;
   margin-bottom: 0.9rem;
@@ -112,14 +123,17 @@ html[lang="id"] body {
   line-height: 1.65;
   display: block;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 0.5rem;
 }
 
 .syarah-content th,
 .syarah-content td {
   border: 1px solid #cbd5e1;
-  padding: 0.45rem 0.65rem;
+  padding: 0.5rem 0.7rem;
   vertical-align: top;
   text-align: start;
+  min-width: 96px;
 }
 
 .syarah-content thead th {

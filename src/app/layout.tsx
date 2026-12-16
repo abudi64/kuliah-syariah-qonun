@@ -1,7 +1,31 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Cairo, Noto_Naskh_Arabic, Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
 import { PreferencesProvider } from '@/components/PreferencesProvider';
+
+const INIT_PREFS_SCRIPT = `
+(function() {
+  try {
+    var lang = localStorage.getItem('kuliah_ui_lang_v1');
+    var resolvedLang = lang === 'id' ? 'id' : 'ar';
+    document.documentElement.lang = resolvedLang;
+    document.documentElement.dir = resolvedLang === 'ar' ? 'rtl' : 'ltr';
+    var theme = localStorage.getItem('kuliah_theme_v1');
+    var isDark = theme === 'dark' || (theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    document.documentElement.classList.toggle('dark', isDark);
+  } catch (e) {}
+})();
+`;
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  viewportFit: 'cover',
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#f8fafc' },
+    { media: '(prefers-color-scheme: dark)', color: '#0f172a' },
+  ],
+};
 
 const cairo = Cairo({
   subsets: ['arabic', 'latin'],
@@ -42,6 +66,9 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${cairo.variable} ${notoNaskh.variable} ${plusJakarta.variable}`}
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: INIT_PREFS_SCRIPT }} />
+      </head>
       <body className="text-slate-800 dark:text-slate-100 antialiased min-h-screen">
         <PreferencesProvider>{children}</PreferencesProvider>
       </body>
