@@ -1,8 +1,10 @@
 import { CourseData } from '@/types/course';
 import { hukumDagangSaudi } from './hukum-dagang-saudi';
+import { nidhamSiyasiDusturiSaudi } from './nidham-siyasi-dusturi-saudi';
 
 export const COURSES: CourseData[] = [
   hukumDagangSaudi,
+  nidhamSiyasiDusturiSaudi,
 ];
 
 export function getCourseBySlug(slug: string): CourseData | undefined {
